@@ -1,6 +1,7 @@
 import {spanishVoices} from './content.js'
 import {db,person,save,refresh,modal,dialog,toast,esc,$,row,btn,opt,muted,lang} from './ui.js'
 import {readBackup,merge,dateKey} from './memory.js'
+import {speak} from './speech.js'
 let token=''
 // Remove a legacy saved provider credential on upgrade. No provider is used.
 try{localStorage.removeItem('sabi:cfg')}catch{}
@@ -35,6 +36,7 @@ export function settings(){
  <label>Interests<input id="interests" placeholder="Food, music, sports…" value="${esc(p.interests)}"></label>
  ${lang==='es'?`<label>Spanish region<select id="region">${opt(Object.keys(spanishVoices),p.region)}</select></label>${muted('Applies to installed voice selection. Regional expressions in Explore are labeled. If a regional voice is unavailable, Sabi uses another installed Spanish voice.')}`:''}
  <label>Speech speed<select id="voiceRate">${opt([.6,.75,1,1.25],p.speed)}</select></label>
+ ${lang==='ceb'?'<h3>Cebuano voice</h3>'+muted('If your device has no native Cebuano voice, Sabi downloads the 114 MB MMS model and speech runtime the first time you request audio. Use Wi-Fi; the model and recent audio are cached when storage permits. Speech is generated on your device, without sending your phrases to a speech service. Synthetic pronunciation may be imperfect.')+btn('Download / test Cebuano voice',()=>speak('Maayong buntag. Kumusta ka?'))+'<p class="muted">Voice: <a href="https://huggingface.co/facebook/mms-tts-ceb" target="_blank" rel="noopener noreferrer">Meta MMS-TTS Cebuano</a> · <a href="https://huggingface.co/willwade/mms-tts-multilingual-models-onnx" target="_blank" rel="noopener noreferrer">ONNX conversion by Will Wade</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0 (noncommercial)</a>.</p>':''}
  <details class="panel"><summary>Optional personal server</summary>
  ${muted('All study features work without a server. If you run Sabi on your own computer, a server token allows manual backup sync.')}
  <label>Sabi server token<input type="password" autocomplete="off" id="serverToken"></label>

@@ -98,7 +98,7 @@ function advance(i){
  if(!step)p.chat.push({kind:'done',text:'Dialogue complete',at:Date.now()})
  else{
   p.chat.push({...step,kind:'prompt',index:i,at:Date.now()})
-  if(p.auto&&step.text)speak(step.text)
+  if(p.auto&&step.text)speak(step.text,{auto:true})
  }
  save();messages()
 }

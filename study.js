@@ -147,8 +147,8 @@ export function quiz(queue,unitIndex){
   <textarea id="answer" aria-label="Your answer" placeholder="${m==='Speak'?'Optional voice transcript':'Type your answer or recall it aloud'}" autocomplete="off"></textarea>
   ${row(btn('Voice input',()=>dictate('answer'))+btn('Hint',()=>{hint=true;$('hint').textContent=Array.from(expected)[0]+'…'})+btn('Check answer',check,'primary'))}
   <p id="hint"></p><div id="feedback" class="stack"></div>`,'prompt')
-  if(audio&&!hear()){
-   $('hint').textContent='Audio unavailable. Use an original clip in Watch or switch to reading.'
+  if(audio&&!speak(c.x,{auto:true})){
+   $('hint').textContent=lang==='ceb'?'Tap Play audio to download or start the free Cebuano voice. You can also switch to reading.':'Audio unavailable. Use an original clip in Watch or switch to reading.'
    $('hint').insertAdjacentHTML('afterend',row(btn('Switch to reading',()=>{queue[index]={c,skill:'Read'};step()})))
   }
   $('answer').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();check()}}

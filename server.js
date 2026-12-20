@@ -6,7 +6,7 @@ import {readBackup} from './memory.js'
 import {pathToFileURL} from 'node:url'
 import {ollamaProvider} from './local-provider.js'
 import {dateOK,validIndex,validPack} from './daily-schema.js'
-const allowed=new Set('index.html style.css mark.svg coast.svg app.js memory.js media.js voice.js speech.js storage.js study.js settings.js content.js offline-content.js coach.js ui.js tutor.js watch.js progress.js sw.js daily.js daily-schema.js local-chat.js'.split(' '))
+const allowed=new Set('index.html style.css mark.svg coast.svg app.js memory.js media.js voice.js speech.js storage.js study.js settings.js content.js offline-content.js coach.js ui.js tutor.js watch.js progress.js sw.js daily.js daily-schema.js local-chat.js ceb-voice.js ceb-voice-core.js ceb-voice-worker.js'.split(' '))
 const mime={html:'text/html',css:'text/css',js:'text/javascript',svg:'image/svg+xml',json:'application/json'}
 export function server({token=process.env.SABI_TOKEN,dir=process.env.SABI_DATA||'.sabi',localAI=false,provider=ollamaProvider(),remoteDaily=false}={}){
  let busy=false,aiBusy=false

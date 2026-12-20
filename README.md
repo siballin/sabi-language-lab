@@ -42,7 +42,13 @@ The launcher starts an isolated Ollama endpoint on loopback port 11435 with clou
 
 The hosted guided tutor uses prepared dialogue scripts and dictionary entries. It does not generate unrestricted conversations, translate arbitrary unfamiliar dialogue or certify grammar/pronunciation accuracy. It compares responses with model answers and lets you accept natural alternatives by self-rating. In Watch, known phrases display local dictionary meanings; translated or previously saved lines can be turned into clip lessons. For unfamiliar lines, enter a translation from a trusted source. Existing saved explanations, cards and practice history are preserved.
 
-Browser voice playback depends on installed voices, and speech input may use your browser's own recognition service. Neither requires a Sabi API key. YouTube playback and online speech services may require an internet connection. Local recordings, stored lessons and text practice work offline after the app is cached.
+Browser voice playback normally uses installed voices. When a native Cebuano voice is missing, Sabi can synthesize it locally with Meta MMS-TTS. Speech input may use your browser's own recognition service. Neither requires a Sabi API key. YouTube playback and online speech services may require an internet connection. Local recordings, stored lessons and text practice work offline after the app is cached.
+
+### Free browser-generated Cebuano pronunciation
+
+Select Bisaya and press Hear (or Play audio). The first explicit request downloads the 114 MB voice model and the ONNX Runtime Web speech engine; allow time and use Wi-Fi. Settings also includes a voice test. After download, the model, runtime and up to 40 recent synthesized phrases are cached on that device if storage permits. Slow and normal speed use the model's duration control. No learner text is sent to a remote speech service. Browser storage may be evicted, particularly on mobile; a newer browser with WebAssembly SIMD is needed, and poor-memory devices may fail to load the model. Original clip audio remains available in Watch. Synthetic pronunciations are not guaranteed to be native-quality.
+
+Model attribution: [Meta MMS-TTS Cebuano](https://huggingface.co/facebook/mms-tts-ceb), [Will Wade's ONNX conversion](https://huggingface.co/willwade/mms-tts-multilingual-models-onnx) ([pinned model revision](https://huggingface.co/willwade/mms-tts-multilingual-models-onnx/tree/fe0b5bb7bfd39e5d1d1218876c458bfb06706e3d/ceb)), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for noncommercial use. The original model is from Pratap et al., *Scaling Speech Technology to 1,000+ Languages* (2023). Runtime: [ONNX Runtime Web](https://onnxruntime.ai/), MIT license.
 
 ## Your data
 

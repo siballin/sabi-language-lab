@@ -2,10 +2,16 @@ import {LANG,spanishVoices} from './content.js'
 import {lang,person,toast,$,btn,esc,row,muted,makeId} from './ui.js'
 import {saveAudio,recordings,eraseAudio} from './storage.js'
 import {selectVoice,compareTranscript} from './voice.js'
+import {playCebuano,cancelCebuano} from './ceb-voice.js'
 export function speechCode(){return lang==='es'?spanishVoices[person().region]||'es':LANG[lang].bcp}
-export function speak(x){
+export function speak(x,{auto=false}={}){
  const bcp=speechCode()
  const v=selectVoice(window.speechSynthesis?.getVoices()||[],bcp)
+ if(!v&&lang==='ceb'){
+  window.speechSynthesis?.cancel()
+  return playCebuano(x,person().speed,toast,{auto})
+ }
+ cancelCebuano()
  if(!v){toast('No '+LANG[lang].name+' voice installed. Use original clip audio in Watch.');return false}
  const u=new SpeechSynthesisUtterance(x)
  u.voice=v;u.lang=v.lang;u.rate=Number(person().speed)||1
@@ -14,6 +20,7 @@ export function speak(x){
 let rec,recognizer,urls=[],session=0
 export function stopSpeech(){
  session++
+ cancelCebuano()
  if(rec?.state==='recording')rec.stop()
  recognizer?.abort()
  window.speechSynthesis?.cancel()
