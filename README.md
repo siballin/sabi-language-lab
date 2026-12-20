@@ -1,6 +1,6 @@
 # Sabi Language Lab — free edition
 
-Learn **Japanese, Korean, Bisaya (Cebuano) and Spanish** with guided dialogues, vocabulary, lessons and media. All study features work in the browser without API keys, subscriptions or paid model calls.
+Learn **Japanese, Korean, Bisaya (Cebuano) and Spanish** with guided dialogues, vocabulary, lessons and media. The hosted study features work in the browser without API keys, subscriptions or paid model calls.
 
 ## Get started
 
@@ -19,10 +19,28 @@ Open http://127.0.0.1:8080/. No install or build step is required to run Sabi.
 - **Practice:** Eight exercise formats, separate spaced-repetition schedules for six skills, and weakness-based review.
 - **Tutor:** Prepared roleplays, saved-phrase rehearsal, dictionary lookup, speech practice and model-answer comparison. After each reply, rate your first attempt to update your learning history. Custom scenarios rehearse saved expressions.
 - **Progress:** Review practice history, mistakes, activity, recordings and challenges.
+- **Daily:** Dated packs of conversations, vocabulary, informal language, grammar and cultural notes. Save expressions directly to your deck and rehearse the dialogues. The starter pack is bundled; opened packs remain available offline while the browser retains its cache.
+
+## Optional unlimited local AI tutor
+
+Install [Ollama](https://ollama.com/download), ensure the `ollama` command is on PATH, and install a local model. For a powerful GPU, Qwen3 14B is a reasonable starting point; use an existing installed model or a smaller Qwen3 8B model if memory is limited.
+
+```sh
+ollama pull qwen3:14b
+npm run local
+```
+
+Open http://127.0.0.1:8080/#local and select an installed model. Type an opening reply or click Start / send for the tutor to introduce the topic. The tutor can respond freely, translate its own replies, and suggest corrections, with no per-message API charge. Model downloads require internet and disk space; inference uses your hardware. Model outputs are suggestions, not verified language instruction. Cebuano quality in particular can vary.
+
+The launcher starts an isolated Ollama endpoint on loopback port 11435 with cloud features disabled, and a local Node server on port 8080. It never exposes Ollama publicly, enables cross-origin access, automatically downloads models, or calls a hosted LLM. Close the terminal to stop it. If those ports are busy, stop your existing Sabi local session first. The separate Ollama desktop service on its normal port may continue running. If Sabi is already open on GitHub Pages, use Settings to export/import a backup to transfer cards between origins. The local server retrieves new public daily packs from GitHub Pages when connected; no learner data is included in those requests.
+
+## Daily pack publishing
+
+`daily/index.json` lists dates as ISO YYYY-MM-DD strings, newest or oldest first. Each date corresponds to a `daily/YYYY-MM-DD.json` file matching the bundled starter pack and checked by `daily-schema.js`. Publish the complete pack and updated index together in a single commit; preserve old dates. Every pack contains exactly three conversations (2–6 steps each), ten vocabulary entries, five slang/colloquial expressions, three grammar exercises and two cultural notes per language. Only public learning content belongs in these files. See the starter pack for the exact field names.
 
 ## Free learning and limitations
 
-The free tutor uses prepared dialogue scripts and dictionary entries. It does not generate unrestricted conversations, translate arbitrary unfamiliar dialogue or certify grammar/pronunciation accuracy. It compares responses with model answers and lets you accept natural alternatives by self-rating. In Watch, known phrases display local dictionary meanings; translated or previously saved lines can be turned into clip lessons. For unfamiliar lines, enter a translation from a trusted source. Existing saved explanations, cards and practice history are preserved.
+The hosted guided tutor uses prepared dialogue scripts and dictionary entries. It does not generate unrestricted conversations, translate arbitrary unfamiliar dialogue or certify grammar/pronunciation accuracy. It compares responses with model answers and lets you accept natural alternatives by self-rating. In Watch, known phrases display local dictionary meanings; translated or previously saved lines can be turned into clip lessons. For unfamiliar lines, enter a translation from a trusted source. Existing saved explanations, cards and practice history are preserved.
 
 Browser voice playback depends on installed voices, and speech input may use your browser's own recognition service. Neither requires a Sabi API key. YouTube playback and online speech services may require an internet connection. Local recordings, stored lessons and text practice work offline after the app is cached.
 

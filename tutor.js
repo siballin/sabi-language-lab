@@ -6,6 +6,12 @@ import {weak} from './study.js'
 import {speak,dictate} from './speech.js'
 
 export function cancelChat(){}
+export function startDaily(steps,name){
+ const p=person()
+ archive();p.mode='Roleplay';p.scene='Custom';p.custom=name;p.guidedSteps=steps
+ p.chat.push({...steps[0],kind:'prompt',index:0,at:Date.now()})
+ save();go('tutor')
+}
 function targets(){
  const focus=(person().focus||[]).map(id=>db.items[id]).filter(c=>c?.lang===lang&&c.m)
  return [...new Set([...focus,...weak(),...cards().slice(-8).reverse()])].filter(c=>c.m).slice(0,8)
@@ -32,6 +38,7 @@ export function tutor(){
  const p=person()
  p.scene=p.scene||SCENES[lang][0]
  main.innerHTML=title('Tutor','Practice guided conversations, rehearse your saved phrases and look up expressions. Everything runs on this device.')+
+ row(btn('Local AI conversations',()=>go('local'),'primary')+btn('Daily conversations',()=>go('daily'))) +
  `<div class="split"><div class="stack">${panel(between('<h2>'+esc(p.mode==='Chat'?'Conversation practice':p.mode)+'</h2>'+tag('Free practice'))+
  '<div class="chat" id="chat" aria-live="polite"></div>'+
  '<textarea id="say" aria-label="Message" placeholder="'+(p.mode==='Explain'?'Type a phrase to look up…':'Type your response in the target language…')+'"></textarea>'+
@@ -74,7 +81,7 @@ function messages(){
   ${row(btn('Hear answer',()=>speak(m.answer),'ghost')+btn('Edit card',()=>edit({x:m.answer,m:m.meaning,r:m.reading},messages),'ghost'))}
   ${m.rated?tag(m.grade>=2?'Successful':'Needs practice'):m===last?row(btn('Needs practice',()=>rate(m,0))+btn('Got it',()=>rate(m,2),'primary',m.hint?'disabled':'')):''}
   </div>`
-  if(m.kind==='done')return panel('<h3>Dialogue complete</h3>'+muted('Review the report or repeat the conversation.')+btn('Practice again',()=>{archive();begin()}),'mint')
+  if(m.kind==='done')return panel('<h3>Dialogue complete</h3>'+muted('Review the report or repeat the conversation.')+btn('Practice again',()=>{const steps=p.guidedSteps;archive();p.guidedSteps=steps;advance(0)}),'mint')
   if(m.kind==='lookup')return panel('<h3>'+esc(m.text)+'</h3>'+muted(esc(m.en))+ (m.words||[]).map(o=>between(esc(o.x)+' · '+esc(o.m)+btn('Save',()=>edit(o,messages)))).join('')+muted(esc(m.why||'')))
   return `<div class="bubble"><b>${esc(m.text)}</b>${p.reading!==false?muted(esc(m.reading)):''}${p.help?muted(esc(m.en)):''}${m.fix?muted(esc(m.fix)+' · '+esc(m.why)):''}</div>`
  }).join('')||panel('<h3>'+esc(p.mode==='Roleplay'?(p.scene==='Custom'?p.custom||'Phrase rehearsal':p.scene):p.mode==='Explain'?'Look up an expression':'Practice saved phrases')+'</h3>'+muted(p.mode==='Explain'?'Search the local dictionary for a phrase.':'Work through prepared replies and record how well you remembered each expression.')+(p.mode==='Explain'?'':btn('Start with a prompt',begin)),'mint')

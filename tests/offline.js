@@ -8,7 +8,10 @@ import assert from 'node:assert/strict'
 const {chromium}=createRequire(import.meta.url)('playwright')
 const browser=await chromium.launch({channel:process.env.CHROME_CHANNEL||'chrome',args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']})
 const dir=await mkdtemp(join(tmpdir(),'sabi-http-'))
-const host=server({token:'local-test',dir})
+const host=server({token:'local-test',dir,localAI:true,provider:{
+ models:async()=>['mock:local'],
+ chat:async body=>{assert.equal(body.model,'mock:local');assert.equal(body.language,'es');return {text:'¿Cómo estás?',en:'How are you?',reading:'',fix:'',meaning:'',why:''}}
+}})
 try{
  await new Promise(resolve=>host.listen(0,'127.0.0.1',resolve))
  const origin='http://127.0.0.1:'+host.address().port
@@ -47,6 +50,16 @@ try{
  await click('Remove')
  await page.waitForSelector('#recordings audio',{state:'detached'})
  console.log('PASS simulated microphone recording, persistence and removal')
+ await page.getByRole('link',{name:'Tutor'}).click()
+ await click('Local AI conversations')
+ await page.getByText('Connected • 1 installed local model',{exact:true}).waitFor()
+ await click('Start / send')
+ await page.locator('#local-messages .bubble').waitFor()
+ assert.match(await page.locator('#local-messages').innerText(),/How are you/)
+ await page.reload();await page.locator('#local-messages .bubble').waitFor()
+ console.log('PASS local AI UI and persistence using a mock model')
+ await page.getByRole('link',{name:'Daily'}).click()
+ await page.getByText('Culture notes',{exact:true}).waitFor()
  await page.getByRole('link',{name:'Today'}).click()
  await page.context().setOffline(true)
  await page.reload()
@@ -71,6 +84,9 @@ try{
  await click('Make a clip lesson')
  assert.match(await page.locator('dialog').innerText(),/Practice using the expressions from this clip/)
  await click('Close')
+ await page.getByRole('link',{name:'Daily'}).click()
+ await page.getByText('Culture notes',{exact:true}).waitFor()
+ assert.match(await page.locator('main').innerText(),/At the train station/)
  assert.deepEqual(errors,[])
  console.log('PASS offline reload, lessons, guided tutor, lookup and clip study')
 }finally{

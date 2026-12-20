@@ -12,7 +12,7 @@ const unwanted=[]
 await p.route('**/*',async route=>{
  const request=route.request(),url=new URL(request.url()),path=url.pathname.slice(1)||'index.html'
  if(url.hostname!=='localhost'||request.method()!=='GET'||path.startsWith('api/')){unwanted.push(request.url());return route.abort()}
- if(!/^[\w.-]+$/.test(path))return route.abort()
+ if(!/^[\w.-]+$/.test(path)&&!/^daily\/(index|\d{4}-\d{2}-\d{2})\.json$/.test(path))return route.abort()
  return route.fulfill({path:fileURLToPath(new URL('../'+path,import.meta.url))})
 })
 const click=name=>p.getByRole('button',{name,exact:true}).first().click()
@@ -118,12 +118,23 @@ try{
  console.log('PASS local clip lesson, grounding, roleplay handoff and adaptive practice')
  for(const width of [360,768,1366]){
   await p.setViewportSize({width,height:850})
-  for(const tab of ['Today','Learn','Watch','Explore','Practice','Tutor','Progress']){
+  for(const tab of ['Today','Learn','Watch','Explore','Practice','Tutor','Daily','Progress']){
    await nav(tab)
+   if(tab==='Daily')await p.getByText('Culture notes',{exact:true}).waitFor()
    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),tab+' overflows at '+width)
    assert.ok(await p.evaluate(()=>Array.from(document.querySelectorAll('nav a')).every(a=>a.scrollWidth<=a.clientWidth+1)),tab+' nav')
   }
  }
+ await nav('Daily');await p.getByText('Culture notes',{exact:true}).waitFor()
+ assert.match(await text(),/At the train station/)
+ await click('Start conversation');await p.locator('#chat .bubble').waitFor()
+ await p.fill('#say','Voy a Zaragoza.');await click('Send');await click('Got it')
+ await p.fill('#say','Solo ida, por favor.');await click('Send');await click('Got it')
+ await p.getByText('Dialogue complete',{exact:true}).first().waitFor()
+ await click('Practice again');assert.match(await p.locator('#chat').innerText(),/Zaragoza/)
+ await nav('Daily');await p.getByText('Culture notes',{exact:true}).waitFor()
+ await click('Save word');await p.locator('dialog').getByRole('button',{name:'Save',exact:true}).click()
+ console.log('PASS daily pack, saved vocabulary and replayable conversations')
  await nav('Tutor');await p.selectOption('#mode','Explain')
  await p.fill('#say','tren');await click('Look up')
  assert.match(await text(),/Train/)

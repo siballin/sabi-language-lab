@@ -30,7 +30,7 @@ export function today(){
  main.innerHTML=`<section class="hero"><div class="copy"><div class="eyebrow kicker">${esc(LANG[lang].name)} · ${p.minutes} min plan</div>
  <h1>${({es:'¡Hola!',ja:'こんにちは',ko:'안녕하세요',ceb:'Kumusta!'})[lang]}</h1>
  <p>${queue.length?'Practice '+queue.length+' saved expressions, then try one in a new conversation.':i>=0?'Start with '+esc(here()[i][0].toLowerCase())+', then bring what you learn into a real conversation.':'Bring a new phrase from a favorite show into your next conversation.'}</p>
- ${row(daily+btn('Edit plan',settings,'ghost'))}</div><div class="art" role="img" aria-label="A red train crossing the water beneath a mountain at sunset"></div></section>
+ ${row(daily+btn('Daily practice',()=>go('daily'))+btn('Edit plan',settings,'ghost'))}</div><div class="art" role="img" aria-label="A red train crossing the water beneath a mountain at sunset"></div></section>
  <div class="split"><div class="stack">
  ${panel(between('<h2>Today’s plan</h2>'+tag(p.minutes+' min'))+
  line('book',i<0?'Revisit foundations':here()[i][0],'Lesson '+(i<0?1:i+1)+' · '+mins+' min',btn('Learn',()=>unit(Math.max(0,i))))+

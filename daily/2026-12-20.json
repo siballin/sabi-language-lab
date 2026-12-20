@@ -1,0 +1,820 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "languages": {
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261220-1",
+          "title": "At the train station",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Buenos días, ¿adónde va?",
+              "en": "Good morning, where are you going?",
+              "task": "Say you are going to Zaragoza.",
+              "answer": "Voy a Zaragoza.",
+              "meaning": "I'm going to Zaragoza."
+            },
+            {
+              "text": "¿Solo ida o ida y vuelta?",
+              "en": "One way or round trip?",
+              "task": "Ask for a one-way ticket, please.",
+              "answer": "Solo ida, por favor.",
+              "meaning": "One way, please."
+            }
+          ]
+        },
+        {
+          "id": "es-20261220-2",
+          "title": "Ordering lunch",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "¿Qué desea tomar?",
+              "en": "What would you like to have?",
+              "task": "Ask for a glass of water.",
+              "answer": "Un vaso de agua, por favor.",
+              "meaning": "A glass of water, please."
+            },
+            {
+              "text": "¿Algo más?",
+              "en": "Anything else?",
+              "task": "Say that's all, thank you.",
+              "answer": "Nada más, gracias.",
+              "meaning": "Nothing else, thank you."
+            }
+          ]
+        },
+        {
+          "id": "es-20261220-3",
+          "title": "Weekend plans",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Qué vas a hacer el sábado?",
+              "en": "What are you going to do on Saturday?",
+              "task": "Say you are going to watch a game.",
+              "answer": "Voy a ver un partido.",
+              "meaning": "I'm going to watch a game."
+            },
+            {
+              "text": "¿Te apetece ir juntos?",
+              "en": "Would you like to go together?",
+              "task": "Say yes, and ask at what time.",
+              "answer": "Sí, ¿a qué hora?",
+              "meaning": "Yes, at what time?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "el andén",
+          "m": "platform",
+          "r": "an-DEN",
+          "w": "train station"
+        },
+        {
+          "x": "la taquilla",
+          "m": "ticket office",
+          "r": "ta-KEE-ya",
+          "w": "station or theater"
+        },
+        {
+          "x": "la vuelta",
+          "m": "return",
+          "r": "VWEL-ta",
+          "w": "travel"
+        },
+        {
+          "x": "la cuenta",
+          "m": "bill/check",
+          "r": "KWEN-ta",
+          "w": "restaurant"
+        },
+        {
+          "x": "la entrada",
+          "m": "ticket/entrance",
+          "r": "en-TRA-da",
+          "w": "sports or events"
+        },
+        {
+          "x": "el descanso",
+          "m": "break/rest",
+          "r": "des-KAN-so",
+          "w": "work or sports"
+        },
+        {
+          "x": "cerca",
+          "m": "nearby",
+          "r": "SER-ka",
+          "w": "directions"
+        },
+        {
+          "x": "lejos",
+          "m": "far away",
+          "r": "LE-hos",
+          "w": "directions"
+        },
+        {
+          "x": "quedar",
+          "m": "to meet up",
+          "r": "ke-DAR",
+          "w": "making plans"
+        },
+        {
+          "x": "aprovechar",
+          "m": "to make the most of",
+          "r": "a-pro-ve-CHAR",
+          "w": "daily life"
+        }
+      ],
+      "slang": [
+        {
+          "x": "¡Qué va!",
+          "m": "No way / not at all",
+          "r": "ke va",
+          "w": "Spain; casual disagreement",
+          "g": "Informal"
+        },
+        {
+          "x": "¡Genial!",
+          "m": "Great!",
+          "r": "he-NYAL",
+          "w": "general casual reaction",
+          "g": "Informal"
+        },
+        {
+          "x": "¿Qué tal?",
+          "m": "How's it going?",
+          "r": "ke tal",
+          "w": "common greeting",
+          "g": "Casual"
+        },
+        {
+          "x": "Vale",
+          "m": "Okay",
+          "r": "BA-le",
+          "w": "Spain",
+          "g": "Casual"
+        },
+        {
+          "x": "¡Dale!",
+          "m": "Go ahead / okay",
+          "r": "DA-le",
+          "w": "many Latin American contexts",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Ir a + infinitive",
+          "prompt": "Complete: Mañana ___ a estudiar. (I)",
+          "answer": "Mañana voy a estudiar.",
+          "meaning": "Tomorrow I'm going to study.",
+          "explanation": "Use voy a + infinitive for a planned action."
+        },
+        {
+          "title": "Estar + location",
+          "prompt": "Say: The station is nearby.",
+          "answer": "La estación está cerca.",
+          "meaning": "The station is nearby.",
+          "explanation": "Use estar to describe where something is."
+        },
+        {
+          "title": "Polite requests",
+          "prompt": "Ask for a coffee politely using quisiera.",
+          "answer": "Quisiera un café, por favor.",
+          "meaning": "I'd like a coffee, please.",
+          "explanation": "Quisiera softens a request."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Train station vocabulary",
+          "text": "A ticket can be called un billete in Spain and un boleto in many Latin American settings. Listen for local usage."
+        },
+        {
+          "title": "Restaurant etiquette",
+          "text": "When asking for the bill, la cuenta, por favor is a widely understood polite choice."
+        }
+      ]
+    },
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261220-1",
+          "title": "At a café",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "いらっしゃいませ。何にしますか。",
+              "en": "Welcome. What would you like?",
+              "task": "Order one coffee politely.",
+              "answer": "コーヒーを一つお願いします。",
+              "meaning": "One coffee, please.",
+              "reading": "Kōhī o hitotsu onegai shimasu."
+            },
+            {
+              "text": "店内ですか、お持ち帰りですか。",
+              "en": "For here or to go?",
+              "task": "Say for here, please.",
+              "answer": "店内でお願いします。",
+              "meaning": "For here, please.",
+              "reading": "Tennai de onegai shimasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261220-2",
+          "title": "Finding a station",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "どうしましたか。",
+              "en": "How can I help?",
+              "task": "Ask where the station is.",
+              "answer": "駅はどこですか。",
+              "meaning": "Where is the station?",
+              "reading": "Eki wa doko desu ka."
+            },
+            {
+              "text": "あの角を右に曲がってください。",
+              "en": "Please turn right at that corner.",
+              "task": "Thank the person politely.",
+              "answer": "ありがとうございます。",
+              "meaning": "Thank you very much.",
+              "reading": "Arigatō gozaimasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261220-3",
+          "title": "Talking about hobbies",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "休みの日は何をしますか。",
+              "en": "What do you do on your days off?",
+              "task": "Say you often listen to music.",
+              "answer": "よく音楽を聞きます。",
+              "meaning": "I often listen to music.",
+              "reading": "Yoku ongaku o kikimasu."
+            },
+            {
+              "text": "どんな音楽が好きですか。",
+              "en": "What kind of music do you like?",
+              "task": "Say you like pop music.",
+              "answer": "ポップスが好きです。",
+              "meaning": "I like pop music.",
+              "reading": "Poppusu ga suki desu."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "駅",
+          "m": "station",
+          "r": "eki",
+          "w": "transport"
+        },
+        {
+          "x": "切符",
+          "m": "ticket",
+          "r": "kippu",
+          "w": "transport"
+        },
+        {
+          "x": "改札",
+          "m": "ticket gate",
+          "r": "kaisatsu",
+          "w": "station"
+        },
+        {
+          "x": "右",
+          "m": "right",
+          "r": "migi",
+          "w": "directions"
+        },
+        {
+          "x": "左",
+          "m": "left",
+          "r": "hidari",
+          "w": "directions"
+        },
+        {
+          "x": "角",
+          "m": "corner",
+          "r": "kado",
+          "w": "directions"
+        },
+        {
+          "x": "店内",
+          "m": "inside the shop",
+          "r": "tennai",
+          "w": "cafés"
+        },
+        {
+          "x": "持ち帰り",
+          "m": "takeout",
+          "r": "mochikaeri",
+          "w": "food orders"
+        },
+        {
+          "x": "休日",
+          "m": "day off",
+          "r": "kyūjitsu",
+          "w": "scheduling"
+        },
+        {
+          "x": "趣味",
+          "m": "hobby",
+          "r": "shumi",
+          "w": "introductions"
+        }
+      ],
+      "slang": [
+        {
+          "x": "マジ？",
+          "m": "Seriously?",
+          "r": "maji?",
+          "w": "friends reacting to news",
+          "g": "Very casual"
+        },
+        {
+          "x": "やばい",
+          "m": "Intense / amazing / bad",
+          "r": "yabai",
+          "w": "meaning depends on context",
+          "g": "Casual"
+        },
+        {
+          "x": "めっちゃ",
+          "m": "Really / super",
+          "r": "meccha",
+          "w": "casual emphasis",
+          "g": "Casual"
+        },
+        {
+          "x": "なるほど",
+          "m": "I see / that makes sense",
+          "r": "naruhodo",
+          "w": "acknowledging an explanation",
+          "g": "Conversational"
+        },
+        {
+          "x": "おつかれ",
+          "m": "Good work / see you",
+          "r": "otsukare",
+          "w": "among familiar coworkers or friends",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Object particle を",
+          "prompt": "Say: I drink coffee.",
+          "answer": "コーヒーを飲みます。",
+          "meaning": "I drink coffee.",
+          "explanation": "を marks the object of 飲みます."
+        },
+        {
+          "title": "Question word どこ",
+          "prompt": "Ask: Where is the ticket gate?",
+          "answer": "改札はどこですか。",
+          "meaning": "Where is the ticket gate?",
+          "explanation": "どこ means where; ですか makes this a polite question."
+        },
+        {
+          "title": "Expressing likes",
+          "prompt": "Say: I like music.",
+          "answer": "音楽が好きです。",
+          "meaning": "I like music.",
+          "explanation": "With 好き, が commonly marks the thing you like."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Ordering politely",
+          "text": "お願いします is useful for straightforward requests. Match the register you hear from staff."
+        },
+        {
+          "title": "On public transport",
+          "text": "Keeping conversations quiet is considerate in shared train spaces; follow signs and the people around you."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261220-1",
+          "title": "At a coffee shop",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "어서 오세요. 뭐 드릴까요?",
+              "en": "Welcome. What can I get you?",
+              "task": "Ask for an iced Americano.",
+              "answer": "아이스 아메리카노 주세요.",
+              "meaning": "An iced Americano, please.",
+              "reading": "aiseu amerikano juseyo."
+            },
+            {
+              "text": "여기서 드세요?",
+              "en": "Will you have it here?",
+              "task": "Say you will take it to go.",
+              "answer": "포장해 주세요.",
+              "meaning": "Please make it to go.",
+              "reading": "pojanghae juseyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261220-2",
+          "title": "At a subway station",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "어디에 가세요?",
+              "en": "Where are you going?",
+              "task": "Say you're going to Seoul Station.",
+              "answer": "서울역에 가요.",
+              "meaning": "I'm going to Seoul Station.",
+              "reading": "Seoul-yeoge gayo."
+            },
+            {
+              "text": "이쪽으로 가세요.",
+              "en": "Go this way.",
+              "task": "Thank them politely.",
+              "answer": "감사합니다.",
+              "meaning": "Thank you.",
+              "reading": "gamsahamnida."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261220-3",
+          "title": "Making weekend plans",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "주말에 뭐 할 거예요?",
+              "en": "What are you going to do this weekend?",
+              "task": "Say you will meet a friend.",
+              "answer": "친구를 만날 거예요.",
+              "meaning": "I'm going to meet a friend.",
+              "reading": "chingureul mannal geoyeyo."
+            },
+            {
+              "text": "같이 밥 먹을까요?",
+              "en": "Shall we eat together?",
+              "task": "Agree and ask when.",
+              "answer": "좋아요. 언제 만날까요?",
+              "meaning": "Sounds good. When shall we meet?",
+              "reading": "joayo. eonje mannal kkayo?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "지하철",
+          "m": "subway",
+          "r": "jihacheol",
+          "w": "transport"
+        },
+        {
+          "x": "역",
+          "m": "station",
+          "r": "yeok",
+          "w": "transport"
+        },
+        {
+          "x": "출구",
+          "m": "exit",
+          "r": "chulgu",
+          "w": "subway"
+        },
+        {
+          "x": "표",
+          "m": "ticket",
+          "r": "pyo",
+          "w": "travel"
+        },
+        {
+          "x": "포장",
+          "m": "takeout/packaging",
+          "r": "pojang",
+          "w": "food orders"
+        },
+        {
+          "x": "영수증",
+          "m": "receipt",
+          "r": "yeongsujeung",
+          "w": "shops"
+        },
+        {
+          "x": "주말",
+          "m": "weekend",
+          "r": "jumal",
+          "w": "plans"
+        },
+        {
+          "x": "친구",
+          "m": "friend",
+          "r": "chingu",
+          "w": "introductions"
+        },
+        {
+          "x": "약속",
+          "m": "appointment/plans",
+          "r": "yaksok",
+          "w": "scheduling"
+        },
+        {
+          "x": "같이",
+          "m": "together",
+          "r": "gachi",
+          "w": "invitations"
+        }
+      ],
+      "slang": [
+        {
+          "x": "대박",
+          "m": "Wow / awesome",
+          "r": "daebak",
+          "w": "casual reaction",
+          "g": "Informal"
+        },
+        {
+          "x": "진짜?",
+          "m": "Really?",
+          "r": "jinjja?",
+          "w": "friends or a casual conversation",
+          "g": "Casual"
+        },
+        {
+          "x": "헐",
+          "m": "Whoa / no way",
+          "r": "heol",
+          "w": "surprise in informal speech",
+          "g": "Very casual"
+        },
+        {
+          "x": "꿀잼",
+          "m": "Super fun",
+          "r": "kkuljaem",
+          "w": "online or with friends",
+          "g": "Slang"
+        },
+        {
+          "x": "완전",
+          "m": "Totally / completely",
+          "r": "wanjeon",
+          "w": "casual emphasis",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Destination particle 에",
+          "prompt": "Say: I'm going to the station.",
+          "answer": "역에 가요.",
+          "meaning": "I'm going to the station.",
+          "explanation": "에 marks the destination with 가다."
+        },
+        {
+          "title": "Requests with 주세요",
+          "prompt": "Ask for water politely.",
+          "answer": "물 주세요.",
+          "meaning": "Water, please.",
+          "explanation": "A noun followed by 주세요 is a useful polite request."
+        },
+        {
+          "title": "Future plans",
+          "prompt": "Say: I'm going to study tomorrow.",
+          "answer": "내일 공부할 거예요.",
+          "meaning": "I'm going to study tomorrow.",
+          "explanation": "Verb stem + -(으)ㄹ 거예요 expresses a future plan."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Speech levels",
+          "text": "When meeting someone new, polite 요 endings are a sensible starting point. Switch to casual speech when mutually comfortable."
+        },
+        {
+          "title": "Ordering for here or to go",
+          "text": "포장 means takeout or packaging. At a café, you may also hear 매장 for having your drink on the premises."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261220-1",
+          "title": "At the market",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Unsa imong paliton?",
+              "en": "What are you buying?",
+              "task": "Say you would like bananas.",
+              "answer": "Gusto ko og saging.",
+              "meaning": "I'd like bananas.",
+              "reading": "GUS-to ko og SA-ging."
+            },
+            {
+              "text": "Kini lang?",
+              "en": "Just this?",
+              "task": "Say yes, thank you.",
+              "answer": "Oo, salamat.",
+              "meaning": "Yes, thank you.",
+              "reading": "o-o, sa-LA-mat."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261220-2",
+          "title": "Asking directions",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Asa ka padulong?",
+              "en": "Where are you headed?",
+              "task": "Say you're headed to the market.",
+              "answer": "Padulong ko sa merkado.",
+              "meaning": "I'm headed to the market.",
+              "reading": "pa-DU-long ko sa mer-KA-do."
+            },
+            {
+              "text": "Duol ra ang merkado.",
+              "en": "The market is just nearby.",
+              "task": "Ask whether you can walk.",
+              "answer": "Pwede ra lakwon?",
+              "meaning": "Can I just walk there?",
+              "reading": "PWE-de ra LAK-won?"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261220-3",
+          "title": "Weekend with friends",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsa imong buhaton ugma?",
+              "en": "What are you doing tomorrow?",
+              "task": "Say you will meet your friends.",
+              "answer": "Makigkita ko sa akong mga amigo.",
+              "meaning": "I'll meet my friends.",
+              "reading": "ma-kig-KI-ta ko sa A-kong mga a-MI-go."
+            },
+            {
+              "text": "Mangaon ta unya?",
+              "en": "Shall we eat later?",
+              "task": "Agree and ask where.",
+              "answer": "Sige, asa man?",
+              "meaning": "Okay, where?",
+              "reading": "SI-ge, A-sa man?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "saging",
+          "m": "banana",
+          "r": "SA-ging",
+          "w": "food"
+        },
+        {
+          "x": "palit",
+          "m": "buy",
+          "r": "PA-lit",
+          "w": "shopping"
+        },
+        {
+          "x": "merkado",
+          "m": "market",
+          "r": "mer-KA-do",
+          "w": "shopping"
+        },
+        {
+          "x": "padulong",
+          "m": "heading toward",
+          "r": "pa-DU-long",
+          "w": "directions"
+        },
+        {
+          "x": "duol",
+          "m": "near",
+          "r": "DU-ol",
+          "w": "directions"
+        },
+        {
+          "x": "layo",
+          "m": "far",
+          "r": "LA-yo",
+          "w": "directions"
+        },
+        {
+          "x": "lakaw",
+          "m": "walk / leave",
+          "r": "LA-kaw",
+          "w": "travel"
+        },
+        {
+          "x": "ugma",
+          "m": "tomorrow",
+          "r": "UG-ma",
+          "w": "making plans"
+        },
+        {
+          "x": "unya",
+          "m": "later",
+          "r": "UN-ya",
+          "w": "time"
+        },
+        {
+          "x": "amigo",
+          "m": "male friend / friend",
+          "r": "a-MI-go",
+          "w": "social life"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Bitaw",
+          "m": "Indeed / actually",
+          "r": "bi-TAW",
+          "w": "agreement or clarification",
+          "g": "Casual"
+        },
+        {
+          "x": "Ambot",
+          "m": "I don't know",
+          "r": "AM-bot",
+          "w": "informal conversation",
+          "g": "Casual"
+        },
+        {
+          "x": "Grabe",
+          "m": "Wow / intense",
+          "r": "GRA-be",
+          "w": "strong reaction",
+          "g": "Informal"
+        },
+        {
+          "x": "Sus!",
+          "m": "Oh my!",
+          "r": "sus",
+          "w": "expressing surprise or exasperation",
+          "g": "Informal"
+        },
+        {
+          "x": "Gamay ra",
+          "m": "Just a little",
+          "r": "ga-MAY ra",
+          "w": "informal quantity",
+          "g": "Conversational"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Asa questions",
+          "prompt": "Ask: Where is the market?",
+          "answer": "Asa ang merkado?",
+          "meaning": "Where is the market?",
+          "explanation": "Asa asks about a place or destination."
+        },
+        {
+          "title": "Gusto ko og",
+          "prompt": "Say: I want water.",
+          "answer": "Gusto ko og tubig.",
+          "meaning": "I want water.",
+          "explanation": "Gusto ko og can introduce a desired thing; spelling and usage vary by speaker."
+        },
+        {
+          "title": "Using ra",
+          "prompt": "Say: It's just nearby.",
+          "answer": "Duol ra.",
+          "meaning": "It's just nearby.",
+          "explanation": "Ra can limit or soften what is being said, similar to just."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Regional variation",
+          "text": "Bisaya/Cebuano varies across communities. Listen for local word choices and treat pronunciation guides as approximations."
+        },
+        {
+          "title": "Friendly greetings",
+          "text": "Kumusta? and Maayong buntag are useful everyday greetings. With unfamiliar people, start warmly and follow their level of formality."
+        }
+      ]
+    }
+  }
+}
