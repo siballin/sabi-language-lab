@@ -1,6 +1,7 @@
 import {SAMPLE,FIND} from './content.js'
 import {parseSubs,fmt,youtube,at,tokens,seconds} from './media.js'
-import {lang,db,events,cards,person,save,makeId,btn,main,$,dialog,modal,card,phrases,unique,esc,row,between,panel,muted,tag,title,toast,edit,add,pct,refresh} from './ui.js'
+import {lang,db,events,cards,person,save,makeId,btn,main,$,dialog,modal,card,phrases,unique,esc,row,between,panel,muted,tag,title,toast,edit,add,pct,refresh,go,findExamples} from './ui.js'
+import {playbackRange} from './examples-core.js'
 import {clipExpressions,lookUp,contains} from './coach.js'
 import {speak,recordButton,comparison} from './speech.js'
 import {quiz} from './study.js'
@@ -25,7 +26,7 @@ export function leaveWatch(){
 }
 function select(v){
  leaveWatch();media=v;person().current=v.id
- cur=0;loop=hidden=false;save();watch()
+ cur=0;loop=!!v.example;hidden=false;save();watch()
 }
 function sample(){
  return {id:'sample-'+lang,lang,name:'Sample dialogue',cues:SAMPLE[lang].map(([x,en])=>({x,en,s:null,e:null}))}
@@ -37,6 +38,17 @@ function loadVideo(id,name,yid,time){
  v.at=Date.now()
  if(time!=null)v.time=time
  select(v)
+}
+// A practice excerpt has its own record so full imported subtitles are never overwritten.
+export function openExample(h){
+ if(h.lang!==lang)return toast('Switch to the clip’s study language first.')
+ if(!Number.isFinite(h.s)||h.s<0||h.s>=86400)return toast('Invalid clip timestamp.')
+ const {s,e,preview}=playbackRange(h),key=lang+'-example-'+h.yid+'-'+s+'-'+e
+ leaveWatch()
+ const v=db.videos[key]??={id:key,lang,yid:h.yid,name:String(h.title||'Video example').slice(0,200),cues:[{x:h.x,en:h.m||'',s,e}],example:true}
+ v.cues=[{x:h.x,en:h.m||'',s,e}];v.name=String(h.title||'Video example').slice(0,200)
+ v.time=s;v.at=Date.now();v.exampleKind=h.kind;v.preview=preview;loop=true;hidden=false;cur=0
+ person().current=key;save();go('watch')
 }
 function replaceCues(cues){
  if(!cues.length)return toast('No usable lines found.')
@@ -69,11 +81,12 @@ export function watch(){
  leaveWatch()
  const prev=media
  const v=media=db.videos[person().current]||sample()
- if(prev?.id!==v.id){loop=false;hidden=false;cur=0}
+ if(prev?.id!==v.id){loop=!!v.example;hidden=false;cur=0}
  cur=Math.min(cur,Math.max(0,v.cues.length-1))
  const recent=Object.values(db.videos).filter(a=>a.lang===lang&&!a.id.startsWith('sample-')).sort((a,b)=>b.at-a.at)
  const picks=clipped()
- main.innerHTML=title('Watch')+
+ main.innerHTML=title('Watch')+row(btn('Find real examples',()=>findExamples(),'primary'))+
+ (v.example?panel('<b>'+esc(v.name)+'</b>'+muted((v.preview?'8-second practice preview; the end is approximate. ':'Timed practice excerpt. ')+(v.exampleKind==='chapter'?'Creator chapter marker, not a confirmed spoken-line boundary.':'Use the original video audio to check the context.'))+row(btn('Find another example',()=>findExamples(v.cues[0]?.x))+'<a class="btn" href="'+esc(at(v.yid,v.cues[0]?.s))+'" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>')):'')+
  panel(row(`<input id="url" aria-label="YouTube URL" placeholder="Paste a YouTube link">`+btn('Open video',()=>{
  const url=$('url').value.trim(),id=youtube(url)
  if(!id)return toast('Enter a valid HTTPS YouTube link.')
@@ -96,7 +109,7 @@ export function watch(){
  <div id="vocab"></div></div></div>
  <details class="panel"><summary>Saved media · ${recent.length} sources and ${picks.length} clips</summary>
  ${recent.map(a=>between(esc(a.name)+' · '+fmt(a.time)+btn('Resume',()=>loadVideo(a.id.slice(lang.length+1),a.name,a.yid)))).join('')}
- ${picks.map(a=>panel(`<b>${esc(a.line)}</b>${muted(esc(a.note))}`+row(btn('Play '+fmt(a.t),()=>loadVideo(a.yid,'YouTube · '+a.yid,a.yid,a.t))+btn('Card',()=>edit({x:a.line,m:a.note,src:at(a.yid,a.t)}))+btn('Delete',()=>{delete db.items[a.id];save();watch()})))).join('')}
+ ${picks.map(a=>panel(`<b>${esc(a.line)}</b>${muted(esc(a.note))}`+row(btn('Play '+fmt(a.t),()=>a.line?openExample({lang:a.lang,yid:a.yid,s:a.t,e:a.e??null,x:a.line,m:a.note,title:a.title||'Saved clip',kind:a.evidence||'bookmark'}):loadVideo(a.yid,'YouTube · '+a.yid,a.yid,a.t))+btn('Card',()=>edit({x:a.line,m:a.note,src:at(a.yid,a.t)}))+btn('Delete',()=>{delete db.items[a.id];save();watch()})))).join('')}
  ${row(btn('Bookmark a link',()=>bookmark())+btn('Open sample dialogue',()=>select(db.videos['sample-'+lang]||sample())))}</details>
  <details class="panel"><summary>Find media</summary>${muted(FIND[lang].note)}${row(FIND[lang].q.map(([a,b])=>`<a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(b)}" target="_blank" rel="noopener">${esc(a)} ↗</a>`).join(''))}</details>`
  $('videoFile').onchange=e=>{
@@ -114,7 +127,7 @@ export function watch(){
   if(!player)return
   const t=player.time(),c=v.cues[cur]
   if(Date.now()-last>10000){v.time=t;save();last=Date.now()}
-  if(loop&&c?.e!=null){if(t>=c.e)player.seek(c.s);return}
+  if(loop&&c?.e!=null){if(t>=c.e||(v.example&&t<c.s-0.75))player.seek(c.s);return}
   const i=v.cues.findIndex(a=>a.s!=null&&t>=a.s&&t<a.e)
   if(i>=0&&i!==cur)selectLine(i,false)
   if(i<0&&c?.s!=null)$('sub').textContent=''
@@ -133,7 +146,7 @@ function bookmark(){
  const link=$('link').value,yid=youtube(link)
  if(!yid)return toast('Enter a YouTube link.')
  const t=$('time').value?seconds($('time').value):parseInt(new URL(link).searchParams.get('t'))||0
- if(!Number.isFinite(t)||t<0)return toast('Check the time.')
+ if(!Number.isFinite(t)||t<0||t>=86400)return toast('Check the time.')
  const id=makeId()
  db.items[id]={kind:'clip',id,lang,yid,t,line:$('phrase').value,note:$('memo').value,at:Date.now()}
  save();modal.close();watch()

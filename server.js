@@ -6,7 +6,8 @@ import {readBackup} from './memory.js'
 import {pathToFileURL} from 'node:url'
 import {ollamaProvider} from './local-provider.js'
 import {dateOK,validIndex,validPack} from './daily-schema.js'
-const allowed=new Set('index.html style.css mark.svg coast.svg app.js memory.js media.js voice.js speech.js storage.js study.js settings.js content.js offline-content.js coach.js ui.js tutor.js watch.js progress.js sw.js daily.js daily-schema.js local-chat.js ceb-voice.js ceb-voice-core.js ceb-voice-worker.js'.split(' '))
+import {validExampleIndex} from './examples-core.js'
+const allowed=new Set('index.html style.css mark.svg coast.svg app.js memory.js media.js voice.js speech.js storage.js study.js settings.js content.js offline-content.js coach.js ui.js tutor.js watch.js progress.js sw.js daily.js daily-schema.js local-chat.js ceb-voice.js ceb-voice-core.js ceb-voice-worker.js examples.js examples-core.js'.split(' '))
 const mime={html:'text/html',css:'text/css',js:'text/javascript',svg:'image/svg+xml',json:'application/json'}
 export function server({token=process.env.SABI_TOKEN,dir=process.env.SABI_DATA||'.sabi',localAI=false,provider=ollamaProvider(),remoteDaily=false}={}){
  let busy=false,aiBusy=false
@@ -19,6 +20,16 @@ export function server({token=process.env.SABI_TOKEN,dir=process.env.SABI_DATA||
   try{
    const file=req.url.split('?')[0].slice(1)||'index.html'
    if(req.method==='GET'&&allowed.has(file))return send(200,await readFile(new URL(file,import.meta.url)),mime[file.split('.').pop()])
+   if(req.method==='GET'&&file==='examples/index.json'){
+    if(remoteDaily){
+     try{
+      const r=await fetch('https://siballin.github.io/sabi-language-lab/'+file,{redirect:'error',signal:AbortSignal.timeout(4000)})
+      if(r.ok){const data=await r.json();if(validExampleIndex(data)){downloaded.set(file,data);return send(200,data)}}
+     }catch{}
+     if(downloaded.has(file))return send(200,downloaded.get(file))
+    }
+    return send(200,await readFile(new URL(file,import.meta.url)),mime.json)
+   }
    const day=/^daily\/(index|\d{4}-\d{2}-\d{2})\.json$/.exec(file)?.[1]
    if(req.method==='GET'&&day&&(day==='index'||dateOK(day))){
     if(remoteDaily){

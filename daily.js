@@ -1,4 +1,4 @@
-import {lang,main,$,title,panel,row,between,btn,muted,esc,tag,edit,add,toast,go,person,save} from './ui.js'
+import {lang,main,$,title,panel,row,between,btn,muted,esc,tag,edit,add,toast,go,person,save,findExamples} from './ui.js'
 import {validIndex,validPack} from './daily-schema.js'
 import {startDaily} from './tutor.js'
 import {speak} from './speech.js'
@@ -26,7 +26,7 @@ export async function daily(){
   if(!pack){pack=await json(date+'.json',ctrl.signal);if(!validPack(pack,date))throw Error('Invalid daily pack');cache.set(date,pack)}
   if(ctrl.signal.aborted||l!==lang)return
   const p=pack.languages[l]
-  const expression=(v,slang=false)=>panel(between('<h3>'+esc(v.x)+'</h3>'+btn('Hear',()=>speak(v.x),'ghost'))+muted(esc(v.r))+'<p>'+esc(v.m)+'</p>'+muted(esc(v.w))+(slang?tag(v.g):'')+row(btn('Save word',()=>edit({...v,src:'Daily '+date},()=>{}))))
+  const expression=(v,slang=false)=>panel(between('<h3>'+esc(v.x)+'</h3>'+btn('Hear',()=>speak(v.x),'ghost'))+muted(esc(v.r))+'<p>'+esc(v.m)+'</p>'+muted(esc(v.w))+(slang?tag(v.g):'')+row(btn('Save word',()=>edit({...v,src:'Daily '+date},()=>{}))+btn('Find in videos',()=>findExamples(v.x))))
   const all=[...p.vocabulary,...p.slang]
   main.innerHTML=title('Daily practice','Fresh conversations, vocabulary, slang, grammar and culture.')+
    panel(between('<div><h2>'+esc(date)+'</h2>'+muted(date===today?'Today’s pack':'Published pack · available even if today’s pack is not ready yet.')+'</div>'+ '<label>Choose a pack<select id="pack-date">'+dates.map(d=>'<option '+(d===date?'selected':'')+'>'+esc(d)+'</option>').join('')+'</select></label>')+row(btn('Save & practice all words',()=>quiz(all.map(v=>({c:add({...v,src:'Daily '+date}),skill:'Recall'}))),'primary')+btn('Latest pack',()=>{picked='';daily()})))+

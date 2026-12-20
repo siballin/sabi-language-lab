@@ -1,6 +1,6 @@
 import {courses,lesson,PRE,LANG} from './content.js'
 import {day,record,norm,skills,due,plan,dateKey} from './memory.js'
-import {db,lang,person,cards,card,events,phrases,add,edit,unique,save,refresh,main,$,esc,go,btn,tag,title,muted,panel,between,row,opt,dialog,modal,toast,meter,icon,pct} from './ui.js'
+import {db,lang,person,cards,card,events,phrases,add,edit,unique,save,refresh,main,$,esc,go,btn,tag,title,muted,panel,between,row,opt,dialog,modal,toast,meter,icon,pct,findExamples} from './ui.js'
 import {speak,dictate,recordButton,stopSpeech,comparison} from './speech.js'
 import {collection,topics,contains} from './coach.js'
 import {settings} from './settings.js'
@@ -45,7 +45,7 @@ export function today(){
 }
 function featured(){
  const list=phrases(),o=list[Math.floor(Date.now()/day)%list.length]
- return `<h2>${esc(o.x)}</h2><p>${esc(o.m)}</p>`+row(btn('Hear',()=>speak(o.x))+btn(card(o.x)?'Edit card':'Save phrase',()=>edit(o)))
+ return `<h2>${esc(o.x)}</h2><p>${esc(o.m)}</p>`+row(btn('Hear',()=>speak(o.x))+btn(card(o.x)?'Edit card':'Save phrase',()=>edit(o))+btn('Find in videos',()=>findExamples(o.x)))
 }
 export function learn(){
  const p=person()
@@ -67,7 +67,7 @@ function placement(){
 }
 export function unit(i){
  const a=here()[i],examples=lesson(lang,i)
- main.innerHTML=title(a[0])+panel(tag('Lesson '+(i+1))+`<h2>${esc(a[1])}</h2>`,'mint')+`<div class="pair">${examples.map(o=>panel(`<div class="big">${esc(o.x)}</div>${muted(esc(o.r))}<p>${esc(o.m)}</p>`+row(btn('Listen',()=>speak(o.x))+btn('Save & edit',()=>edit(o,()=>unit(i)))))).join('')}</div>`+row(btn('Practice this lesson',()=>{
+ main.innerHTML=title(a[0])+panel(tag('Lesson '+(i+1))+`<h2>${esc(a[1])}</h2>`,'mint')+`<div class="pair">${examples.map(o=>panel(`<div class="big">${esc(o.x)}</div>${muted(esc(o.r))}<p>${esc(o.m)}</p>`+row(btn('Listen',()=>speak(o.x))+btn('Save & edit',()=>edit(o,()=>unit(i)))+btn('Find in videos',()=>findExamples(o.x))))).join('')}</div>`+row(btn('Practice this lesson',()=>{
  const cs=examples.map(add)
  quiz([...cs.map(c=>({c,skill:'Read'})),...cs.map(c=>({c,skill:'Recall'}))],i)
  },'primary')+btn('All lessons',learn))
@@ -86,7 +86,7 @@ export function explore(){
  let themed=[]
  function show(){
  const q=$('search').value.toLowerCase(),g=$('category').value
- $('grid').innerHTML=list.filter(o=>(g==='All'||g==='My deck'&&card(o.x)||g==='Collection'&&themed.includes(o.x)||g===o.g)&&[o.x,o.m,o.r,o.w,o.ex].join(' ').toLowerCase().includes(q)).map(o=>panel(between(`<span class="tag ${o.g==='rude'?'rude':''}">${esc(o.g||'Saved')}</span>`+btn('Hear',()=>speak(o.x),'ghost'))+`<h2>${esc(o.x)}</h2>${muted(esc(o.r))}<p>${esc(o.m||'Add a meaning')}</p>${muted(esc(o.w||o.note||''))}${o.ex?'<p>'+esc(o.ex)+'</p>':''}`+row(btn(card(o.x)?'Edit':'Save',()=>edit(o,show))+btn('Practice',()=>{if(!o.m)return edit(o);quiz([{c:add(o),skill:'Recall'}])},'primary')))).join('')||muted('No matches. Try another word or filter.')
+ $('grid').innerHTML=list.filter(o=>(g==='All'||g==='My deck'&&card(o.x)||g==='Collection'&&themed.includes(o.x)||g===o.g)&&[o.x,o.m,o.r,o.w,o.ex].join(' ').toLowerCase().includes(q)).map(o=>panel(between(`<span class="tag ${o.g==='rude'?'rude':''}">${esc(o.g||'Saved')}</span>`+btn('Hear',()=>speak(o.x),'ghost'))+`<h2>${esc(o.x)}</h2>${muted(esc(o.r))}<p>${esc(o.m||'Add a meaning')}</p>${muted(esc(o.w||o.note||''))}${o.ex?'<p>'+esc(o.ex)+'</p>':''}`+row(btn(card(o.x)?'Edit':'Save',()=>edit(o,show))+btn('Practice',()=>{if(!o.m)return edit(o);quiz([{c:add(o),skill:'Recall'}])},'primary')+btn('Find in videos',()=>findExamples(o.x))))).join('')||muted('No matches. Try another word or filter.')
  }
  $('search').oninput=show;$('category').onchange=show;show()
 }
@@ -162,7 +162,7 @@ export function quiz(queue,unitIndex){
    ${m==='Speak'||m==='Dictation'?comparison(c.x,typed):''}
    <h2>${esc(c.x)}</h2><p>${esc(c.r)} · ${esc(c.m)}</p>${muted(esc(c.ex||c.use||''))}
    ${/^https:\/\/www\.youtube\.com\//.test(c.src)?`<a href="${esc(c.src)}" target="_blank" rel="noopener">Open source clip</a>`:''}
-   ${row(btn('Listen',hear)+btn('Edit',()=>edit(c,()=>db.items[c.id]?step():refresh()))+(m==='Use'&&typed?btn('Check phrase',el=>{
+   ${row(btn('Listen',hear)+btn('Edit',()=>edit(c,()=>db.items[c.id]?step():refresh()))+btn('Find in videos',()=>findExamples(c.x))+(m==='Use'&&typed?btn('Check phrase',el=>{
      $('useFeedback').textContent=contains(typed,c.x,lang)?'Your answer contains the target expression. Compare the context with the example and rate your own answer.':'The exact expression was not found. An inflected or differently worded answer may still be valid. Compare your attempt with the model.'
      el.remove()
    }):''))}

@@ -1,5 +1,5 @@
 import {SCENES} from './content.js'
-import {db,person,lang,main,$,save,btn,row,between,tag,panel,esc,title,muted,toast,dialog,modal,add,edit,makeId,cards,phrases,go,opt} from './ui.js'
+import {db,person,lang,main,$,save,btn,row,between,tag,panel,esc,title,muted,toast,dialog,modal,add,edit,makeId,cards,phrases,go,opt,findExamples} from './ui.js'
 import {repeatSteps,phraseSteps,lookUp,exactAnswer} from './coach.js'
 import {record} from './memory.js'
 import {weak} from './study.js'
@@ -72,13 +72,13 @@ function messages(){
   if(m.kind==='prompt')return `<div class="bubble">
   ${m.text?'<b>'+esc(m.text)+'</b>':''}
   ${p.help?muted(esc(m.en)):''}${muted(esc(m.task))}
-  ${row((m.text?btn('Hear',()=>speak(m.text),'ghost'):'')+(m===last?btn('Show hint',()=>{m.hint=true;save();messages()},'ghost'):''))}
+  ${row((m.text?btn('Hear',()=>speak(m.text),'ghost')+btn('Find in videos',()=>findExamples(m.text),'ghost'):'')+(m===last?btn('Show hint',()=>{m.hint=true;save();messages()},'ghost'):''))}
   ${m.hint?muted('Model: '+esc(m.answer)):''}</div>`
   if(m.kind==='feedback')return `<div class="bubble">
   <b>${m.match&&!m.hint?'Exact match':m.hint?'Model shown':'Compare with the model'}</b>
   <p>${esc(m.answer)}</p>${p.reading!==false?muted(esc(m.reading)):''}${muted(esc(m.meaning))}
   ${!m.match?muted('Other natural replies may be valid. Rate your first attempt yourself.'):''}
-  ${row(btn('Hear answer',()=>speak(m.answer),'ghost')+btn('Edit card',()=>edit({x:m.answer,m:m.meaning,r:m.reading},messages),'ghost'))}
+  ${row(btn('Hear answer',()=>speak(m.answer),'ghost')+btn('Edit card',()=>edit({x:m.answer,m:m.meaning,r:m.reading},messages),'ghost')+btn('Find in videos',()=>findExamples(m.answer),'ghost'))}
   ${m.rated?tag(m.grade>=2?'Successful':'Needs practice'):m===last?row(btn('Needs practice',()=>rate(m,0))+btn('Got it',()=>rate(m,2),'primary',m.hint?'disabled':'')):''}
   </div>`
   if(m.kind==='done')return panel('<h3>Dialogue complete</h3>'+muted('Review the report or repeat the conversation.')+btn('Practice again',()=>{const steps=p.guidedSteps;archive();p.guidedSteps=steps;advance(0)}),'mint')

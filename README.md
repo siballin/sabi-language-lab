@@ -21,6 +21,12 @@ Open http://127.0.0.1:8080/. No install or build step is required to run Sabi.
 - **Progress:** Review practice history, mistakes, activity, recordings and challenges.
 - **Daily:** Dated packs of conversations, vocabulary, informal language, grammar and cultural notes. Save expressions directly to your deck and rehearse the dialogues. The starter pack is bundled; opened packs remain available offline while the browser retains its cache.
 
+## Real-world examples
+
+From Watch, or the Find in videos button on expressions, search the public timestamp index and every timed YouTube transcript you imported. Add a permitted SRT/VTT/plain text transcript with a YouTube URL. Matches across up to three adjacent cues retain the source timestamps. Practice clip opens a separate looping excerpt in Watch without replacing the full transcript; bookmark useful examples. YouGlish links support Japanese, Korean and Spanish; Cebuano uses the local library and YouTube search. A search result is not a verified timestamp unless a timed source provides it. No scraping, video downloads, paid service or automatic upload of your private transcripts.
+
+`examples/index.json` is a version 1 public index. Each entry requires `lang` (ja, ko, ceb, es), `yid` (11-character YouTube ID), `title`, `creator`, `kind` (transcript or chapter), `source` (HTTPS evidence page), `x` (short target phrase), `m` (English meaning), `s` (verified start seconds), `e` (verified end seconds or null), and `verified` (ISO date). Validation lives in `examples-core.js`. A chapter is a creator-published marker, not a verified utterance. If the end is unavailable, the app labels an approximate 8-second preview. Publish only short phrase metadata, not third-party transcripts, include source attribution, and preserve prior entries. Video playback needs internet and videos may restrict embedding.
+
 ## Optional unlimited local AI tutor
 
 Install [Ollama](https://ollama.com/download), ensure the `ollama` command is on PATH, and install a local model. For a powerful GPU, Qwen3 14B is a reasonable starting point; use an existing installed model or a smaller Qwen3 8B model if memory is limited.

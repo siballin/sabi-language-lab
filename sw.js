@@ -1,5 +1,5 @@
-const cache='sabi-studio-v3.2.0'
-const assets=['./','index.html','app.js','speech.js','voice.js','study.js','settings.js','tutor.js','progress.js','media.js','watch.js','content.js','coach.js','offline-content.js','ui.js','storage.js','memory.js','daily.js','daily-schema.js','local-chat.js','ceb-voice.js','ceb-voice-core.js','ceb-voice-worker.js','daily/index.json','daily/2026-12-20.json','style.css','mark.svg','coast.svg']
+const cache='sabi-studio-v3.3.0'
+const assets=['./','index.html','app.js','speech.js','voice.js','study.js','settings.js','tutor.js','progress.js','media.js','watch.js','content.js','coach.js','offline-content.js','ui.js','storage.js','memory.js','daily.js','daily-schema.js','local-chat.js','ceb-voice.js','ceb-voice-core.js','ceb-voice-worker.js','examples.js','examples-core.js','examples/index.json','daily/index.json','daily/2026-12-20.json','style.css','mark.svg','coast.svg']
 const runtimeBase='https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/'
 const runtimeUrls=new Set(['ort.wasm.min.mjs','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.wasm'].map(f=>runtimeBase+f))
 const urls=new Set(assets.map(a=>new URL(a,self.location).href))

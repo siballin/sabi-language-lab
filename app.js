@@ -7,17 +7,18 @@ import {settings,backup} from './settings.js'
 import {stopSpeech} from './speech.js'
 import {daily,leaveDaily} from './daily.js'
 import {localChat,cancelLocal} from './local-chat.js'
-const pages={today,learn,watch,explore,practice,tutor,daily,progress,local:localChat}
+import {examples,leaveExamples} from './examples.js'
+const pages={today,learn,watch,explore,practice,tutor,daily,progress,local:localChat,examples}
 const alias={slang:'explore',review:'practice'}
 function clean(){
- leaveWatch();cancelChat();cancelLocal();leaveDaily();stopSpeech()
+ leaveWatch();cancelChat();cancelLocal();leaveDaily();leaveExamples();stopSpeech()
 }
 let previousDue
 function render(){
  clean();reset();modal.close()
  const hash=location.hash.slice(1),view=Object.hasOwn(pages,hash)?hash:Object.hasOwn(alias,hash)?alias[hash]:'today'
  $('lang').value=lang
- $('nav').innerHTML=Object.keys(pages).filter(k=>k!=='local').map(k=>`<a href="#${k}" ${k===view||k==='tutor'&&view==='local'?'aria-current="page"':''}>${k[0].toUpperCase()+k.slice(1)}</a>`).join('')
+ $('nav').innerHTML=Object.keys(pages).filter(k=>!['local','examples'].includes(k)).map(k=>`<a href="#${k}" ${k===view||k==='tutor'&&view==='local'||k==='watch'&&view==='examples'?'aria-current="page"':''}>${k[0].toUpperCase()+k.slice(1)}</a>`).join('')
  $('nav').querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'nearest'})
  pages[view]()
  document.title='Sabi · '+view[0].toUpperCase()+view.slice(1)

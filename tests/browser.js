@@ -12,7 +12,7 @@ const unwanted=[]
 await p.route('**/*',async route=>{
  const request=route.request(),url=new URL(request.url()),path=url.pathname.slice(1)||'index.html'
  if(url.hostname!=='localhost'||request.method()!=='GET'||path.startsWith('api/')){unwanted.push(request.url());return route.abort()}
- if(!/^[\w.-]+$/.test(path)&&!/^daily\/(index|\d{4}-\d{2}-\d{2})\.json$/.test(path))return route.abort()
+ if(!/^[\w.-]+$/.test(path)&&!/^daily\/(index|\d{4}-\d{2}-\d{2})\.json$/.test(path)&&path!=='examples/index.json')return route.abort()
  return route.fulfill({path:fileURLToPath(new URL('../'+path,import.meta.url))})
 })
 const click=name=>p.getByRole('button',{name,exact:true}).first().click()
@@ -146,6 +146,23 @@ try{
  await click('Find phrases')
  assert.match(await p.locator('#grid').innerText(),/Train|Station|ticket/i)
  console.log('PASS dictionary, collections and all routes at three viewport sizes')
+ await p.selectOption('#lang','es')
+ await nav('Watch');await click('Find real examples')
+ await p.getByText('Public examples and your local transcripts are ready.',{exact:true}).waitFor()
+ await p.fill('#example-query','buenos dias');await click('Search clips')
+ assert.match(await p.locator('#example-results').innerText(),/Buenos días/)
+ assert.match(await p.locator('#example-results').innerText(),/chapter marker/)
+ await click('Add a video transcript')
+ await p.fill('#example-url','https://www.youtube.com/watch?v=abcdefghijk')
+ await p.fill('#example-title','Local test video')
+ await p.fill('#example-transcript','0:10 ¿Dónde está la estación? || Where is the station?\n0:15 Gracias. || Thanks.')
+ await click('Index transcript')
+ await p.fill('#example-query','donde esta');await click('Search clips')
+ assert.match(await p.locator('#example-results').innerText(),/Imported transcript/)
+ assert.match(await p.locator('#example-results').innerText(),/Where is the station/)
+ await click('Bookmark')
+ await p.getByText('Clip bookmarked in Watch.',{exact:true}).waitFor()
+ console.log('PASS public timestamps, accent-insensitive search, local transcript index and bookmark')
  assert.deepEqual(unwanted,[],'Unexpected external or API requests')
  assert.deepEqual(errors,[])
 }finally{await browser.close()}

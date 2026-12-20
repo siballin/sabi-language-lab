@@ -54,7 +54,9 @@ export function dialog(t,s){
 }
 export const db=await openDB().catch(e=>{main.textContent='Could not open your saved data. No data was replaced. '+e.message;throw e})
 export let lang=Object.hasOwn(LANG,localStorage.getItem('sabi:lang'))?localStorage.getItem('sabi:lang'):'ja'
-export const change=l=>{lang=l;localStorage.setItem('sabi:lang',l)}
+export let exampleQuery=''
+export const setExampleQuery=q=>{exampleQuery=String(q||'').slice(0,160)}
+export const change=l=>{lang=l;exampleQuery='';localStorage.setItem('sabi:lang',l)}
 export const person=()=>profile(db,lang)
 export const cards=()=>Object.values(db.items).filter(c=>c.lang===lang&&c.kind==='card')
 export const events=()=>db.events.filter(e=>e.lang===lang)
@@ -67,6 +69,7 @@ export function go(v){
  if(location.hash==='#'+v)refresh()
  else location.hash=v
 }
+export function findExamples(q=''){setExampleQuery(q);go('examples')}
 export const refresh=()=>window.dispatchEvent(new Event('sabi-render'))
 export function edit(o={},after=refresh){
  const old=card(o.x||'')
