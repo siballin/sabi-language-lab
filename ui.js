@@ -22,6 +22,15 @@ export function btn(label,fn,cls='',extra=''){
  return `<button type="button" class="${cls}" data-action="${id}" ${extra}>${label}</button>`
 }
 export function reset(){actions.clear()}
+// Discard handlers after transcript rows, search results or dialog buttons disappear.
+const cleanup=new MutationObserver(changes=>{
+ for(const change of changes)for(const node of change.removedNodes){
+  if(node.nodeType!==1||node.isConnected)continue
+  if(node.dataset.action)actions.delete(+node.dataset.action)
+  for(const b of node.querySelectorAll('[data-action]'))actions.delete(+b.dataset.action)
+ }
+})
+cleanup.observe(document.body,{childList:true,subtree:true})
 document.addEventListener('click',async e=>{
  const el=e.target.closest('[data-action]')
  if(!el)return
@@ -60,7 +69,7 @@ export function go(v){
 export const refresh=()=>window.dispatchEvent(new Event('sabi-render'))
 export function edit(o={},after=refresh){
  const old=card(o.x||'')
- const a={...o,...old}
+ const a={...o,...old,m:old?.m||o.m,r:old?.r||o.r}
  dialog(old?'Edit expression':'Save expression',`<div class="stack">
  <label>Expression<input id="expression" value="${esc(a.x)}"></label>
  <label>Meaning<input id="meaning" value="${esc(a.m)}"></label>
@@ -72,7 +81,7 @@ export function edit(o={},after=refresh){
   if(!x||!m)return toast('Add both the expression and its meaning.')
   if(card(x)&&card(x)!==old)return toast('That expression is already saved.')
   const data={x,m,r:$('reading').value.trim(),ex:$('example').value.trim(),note:$('note').value.trim()}
-  if(old)Object.assign(old,data)
+  if(old){upsert(db,lang,o);Object.assign(old,data)}
   else add({...a,...data})
   save();modal.close();after();toast('Saved to your deck.')
  },'primary')+(old?btn('Delete',()=>{
@@ -81,5 +90,4 @@ export function edit(o={},after=refresh){
  },'danger'):''))}</div>`)
 }
 export const unique=arr=>[...new Map(arr.map(c=>[c.x,c])).values()]
-export const byId=id=>db.items[id]
 export const makeId=uid

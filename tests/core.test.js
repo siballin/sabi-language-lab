@@ -108,3 +108,9 @@ test('merge keeps lessons, corrections and chat when a profile already exists',(
  assert.equal(a.people.es.fixes.length,2)
  assert.equal(a.people.es.chat[0].text,'Hola')
 })
+
+import {compareTranscript} from '../voice.js'
+test('word feedback handles punctuation, repetitions and omissions',()=>{
+ assert.deepEqual(compareTranscript('¿Cómo llego al estadio?','Cómo llego estadio','es'),{missing:['al'],extra:[],total:4,matched:3})
+ assert.deepEqual(compareTranscript('hola','Hola hola','es').extra,['Hola'])
+})

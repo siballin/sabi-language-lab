@@ -55,7 +55,7 @@ export function server({token=process.env.SABI_TOKEN,key=process.env.ANTHROPIC_A
   }catch(e){send(e instanceof SyntaxError?400:500,{})}
  })
 }
-if(import.meta.url===pathToFileURL(process.argv[1]).href){
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const port=Number(process.env.PORT||8080)
  server().listen(port,'127.0.0.1',()=>console.log('Sabi is ready at http://127.0.0.1:'+port))
 }

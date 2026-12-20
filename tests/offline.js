@@ -1,0 +1,65 @@
+// Integration check for the real HTTP server, offline cache and sync path.
+import {server} from '../server.js'
+import {createRequire} from 'node:module'
+import {mkdtemp,rm} from 'node:fs/promises'
+import {join} from 'node:path'
+import {tmpdir} from 'node:os'
+import assert from 'node:assert/strict'
+const {chromium}=createRequire(import.meta.url)('playwright')
+const browser=await chromium.launch({channel:process.env.CHROME_CHANNEL||'chrome',args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']})
+const dir=await mkdtemp(join(tmpdir(),'sabi-http-'))
+const host=server({token:'local-test',dir})
+try{
+ await new Promise(resolve=>host.listen(0,'127.0.0.1',resolve))
+ const origin='http://127.0.0.1:'+host.address().port
+ const page=await browser.newPage()
+ page.setDefaultTimeout(5000)
+ const errors=[]
+ page.on('pageerror',e=>errors.push(e))
+ page.on('response',r=>{if(!r.ok())errors.push(r.url())})
+ const click=name=>page.getByRole('button',{name,exact:true}).first().click()
+ await page.goto(origin)
+ await page.waitForSelector('.hero')
+ await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.active)
+ await page.selectOption('#lang','es')
+ await click('Settings')
+ await page.locator('details summary').first().click()
+ await page.fill('#serverToken','local-test')
+ await click('Save settings')
+ await click('Settings')
+ await click('Upload to server')
+ await page.locator('dialog').waitFor({state:'hidden'})
+ assert.equal((await (await fetch(origin+'/api/sync',{headers:{authorization:'Bearer local-test'}})).json()).revision,1)
+ console.log('PASS live HTTP server and authenticated browser sync')
+ await page.reload()
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller)
+ await page.getByRole('link',{name:'Progress'}).click()
+ await click('Record myself')
+ await page.waitForSelector('button:text-is("Stop recording")')
+ await page.waitForTimeout(800)
+ await click('Stop recording')
+ await page.waitForSelector('#take audio')
+ await page.locator('#archive summary').click()
+ await page.waitForSelector('#recordings audio')
+ await page.reload()
+ await page.locator('#archive summary').click()
+ await page.waitForSelector('#recordings audio')
+ await click('Remove')
+ await page.waitForSelector('#recordings audio',{state:'detached'})
+ console.log('PASS simulated microphone recording, persistence and removal')
+ await page.getByRole('link',{name:'Today'}).click()
+ await page.context().setOffline(true)
+ await page.reload()
+ await page.waitForSelector('.hero')
+ await click('Start lesson')
+ await click('Practice this lesson')
+ await click('Check answer')
+ await click('Good')
+ assert.equal(await page.inputValue('#lang'),'es')
+ assert.deepEqual(errors,[])
+ console.log('PASS offline reload, new lesson and review without a network')
+}finally{
+ await browser.close()
+ host.close()
+ await rm(dir,{recursive:true,force:true})
+}

@@ -1,7 +1,7 @@
 import {LANG,spanishVoices} from './content.js'
 import {lang,person,toast,$,btn,esc,row,muted,makeId} from './ui.js'
 import {saveAudio,recordings,eraseAudio} from './storage.js'
-import {selectVoice} from './voice.js'
+import {selectVoice,compareTranscript} from './voice.js'
 export function speechCode(){return lang==='es'?spanishVoices[person().region]||'es':LANG[lang].bcp}
 export function speak(x){
  const bcp=speechCode()
@@ -18,6 +18,14 @@ export function stopSpeech(){
  recognizer?.abort()
  window.speechSynthesis?.cancel()
  urls.forEach(u=>URL.revokeObjectURL(u));urls=[]
+}
+export function comparison(text,transcript){
+ if(!transcript.trim()||!Intl.Segmenter)return ''
+ const result=compareTranscript(text.slice(0,600),transcript.slice(0,600),lang)
+ if(!result.total)return ''
+ const missed=result.missing.length?'<p>Try again · '+esc(result.missing.join(' · '))+'</p>':''
+ const extra=result.extra.length?'<p>Other words heard · '+esc(result.extra.join(' · '))+'</p>':''
+ return '<b>'+result.matched+' of '+result.total+' words matched in order</b>'+missed+extra+muted('This compares the transcript with the phrase. Speech recognition can mishear you.')
 }
 export function dictate(field){
  const API=window.SpeechRecognition||window.webkitSpeechRecognition
@@ -46,7 +54,7 @@ export function recordButton(phrase,output='take'){
    r.onstop=async()=>{
     release();el.textContent='Record again'
     const a={id:makeId(),at:Date.now(),lang:l,x:phrase,blob:new Blob(chunks,{type:r.mimeType})}
-    if(here===session&&$(output))$(output).innerHTML=player(a)
+    if(here===session&&el.isConnected&&$(output))$(output).innerHTML=player(a)
     try{await saveAudio(a);toast('Recording saved on this device.')}catch{toast('Recording could not be saved.')}
    }
    r.start();el.textContent='Stop recording'

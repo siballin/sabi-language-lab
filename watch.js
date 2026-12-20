@@ -1,10 +1,10 @@
 import {SAMPLE,FIND} from './content.js'
 import {parseSubs,fmt,youtube,at,tokens,seconds} from './media.js'
-import {lang,db,person,save,makeId,btn,main,$,dialog,modal,card,phrases,unique,esc,row,between,panel,muted,tag,title,toast,edit,add,pct,refresh} from './ui.js'
+import {lang,db,events,cards,person,save,makeId,btn,main,$,dialog,modal,card,phrases,unique,esc,row,between,panel,muted,tag,title,toast,edit,add,pct,refresh} from './ui.js'
 import {ask} from './ai.js'
-import {speak,recordButton} from './speech.js'
+import {speak,recordButton,comparison} from './speech.js'
 import {quiz} from './study.js'
-import {record,norm} from './memory.js'
+import {record,norm,plan} from './memory.js'
 let player,media,cur=0,loop=false,hidden=false,timer,epoch=0,localURL,localID,loading
 const source=(v,c)=>v.yid?at(v.yid,c.s):v.name
 const key=(v,c)=>JSON.stringify([v.lang,v.id,c.x])
@@ -31,6 +31,7 @@ function sample(){
  return {id:'sample-'+lang,lang,name:'Sample dialogue',cues:SAMPLE[lang].map(([x,en])=>({x,en,s:null,e:null}))}
 }
 function loadVideo(id,name,yid,time){
+ leaveWatch()
  const k=lang+'-'+id
  const v=db.videos[k]??={id:k,lang,name,yid,cues:[],time:0}
  v.at=Date.now()
@@ -40,7 +41,7 @@ function loadVideo(id,name,yid,time){
 function replaceCues(cues){
  if(!cues.length)return toast('No usable lines found.')
  if(media.id.startsWith('sample-'))loadVideo(makeId(),'Pasted dialogue')
- media.cues=cues;cur=0;loop=false;hidden=false;media.at=Date.now();save();watch()
+ media.cues=cues;delete media.lesson;cur=0;loop=false;hidden=false;media.at=Date.now();save();watch()
 }
 function clipped(){
  return Object.values(db.items).filter(c=>c.kind==='clip'&&c.lang===lang).sort((a,b)=>b.at-a.at)
@@ -66,9 +67,11 @@ async function attach(){
 }
 export function watch(){
  leaveWatch()
+ const prev=media
  const v=media=db.videos[person().current]||sample()
+ if(prev?.id!==v.id){loop=false;hidden=false;cur=0}
  cur=Math.min(cur,Math.max(0,v.cues.length-1))
- const recent=Object.values(db.videos).filter(a=>a.lang===lang).sort((a,b)=>b.at-a.at)
+ const recent=Object.values(db.videos).filter(a=>a.lang===lang&&!a.id.startsWith('sample-')).sort((a,b)=>b.at-a.at)
  const picks=clipped()
  main.innerHTML=title('Watch')+
  panel(row(`<input id="url" aria-label="YouTube URL" placeholder="Paste a YouTube link">`+btn('Open video',()=>{
@@ -94,7 +97,7 @@ export function watch(){
  <details class="panel"><summary>Saved media · ${recent.length} sources and ${picks.length} clips</summary>
  ${recent.map(a=>between(esc(a.name)+' · '+fmt(a.time)+btn('Resume',()=>loadVideo(a.id.slice(lang.length+1),a.name,a.yid)))).join('')}
  ${picks.map(a=>panel(`<b>${esc(a.line)}</b>${muted(esc(a.note))}`+row(btn('Play '+fmt(a.t),()=>loadVideo(a.yid,'YouTube · '+a.yid,a.yid,a.t))+btn('Card',()=>edit({x:a.line,m:a.note,src:at(a.yid,a.t)}))+btn('Delete',()=>{delete db.items[a.id];save();watch()})))).join('')}
- ${btn('Bookmark a link',()=>bookmark())}</details>
+ ${row(btn('Bookmark a link',()=>bookmark())+btn('Open sample dialogue',()=>select(db.videos['sample-'+lang]||sample())))}</details>
  <details class="panel"><summary>Find media</summary>${muted(FIND[lang].note)}${row(FIND[lang].q.map(([a,b])=>`<a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(b)}" target="_blank" rel="noopener">${esc(a)} ↗</a>`).join(''))}</details>`
  $('videoFile').onchange=e=>{
   const f=e.target.files[0];if(!f)return
@@ -152,16 +155,20 @@ function renderLines(){
  $('cues').innerHTML=v.cues.map((c,i)=>btn(`<small>${fmt(c.s)||i+1}</small><span>${hidden?'••••':esc(c.x)+'<small>'+esc(c.en)+'</small>'}</span>`,()=>selectLine(i),cur===i?'selected':'',`id="line-${i}"`)).join('')||muted('Add your transcript to get started.')
  selected()
  if(hidden){$('vocab').innerHTML='';return}
- const words=[...new Set(v.cues.flatMap(c=>tokens(c.x,lang)))],known=words.filter(x=>card(x))
+ const words=[...new Set(v.cues.flatMap(c=>tokens(c.x,lang)))]
+ const deck=new Map(cards().map(o=>[o.x,o]))
+ const known=words.filter(x=>deck.has(x))
  const lookup=new Map(phrases().map(a=>[a.x,a]))
- const matches=words.map(x=>card(x)||lookup.get(x)).filter(c=>c?.m)
- const ready=v.cues.filter(c=>c.en||card(c.x)?.m)
+ const matches=words.map(x=>deck.get(x)||lookup.get(x)).filter(c=>c?.m)
+ const ready=v.cues.filter(c=>c.en||deck.get(c.x)?.m)
  $('vocab').innerHTML=panel('<h3>Clip practice</h3>'+muted(pct(known.length,words.length)+' of unique words saved · '+ready.length+' translated lines')+
  row(btn('Quiz this clip',()=>{
- const cs=unique([...ready.map(c=>toCard(v,c)),...matches]).slice(0,12)
+ const cs=unique([...ready.slice(0,12).map(c=>toCard(v,c)),...matches]).slice(0,12)
  if(!cs.length)return toast('Break down a line or save a meaning first.')
  leaveWatch();quiz(cs.map((c,i)=>({c:add(c),skill:i%2?'Recall':'Read'})))
  },'primary')+btn('Extract phrases',()=>extract(v)))+
+ row(btn(v.lesson?'Resume clip lesson':'Make a lesson with Claude',()=>clipLesson(v)))+
+ muted('The lesson uses up to 60 lines from your current position and saves eight expressions or fewer.')+
  muted('Green means recalled, yellow means saved, peach means new.'))
 }
 function toCard(v,c){
@@ -177,13 +184,16 @@ function selected(){
  $('sub').textContent=hidden?'':c?.x||''
  if(!c){box.innerHTML='';return}
  const note=db.notes[key(v,c)]
- const words=note?.words||tokens(c.x,lang).map(x=>({w:x,meaning:phrases().find(o=>o.x===x)?.m}))
- const action=row(btn('Hear',()=>speak(c.x))+recordButton(c.x)+btn('Dictation',()=>{
+ const glossary=phrases()
+ const words=note?.words||tokens(c.x,lang).map(x=>({w:x,meaning:glossary.find(o=>o.x===x)?.m}))
+ const action=row(btn('Hear',()=>{if(player&&c.s!=null)player.seek(c.s);else speak(c.x)})+recordButton(c.x)+btn('Dictation',()=>{
  dialog('What did you hear?','<textarea id="dictate"></textarea>'+row(btn('Replay',()=>{if(player&&c.s!=null)player.seek(c.s);else speak(c.x)})+btn('Check',()=>{
- const right=norm(c.x)===norm($('dictate').value)
+ const attempt=$('dictate').value.trim()
+ if(!attempt)return toast('Type what you heard first.')
+ const right=norm(c.x)===norm(attempt)
  const o=add(toCard(v,c))
  record(db,o,'Write',right?2:0,0);save()
- dialog(right?'Match':'Compare the original',`<p>${esc(c.x)}</p>`+muted(esc(c.en))+btn('Edit card',()=>edit(o,renderLines)))
+ dialog(right?'Match':'Compare the original',`<p>${esc(c.x)}</p>`+comparison(c.x,attempt)+muted(esc(c.en))+btn('Edit card',()=>edit(o,renderLines)))
  },'primary')))
  }))
  box.innerHTML=panel((hidden?'<h3>Listen for the words</h3>':`<div class="big">${esc(c.x)}</div><p>${esc(c.en||card(c.x)?.m)}</p>${row(words.map(w=>tokenButton(w,c,v)).join(''))}`+
@@ -199,6 +209,39 @@ async function explain(v,c){
  db.notes[k]=n;c.en=n.natural
  if(card(c.x))add(toCard(v,c))
  save();if(v===media&&$('cues'))renderLines()
+}
+async function clipLesson(v){
+ if(!v.cues.length)return toast('Add a transcript first.')
+ const transcript=v.cues
+ if(!v.lesson){
+  const lines=v.cues.slice(cur,cur+60)
+  const known=cards().filter(c=>c.tracks.Recall?.wins&&lines.some(a=>a.x.includes(c.x))).map(c=>c.x).slice(0,40)
+  const result=await ask('Choose up to eight expressions from these lines. Select useful expressions for the learner goal and avoid known items. Copy x exactly. Give a short English meaning m and reading r. Also give a conversation task in English that requires these phrases.',{level:person().level,goal:person().goal,known,lines:lines.map(c=>c.x)},{task:'',items:[{x:'',m:'',r:''}]})
+  if(v!==media||!$('cues')||v.cues!==transcript||hidden)return
+  const items=unique((result.items||[]).filter(o=>typeof o.x==='string'&&o.x&&typeof o.m==='string'&&o.m&&lines.some(c=>c.x.includes(o.x)))).slice(0,8)
+  if(!items.length)return toast('No matching phrases. Choose a different line.')
+  v.lesson={items,task:String(result.task||person().goal)}
+  if(v.id.startsWith('sample-'))db.videos[v.id]=v
+  person().current=v.id
+  save();renderLines()
+ }
+ const {task,items}=v.lesson
+ const saveItems=()=>items.map(({x,r,m})=>{
+  const c=v.cues.find(a=>a.x.includes(x))
+  return add({x,r,m,video:v.id,src:source(v,c),ex:c.x,s:c.s,e:c.e})
+ })
+ dialog('Clip lesson',muted(esc(task))+items.map(o=>between('<b>'+esc(o.x)+'</b>'+esc(o.m))).join('')+
+ row(btn('Save & practice',()=>{
+  const set=saveItems(),queue=plan(set,events(),8)
+  modal.close();leaveWatch()
+  quiz(queue.length?queue:set.map(c=>({c,skill:'Recall'})))
+ },'primary')+btn('Use in roleplay',()=>{
+  const p=person()
+  if(p.chat.length)p.history.unshift({at:Date.now(),chat:p.chat,mode:p.mode,scene:p.scene})
+  p.chat=[];p.mode='Roleplay';p.scene='Custom';p.custom=task;p.objective=task
+  p.focus=saveItems().map(c=>c.id)
+  save();modal.close();location.hash='tutor'
+ })))
 }
 async function extract(v){
  const data=await ask('Extract up to eight useful expressions from the transcript for this learner. Use only text in the transcript.',{level:person().level,lines:v.cues.slice(0,120).map(c=>c.x)},{items:[{x:'',m:'',r:''}]})

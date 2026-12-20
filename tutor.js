@@ -10,7 +10,7 @@ function archive(){
  const p=person()
  cancelChat()
  if(p.chat.length)p.history.unshift({at:Date.now(),chat:p.chat,mode:p.mode,scene:p.scene})
- p.chat=[]
+ p.chat=[];p.focus=[]
  save()
 }
 function history(){
@@ -54,7 +54,10 @@ export function tutor(){
  $('say').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&!e.shiftKey){e.preventDefault();$('submit').click()}}
  messages()
 }
-const targets=()=>[...new Set([...weak(),...cards().slice(-8).reverse()])].slice(0,6)
+function targets(){
+ const focus=(person().focus||[]).map(id=>db.items[id]).filter(c=>c?.lang===lang)
+ return [...new Set([...focus,...weak(),...cards().slice(-8).reverse()])].slice(0,8)
+}
 function messages(){
  const p=person(),box=$('chat')
  if(!box)return
@@ -79,7 +82,7 @@ async function send(opening){
   const reply=await ask('Act as the requested conversation partner. Use the target language with a separate English translation and reading. Introduce practice targets naturally. For roleplay stay in character and introduce a complication. Assess only the latest learner message. Leave fix and why empty unless correcting a real mistake. Mark goal true only if the learner met the roleplay objective. List only targets used correctly by the learner in their latest turn. Ask a follow-up.',{mode:p.mode,scenario:p.mode==='Roleplay'?(p.scene==='Custom'?p.custom:p.scene):'',goal,focus,style:p.tone,level:p.level,interests:p.interests,opening,chat:p.chat.slice(-14).map(m=>({speaker:m.me?'learner':'partner',line:m.text}))},{text:'',en:'',reading:'',fix:'',why:'',meaning:'English meaning of correction',used:[],goal:false})
   if(current!==version)return
   if(typeof reply.text!=='string'||!reply.text)throw Error('Try a shorter message.')
-  const used=focus.filter(x=>text.includes(x)&&reply.used?.includes(x))
+  const used=focus.filter(x=>text.includes(x)&&card(x)&&Array.isArray(reply.used)&&reply.used.includes(x))
   p.chat.push({...reply,goal:p.mode==='Roleplay'&&reply.goal===true,me:false,at:Date.now(),used})
   for(const x of used)record(db,card(x),'Use',2,0)
   if(text&&reply.fix)p.fixes.unshift({id:makeId(),at:Date.now(),original:text,correct:reply.fix,why:reply.why,m:reply.meaning})

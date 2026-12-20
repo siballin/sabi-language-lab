@@ -14,7 +14,7 @@ await p.route('**/*',async route=>{
  if(path==='api/lesson'){
   calls++
   const req=lastRequest=route.request().postDataJSON()
-  const reply=req.system.includes('Spanish')?{text:'¿Qué tal?',en:'How’s it going?',used:[]}:req.system.includes('Explain the selected')?{natural:'Hello',reading:'hello',words:[],grammar:'Greeting'}:{text:'안녕하세요',en:'Hello',fix:'안녕하세요',why:'Use the polite form',meaning:'Hello',used:[]}
+  const reply=req.system.includes('Choose up to eight')?{task:'Ask for train directions',items:[{x:'tren',r:'trehn',m:'train'},{x:'not in the clip',m:'reject'}]}:req.system.includes('Spanish')?{text:'¿Qué tal?',en:'How’s it going?',used:[]}:req.system.includes('Explain the selected')?{natural:'Hello',reading:'hello',words:[],grammar:'Greeting'}:{text:'안녕하세요',en:'Hello',fix:'안녕하세요',why:'Use the polite form',meaning:'Hello',used:[]}
   return route.fulfill({json:{content:[{type:'text',text:JSON.stringify(reply)}],usage:{input_tokens:5,output_tokens:5}}})
  }
  if(!/^[\w.-]+$/.test(path))return route.abort()
@@ -106,6 +106,21 @@ try{
  await click('Settings');assert.equal(await p.inputValue('#region'),'Dominican Republic');await click('Close')
  await nav('Tutor');assert.match(await text(),/Qué tal/)
  console.log('PASS export and import across two browser origins')
+ await nav('Watch');await click('Make a lesson with Claude')
+ await p.getByText('Ask for train directions',{exact:true}).waitFor()
+ assert.doesNotMatch(await p.locator('dialog').innerText(),/not in the clip/)
+ await click('Use in roleplay')
+ await p.locator('#custom').waitFor()
+ assert.equal(await p.inputValue('#custom'),'Ask for train directions')
+ await click('Start with a prompt')
+ await p.locator('.bubble').waitFor()
+ assert.ok(JSON.parse(lastRequest.messages[0].content).focus.includes('tren'))
+ await nav('Watch');const before=calls;await click('Resume clip lesson')
+ assert.equal(calls,before)
+ await click('Save & practice');await click('Check answer');await click('Again')
+ await nav('Progress')
+ assert.match(await text(),/tren/)
+ console.log('PASS generated clip lesson, grounding, roleplay handoff and adaptive practice')
  for(const width of [360,768,1366]){
   await p.setViewportSize({width,height:850})
   for(const tab of ['Today','Learn','Watch','Explore','Practice','Tutor','Progress']){

@@ -1,15 +1,20 @@
 import {courses,lesson,PRE,LANG} from './content.js'
 import {day,record,norm,skills,due,plan,dateKey} from './memory.js'
 import {db,lang,person,cards,card,events,phrases,add,edit,unique,save,refresh,main,$,esc,go,btn,tag,title,muted,panel,between,row,opt,dialog,modal,toast,meter,icon,pct} from './ui.js'
-import {speak,dictate,recordButton,stopSpeech} from './speech.js'
-import {generate} from './ai.js'
+import {speak,dictate,recordButton,stopSpeech,comparison} from './speech.js'
+import {ask,generate} from './ai.js'
 import {settings} from './settings.js'
 
 const modes=['Read','Recall','Listen','Dictation','Gap fill','Build','Speak','Use']
 const skillOf=m=>({'Gap fill':'Write',Build:'Write',Dictation:'Write',Write:'Write'}[m]||m)
 const line=(ic,name,detail,action)=>`<div class="listitem"><div class="icon">${icon(ic)}</div><div class="grow"><b>${esc(name)}</b>${muted(esc(detail))}</div>${action}</div>`
 const here=()=>courses[lang]
-const nextUnit=()=>here().findIndex((_,i)=>!person().units.includes(i))
+const nextUnit=()=>{
+ const p=person()
+ const start=p.placement||0
+ const recommended=here().findIndex((_,i)=>i>=start&&!p.units.includes(i))
+ return recommended>=0?recommended:here().findIndex((_,i)=>!p.units.includes(i))
+}
 export const weak=()=>cards().filter(c=>Object.values(c.tracks).some(t=>t.tries&&(!t.reps||t.wins/t.tries<.75)))
 const mixed=()=>plan(cards(),events(),Math.max(3,Math.ceil(person().minutes/2)))
 export const dueTotal=()=>cards().filter(c=>c.m&&skills.some(k=>(c.tracks[k]?.due||0)<=Date.now())).length
@@ -19,7 +24,8 @@ export function today(){
  const queue=mixed(),first=queue.length?()=>quiz(queue):i>=0?()=>unit(i):()=>go('explore')
  const daily=btn(queue.length?'Start review '+icon('arrow'):i>=0?'Start lesson '+icon('arrow'):'Find new words '+icon('arrow'),first,'primary')
  const clips=Object.values(db.videos).filter(v=>v.lang===lang).sort((a,b)=>b.at-a.at)
- const focus=weak()[0]
+ const misses=new Set(weak())
+ const focus=queue.find(({c})=>misses.has(c))?.c
  const mins=Math.max(1,Math.floor(p.minutes/4))
  main.innerHTML=`<section class="hero"><div class="copy"><div class="eyebrow kicker">${esc(LANG[lang].name)} · ${p.minutes} min plan</div>
  <h1>${({es:'¡Hola!',ja:'こんにちは',ko:'안녕하세요',ceb:'Kumusta!'})[lang]}</h1>
@@ -54,7 +60,7 @@ function placement(){
     hits.push(m===o.m);i++
     if(i<here().length)return step()
     const n=hits.filter(Boolean).length,level=n<4?'Beginner':n<7?'Intermediate':'Advanced',first=hits.indexOf(false)
-    dialog('Your starting point',`<p>${n} of ${i} correct on these starter items. Try ${first<0?'media practice':here()[first][0]} next.</p>`+muted('This sets tutor difficulty. Lessons stay available.')+btn('Use '+level,()=>{person().level=level;save();modal.close();first<0?go('watch'):unit(first)},'primary'))
+    dialog('Your starting point',`<p>${n} of ${i} correct on these starter items. Try ${first<0?'media practice':here()[first][0]} next.</p>`+muted('This sets tutor difficulty. Lessons stay available.')+btn('Use '+level,()=>{person().level=level;person().placement=Math.max(0,first);save();modal.close();first<0?go('watch'):unit(first)},'primary'))
   }))).join('')}</div>`)
  }
  step()
@@ -127,6 +133,7 @@ export function quiz(queue,unitIndex){
   const expected=['Listen','Read'].includes(m)?c.m:m==='Gap fill'?pieces[gap]:c.x
   const hear=()=>speak(c.x)
   const tiles=pieces.slice().sort(()=>Math.random()-.5)
+  if(tiles.length>1&&tiles.every((x,i)=>x===pieces[i]))tiles.push(tiles.shift())
   main.innerHTML=between(tag(m+' · '+(index+1)+' / '+queue.length)+btn('End session',refresh,'ghost'))+
   meter(index,queue.length,'Session progress')+
   panel(`<div class="big">${esc(prompt)}</div>${audio||m==='Speak'?row(btn('Play audio',hear)):''}
@@ -135,19 +142,36 @@ export function quiz(queue,unitIndex){
   <textarea id="answer" aria-label="Your answer" placeholder="${m==='Speak'?'Optional voice transcript':'Type your answer or recall it aloud'}" autocomplete="off"></textarea>
   ${row(btn('Voice input',()=>dictate('answer'))+btn('Hint',()=>{hint=true;$('hint').textContent=Array.from(expected)[0]+'…'})+btn('Check answer',check,'primary'))}
   <p id="hint"></p><div id="feedback" class="stack"></div>`,'prompt')
-  if(audio&&!hear())$('hint').textContent='Audio unavailable. Choose Read or use a clip in Watch.'
+  if(audio&&!hear()){
+   $('hint').textContent='Audio unavailable. Use an original clip in Watch or switch to reading.'
+   $('hint').insertAdjacentHTML('afterend',row(btn('Switch to reading',()=>{queue[index]={c,skill:'Read'};step()})))
+  }
   $('answer').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();check()}}
   function check(){
    if(checked)return
    checked=true
    const typed=$('answer').value.trim(),match=norm(typed)===norm(expected)
+   const seconds=Math.round((Date.now()-start)/1000)
+   $('answer').readOnly=true
    $('feedback').innerHTML=panel(`<b>${m==='Use'?'Check your phrasing':typed&&match?'Exact match':typed?'Compare your answer':'Self-check'}</b>
+   ${m==='Speak'||m==='Dictation'?comparison(c.x,typed):''}
    <h2>${esc(c.x)}</h2><p>${esc(c.r)} · ${esc(c.m)}</p>${muted(esc(c.ex||c.use||''))}
    ${/^https:\/\/www\.youtube\.com\//.test(c.src)?`<a href="${esc(c.src)}" target="_blank" rel="noopener">Open source clip</a>`:''}
-   ${row(btn('Listen',hear)+btn('Edit',()=>edit(c,step)))}
+   ${row(btn('Listen',hear)+btn('Edit',()=>edit(c,()=>db.items[c.id]?step():refresh()))+(m==='Use'&&typed?btn('Get tutor feedback',async el=>{
+     const p=person(),box=$('useFeedback')
+     const r=await ask('Check whether this sentence uses the target phrase correctly. Explain one improvement. Return an empty correction if correct.',{target:c.x,attempt:typed},{feedback:'',correction:'',meaning:''})
+     if(!el.isConnected)return
+     box.textContent=[r.feedback,r.correction,r.meaning].filter(Boolean).join(' · ')
+     if(r.correction){
+      p.fixes.unshift({id:crypto.randomUUID(),at:Date.now(),original:typed,correct:r.correction,why:r.feedback,m:r.meaning})
+      save()
+     }
+     el.remove()
+   }):''))}
+   <p id="useFeedback"></p>
    ${muted(hint?'A hint limits this attempt to Hard.':'Rate your first try. Equivalent wording counts.')}
    ${row(['Again','Hard','Good','Easy'].map((g,n)=>btn(g,()=>{
-     record(db,c,skill,n,Math.round((Date.now()-start)/1000),hint)
+     record(db,c,skill,n,seconds,hint)
      if(n>=2&&!hint)hits++
      save();index++;step()
    },n===2?'primary':'',hint&&n>=2?'disabled':'')).join(''))}`,'mint')
