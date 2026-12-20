@@ -61,9 +61,9 @@ test('Cebuano speech never substitutes Finnish or Filipino',()=>{
  assert.equal(selectVoice(list,'ceb-PH'),undefined)
  assert.equal(selectVoice([...list,{lang:'ceb_PH'}],'ceb-PH').lang,'ceb_PH')
 })
-test('personal server enforces authentication, sync revisions, limits and private data',async()=>{
+test('personal server enforces authentication, sync revisions, private data and no paid route',async()=>{
  const dir=await mkdtemp(join(tmpdir(),'sabi-test-'))
- const s=server({dir,key:'test',token:'session',provider:async()=>Response.json({content:[]})})
+ const s=server({dir,token:'session'})
  const request=(url,method='GET',data,token='session')=>new Promise(resolve=>{
  const req=Readable.from(data?[Buffer.from(JSON.stringify(data))]:[])
  Object.assign(req,{url,method,headers:{authorization:'Bearer '+token}})
@@ -77,9 +77,9 @@ test('personal server enforces authentication, sync revisions, limits and privat
   assert.equal((await request('/api/sync','PUT',change)).status,200)
   assert.equal((await request('/api/sync','PUT',change)).status,409)
   assert.equal(JSON.parse((await request('/api/sync')).body).revision,1)
-  const data={model:'claude-haiku-5-5',system:'hello',messages:[{content:'hi'}]}
-  for(let i=0;i<12;i++)assert.equal((await request('/api/lesson','POST',data)).status,200)
-  assert.equal((await request('/api/lesson','POST',data)).status,429)
+  assert.equal((await request('/api/lesson','POST',{})).status,404)
+  assert.equal((await request('/ai.js')).status,404)
+  assert.equal((await request('/models.js')).status,404)
  }finally{await rm(dir,{recursive:true,force:true})}
 })
 
@@ -113,4 +113,24 @@ import {compareTranscript} from '../voice.js'
 test('word feedback handles punctuation, repetitions and omissions',()=>{
  assert.deepEqual(compareTranscript('¿Cómo llego al estadio?','Cómo llego estadio','es'),{missing:['al'],extra:[],total:4,matched:3})
  assert.deepEqual(compareTranscript('hola','Hola hola','es').extra,['Hola'])
+})
+
+import {localLibrary,collection,clipExpressions,lookUp,contains,repeatSteps,exactAnswer} from '../coach.js'
+test('offline coach covers every scenario and all four languages',()=>{
+ for(const l of Object.keys(LANG)){
+  assert.ok(localLibrary(l).length>=60)
+  for(const scene of SCENES[l]){
+   const steps=repeatSteps(l,scene)
+   assert.ok(steps.length>=2)
+   assert.ok(steps.every(x=>x.text&&x.en&&x.task&&x.answer&&x.meaning))
+  }
+  assert.ok(collection(l,'Travel').length>0)
+ }
+ assert.equal(lookUp('es','Tren.').entry.m,'Train')
+ assert.equal(lookUp('es','xyzunknown').entry,undefined)
+ assert.equal(contains('entrenamiento','tren','es'),false)
+ assert.ok(exactAnswer('¿hola?','Hola'))
+ assert.equal(clipExpressions('es',[{x:'Tren directo'}]).find(c=>c.x==='tren').m,'Train')
+ assert.deepEqual(parseSubs('0:01 Hola || Hello')[0],{s:1,e:5,x:'Hola',en:'Hello'})
+ assert.equal(clipExpressions('ko',[{x:'unknown',en:'My translation'}])[0].m,'My translation')
 })

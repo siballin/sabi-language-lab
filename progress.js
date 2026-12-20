@@ -2,7 +2,6 @@ import {db,lang,person,main,cards,events,btn,tag,title,pct,muted,row,between,pan
 import {skills,day,dateKey} from './memory.js'
 import {weak,retryWeak,quiz} from './study.js'
 import {history,recordButton} from './speech.js'
-import {costs} from './ai.js'
 import {download} from './settings.js'
 const win=e=>e.grade>=2
 const ratio=a=>pct(a.filter(win).length,a.length)
@@ -66,10 +65,8 @@ export function progress(){
  const a=events(),p=person(),all=cards(),tried=a.filter(e=>e.seconds>0),recent=a.filter(e=>e.at>Date.now()-7*day)
  const previous=a.filter(e=>e.at<=Date.now()-7*day&&e.at>Date.now()-14*day)
  const active=all.filter(c=>['Recall','Speak','Use'].some(k=>c.tracks[k]?.wins)).length
- const usage=db.usage.filter(e=>e.lang===lang)
- const dollars=usage.reduce((s,e)=>{const [x,y]=costs[e.model]||[0,0];return s+(x*e.input+y*e.output)/1e6},0)
  const task=['Describe what you ate today.','Tell a friend about a show you watched.','Talk about your plans for tomorrow.','Explain how to get to your favorite restaurant.','Introduce someone in your family.','Retell a scene in your own words.','Describe your favorite sport.'][Math.floor(Date.now()/day)%7]
- main.innerHTML=title('Your progress','Success includes Good or Easy ratings without hints, correct dictations and usage recognized by the tutor. A dash means there is no evidence yet.')+
+ main.innerHTML=title('Your progress','Success includes Good or Easy ratings without hints, correct dictations and exact model answers in guided conversations. A dash means there is no evidence yet.')+
  `<div class="stats">${stat(all.length,'Saved phrases')+stat(active,'Produced successfully')+stat(ratio(a.filter(e=>e.late)),'Delayed recall')+stat(tried.length?Math.round(tried.reduce((s,e)=>s+e.seconds,0)/tried.length)+'s':'—','Mean response time')}</div>`+
  `<div class="pair">${panel('<h2>Skill breakdown</h2>'+skills.map(k=>{
  const sub=a.filter(e=>e.skill===k)
@@ -84,7 +81,7 @@ export function progress(){
  ${challenges()}
  <details class="panel"><summary>Media & vocabulary</summary>${Object.values(db.videos).filter(v=>v.lang===lang).map(v=>between(esc(v.name)+tag(all.filter(c=>c.video===v.id).length+' saved'))).join('')||muted('Load a video in Watch to track its vocabulary.')}
  ${all.slice(-20).reverse().map(c=>between(esc(c.x)+tag(skills.filter(k=>c.tracks[k]?.wins).length+' / 6 skills'))).join('')}</details>
- <details class="panel"><summary>Claude usage</summary>${muted(usage.length+' requests · '+usage.reduce((n,e)=>n+e.input+e.output,0)+' tokens · $'+dollars.toFixed(4)+' estimated standard cost. Check actual charges with the provider.')}</details>`
+`
  $('archive').ontoggle=()=>{if($('archive')?.open)history()}
  $('pack').onchange=async e=>{
   try{

@@ -2,7 +2,7 @@ import {courses,lesson,PRE,LANG} from './content.js'
 import {day,record,norm,skills,due,plan,dateKey} from './memory.js'
 import {db,lang,person,cards,card,events,phrases,add,edit,unique,save,refresh,main,$,esc,go,btn,tag,title,muted,panel,between,row,opt,dialog,modal,toast,meter,icon,pct} from './ui.js'
 import {speak,dictate,recordButton,stopSpeech,comparison} from './speech.js'
-import {ask,generate} from './ai.js'
+import {collection,topics,contains} from './coach.js'
 import {settings} from './settings.js'
 
 const modes=['Read','Recall','Listen','Dictation','Gap fill','Build','Speak','Use']
@@ -76,12 +76,17 @@ export function unit(i){
 export function explore(){
  const list=unique([...phrases(),...cards()])
  main.innerHTML=title('Explore','Search by phrase, meaning or reading. Save expressions to review them across skills.')+
- panel(row(`<input id="search" aria-label="Search expressions" placeholder="Search expressions…"><select aria-label="Filter" id="category">${opt(['All','My deck','Generated','slang','casual','polite','rude','lesson','dialogue'])}</select>`+btn('New card',()=>edit())))+
- `<details class="panel"><summary>Generate a themed collection with Claude</summary><div class="row"><input aria-label="Collection topic" id="topic" value="${esc(person().interests)}" placeholder="Everyday vocabulary, idioms, family…">${btn('Generate eight',async()=>{await generate($('topic').value||'Everyday conversation');explore();$('category').value='Generated';$('category').onchange()},'primary')}</div>${row([...PRE[lang],'Filler words','Idioms','Essential verbs','Regional speech'].map(x=>btn(esc(x),()=>$('topic').value=x)).join(''))}</details>
+ panel(row(`<input id="search" aria-label="Search expressions" placeholder="Search expressions…"><select aria-label="Filter" id="category">${opt(['All','My deck','Collection','vocabulary','slang','casual','polite','rude','lesson','dialogue'])}</select>`+btn('New card',()=>edit())))+
+ `<details class="panel"><summary>Build a themed collection</summary><div class="row"><input aria-label="Collection topic" id="topic" value="${esc(person().interests)}" placeholder="Travel, food, sports, music…">${btn('Find phrases',()=>{
+ const a=collection(lang,$('topic').value,[...cards(),...phrases()],24)
+ themed=a.map(c=>c.x);$('search').value='';$('category').value='Collection';show()
+ if(!a.length)toast('No built-in phrases match that topic. Try Travel or Everyday.')
+ },'primary')}</div>${row(topics.map(x=>btn(esc(x),()=>{$('topic').value=x;const a=collection(lang,x,[...cards(),...phrases()],24);themed=a.map(c=>c.x);$('search').value='';$('category').value='Collection';show()})).join(''))}${muted('Collections use bundled and saved expressions. You can also add your own.')}</details>
  <div class="cards" id="grid"></div>`
+ let themed=[]
  function show(){
  const q=$('search').value.toLowerCase(),g=$('category').value
- $('grid').innerHTML=list.filter(o=>(g==='All'||g==='My deck'&&card(o.x)||g==='Generated'&&o.topic||g===o.g)&&[o.x,o.m,o.r,o.w,o.ex].join(' ').toLowerCase().includes(q)).map(o=>panel(between(`<span class="tag ${o.g==='rude'?'rude':''}">${esc(o.g||'Saved')}</span>`+btn('Hear',()=>speak(o.x),'ghost'))+`<h2>${esc(o.x)}</h2>${muted(esc(o.r))}<p>${esc(o.m||'Add a meaning')}</p>${muted(esc(o.w||o.note||''))}${o.ex?'<p>'+esc(o.ex)+'</p>':''}`+row(btn(card(o.x)?'Edit':'Save',()=>edit(o,show))+btn('Practice',()=>{if(!o.m)return edit(o);quiz([{c:add(o),skill:'Recall'}])},'primary')))).join('')||muted('No matches. Try another word or filter.')
+ $('grid').innerHTML=list.filter(o=>(g==='All'||g==='My deck'&&card(o.x)||g==='Collection'&&themed.includes(o.x)||g===o.g)&&[o.x,o.m,o.r,o.w,o.ex].join(' ').toLowerCase().includes(q)).map(o=>panel(between(`<span class="tag ${o.g==='rude'?'rude':''}">${esc(o.g||'Saved')}</span>`+btn('Hear',()=>speak(o.x),'ghost'))+`<h2>${esc(o.x)}</h2>${muted(esc(o.r))}<p>${esc(o.m||'Add a meaning')}</p>${muted(esc(o.w||o.note||''))}${o.ex?'<p>'+esc(o.ex)+'</p>':''}`+row(btn(card(o.x)?'Edit':'Save',()=>edit(o,show))+btn('Practice',()=>{if(!o.m)return edit(o);quiz([{c:add(o),skill:'Recall'}])},'primary')))).join('')||muted('No matches. Try another word or filter.')
  }
  $('search').oninput=show;$('category').onchange=show;show()
 }
@@ -101,7 +106,7 @@ export function practice(){
  ${row(btn('Use saved cards',()=>{
  const q=$('filter').value.toLowerCase(),n=parseInt($('range').value)||Infinity
  start(pool.filter(c=>Date.now()-c.at<=n*day&&[c.x,c.m,c.w,c.note,c.src].join(' ').toLowerCase().includes(q)).slice(0,+$('limit').value))
- })+btn('Generate with Claude',async()=>{const a=await generate($('filter').value||person().goal,'Use the learner level '+person().level);start(a.map(add))}))}</details>`+
+ })+btn('Practice matching phrases',()=>{const a=collection(lang,$('filter').value,[...cards(),...phrases()],+$('limit').value);if(!a.length)return toast('No matches. Try another topic.');start(a.map(add))}))}</details>`+
  panel(between('<h2>Your deck · '+all.length+'</h2>'+btn('New card',()=>edit()))+
  (all.map(c=>{
  const t=c.tracks[skillOf(mode)]
@@ -157,15 +162,8 @@ export function quiz(queue,unitIndex){
    ${m==='Speak'||m==='Dictation'?comparison(c.x,typed):''}
    <h2>${esc(c.x)}</h2><p>${esc(c.r)} · ${esc(c.m)}</p>${muted(esc(c.ex||c.use||''))}
    ${/^https:\/\/www\.youtube\.com\//.test(c.src)?`<a href="${esc(c.src)}" target="_blank" rel="noopener">Open source clip</a>`:''}
-   ${row(btn('Listen',hear)+btn('Edit',()=>edit(c,()=>db.items[c.id]?step():refresh()))+(m==='Use'&&typed?btn('Get tutor feedback',async el=>{
-     const p=person(),box=$('useFeedback')
-     const r=await ask('Check whether this sentence uses the target phrase correctly. Explain one improvement. Return an empty correction if correct.',{target:c.x,attempt:typed},{feedback:'',correction:'',meaning:''})
-     if(!el.isConnected)return
-     box.textContent=[r.feedback,r.correction,r.meaning].filter(Boolean).join(' · ')
-     if(r.correction){
-      p.fixes.unshift({id:crypto.randomUUID(),at:Date.now(),original:typed,correct:r.correction,why:r.feedback,m:r.meaning})
-      save()
-     }
+   ${row(btn('Listen',hear)+btn('Edit',()=>edit(c,()=>db.items[c.id]?step():refresh()))+(m==='Use'&&typed?btn('Check phrase',el=>{
+     $('useFeedback').textContent=contains(typed,c.x,lang)?'Your answer contains the target expression. Compare the context with the example and rate your own answer.':'The exact expression was not found. An inflected or differently worded answer may still be valid. Compare your attempt with the model.'
      el.remove()
    }):''))}
    <p id="useFeedback"></p>

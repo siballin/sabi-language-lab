@@ -1,7 +1,9 @@
 import {spanishVoices} from './content.js'
 import {db,person,save,refresh,modal,dialog,toast,esc,$,row,btn,opt,muted,lang} from './ui.js'
 import {readBackup,merge,dateKey} from './memory.js'
-import {token,direct,model,configure,costs} from './ai.js'
+let token=''
+// Remove a legacy saved provider credential on upgrade. No provider is used.
+try{localStorage.removeItem('sabi:cfg')}catch{}
 export function download(obj,file){
  const url=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}))
  const a=document.createElement('a');a.href=url;a.download=file+'.json';a.click()
@@ -27,27 +29,21 @@ async function sync(upload){
 }
 export function settings(){
  const p=person()
- dialog('Settings',`<div class="stack"><h3>Study plan</h3>
+ dialog('Settings',`<div class="stack"><h3>Study plan</h3>${muted('Free learning · No API keys or subscriptions required.')}
  ${row(`<label>Daily minutes<select id="minutes">${opt([5,10,15,20,30,45,60,90],p.minutes)}</select></label><label>Level<select id="level">${opt(['Beginner','Intermediate','Advanced'],p.level)}</select></label>`)}
  <label>Goal<input id="goal" value="${esc(p.goal)}"></label>
  <label>Interests<input id="interests" placeholder="Food, music, sports…" value="${esc(p.interests)}"></label>
- ${lang==='es'?`<label>Spanish region<select id="region">${opt(Object.keys(spanishVoices),p.region)}</select></label>${muted('Applies to tutor conversations, generated vocabulary and voice selection. If a regional voice is unavailable, Sabi uses another installed Spanish voice.')}`:''}
+ ${lang==='es'?`<label>Spanish region<select id="region">${opt(Object.keys(spanishVoices),p.region)}</select></label>${muted('Applies to installed voice selection. Regional expressions in Explore are labeled. If a regional voice is unavailable, Sabi uses another installed Spanish voice.')}`:''}
  <label>Speech speed<select id="voiceRate">${opt([.6,.75,1,1.25],p.speed)}</select></label>
- <details class="panel"><summary>Claude & server connection</summary>
- ${muted('Optional. Use a personal server token for sync and AI. Credentials only last until you reload.')}
+ <details class="panel"><summary>Optional personal server</summary>
+ ${muted('All study features work without a server. If you run Sabi on your own computer, a server token allows manual backup sync.')}
  <label>Sabi server token<input type="password" autocomplete="off" id="serverToken"></label>
- <label>Claude model<select id="model">${opt(Object.keys(costs),model)}</select></label>
- <details><summary>Direct browser access</summary>
- ${muted('For personal use only. A direct API key is accessible to page scripts. It takes priority over server AI. Requests may cost money.')}
- <label>Anthropic session key<input type="password" autocomplete="off" id="direct"></label>
- </details>
- ${localStorage.getItem('sabi:cfg')?btn('Remove old saved API settings',el=>{localStorage.removeItem('sabi:cfg');el.remove()}):''}
  </details>
  ${btn('Save settings',()=>{
   Object.assign(p,{minutes:+$('minutes').value,level:$('level').value,goal:$('goal').value.trim(),interests:$('interests').value.trim(),speed:+$('voiceRate').value})
   if(lang==='es')p.region=$('region').value
   p.customized=true
-  configure($('serverToken').value.trim(),$('direct').value.trim(),$('model').value)
+  token=$('serverToken').value.trim()
   save();modal.close();refresh();toast('Settings saved.')
  },'primary')}
  <h3>Progress & backups</h3>
@@ -57,7 +53,7 @@ export function settings(){
  ${row(btn('Upload to server',()=>sync(true))+btn('Merge from server',()=>sync(false)))}
  ${muted('Server sync is manual and requires a configured personal server. Voice dictation may send audio to your browser’s speech service.')}
  </div>`)
- $('serverToken').value=token;$('direct').value=direct
+ $('serverToken').value=token
  $('upload').onchange=async e=>{
   const f=e.target.files[0];if(!f)return
   try{

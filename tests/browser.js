@@ -8,15 +8,10 @@ const p=await browser.newPage({serviceWorkers:'block'})
 p.setDefaultTimeout(3000)
 const errors=[]
 p.on('pageerror',e=>{console.error(e);errors.push(e)})
-let calls=0,lastRequest
+const unwanted=[]
 await p.route('**/*',async route=>{
- const path=new URL(route.request().url()).pathname.slice(1)||'index.html'
- if(path==='api/lesson'){
-  calls++
-  const req=lastRequest=route.request().postDataJSON()
-  const reply=req.system.includes('Choose up to eight')?{task:'Ask for train directions',items:[{x:'tren',r:'trehn',m:'train'},{x:'not in the clip',m:'reject'}]}:req.system.includes('Spanish')?{text:'¿Qué tal?',en:'How’s it going?',used:[]}:req.system.includes('Explain the selected')?{natural:'Hello',reading:'hello',words:[],grammar:'Greeting'}:{text:'안녕하세요',en:'Hello',fix:'안녕하세요',why:'Use the polite form',meaning:'Hello',used:[]}
-  return route.fulfill({json:{content:[{type:'text',text:JSON.stringify(reply)}],usage:{input_tokens:5,output_tokens:5}}})
- }
+ const request=route.request(),url=new URL(request.url()),path=url.pathname.slice(1)||'index.html'
+ if(url.hostname!=='localhost'||request.method()!=='GET'||path.startsWith('api/')){unwanted.push(request.url());return route.abort()}
  if(!/^[\w.-]+$/.test(path))return route.abort()
  return route.fulfill({path:fileURLToPath(new URL('../'+path,import.meta.url))})
 })
@@ -24,11 +19,12 @@ const click=name=>p.getByRole('button',{name,exact:true}).first().click()
 const nav=name=>p.getByRole('link',{name,exact:true}).click()
 const text=()=>p.locator('main').innerText()
 const seed={items:{test:{id:'test',kind:'card',x:'書く',lang:'ja',m:'write',ease:2.5,ivl:2,reps:1,due:1}}}
-await p.addInitScript(s=>{localStorage.setItem('sabi:v1',JSON.stringify(s))},seed)
+await p.addInitScript(s=>{localStorage.setItem('sabi:v1',JSON.stringify(s));localStorage.setItem('sabi:cfg',JSON.stringify({key:'legacy-fake-test'}))},seed)
 try{
  await p.goto('http://localhost:8080/')
  await p.locator('.hero').waitFor()
  assert.match(await text(),/1 saved/)
+ assert.equal(await p.evaluate(()=>localStorage.getItem('sabi:cfg')),null)
  await nav('Practice')
  await click('Start due · 1')
  await click('Check answer');await click('Good')
@@ -42,21 +38,21 @@ try{
  await p.reload();await nav('Progress');assert.match(await text(),/書く/)
  console.log('PASS v1 migration, separate schedules, reload and weakness report')
  await nav('Watch')
- await click('Paste lines');await p.fill('#lines','0:01 Hello\n0:05 Bye');await click('Use lines')
+ await click('Paste lines');await p.fill('#lines','0:01 こんにちは || Hello\n0:05 Bye || Goodbye');await click('Use lines')
  await click('Break it down');await p.getByText('Breakdown',{exact:true}).waitFor()
- await click('Break it down');assert.equal(calls,1)
+ await click('Break it down');assert.match(await text(),/Dictionary matches only/)
  await click('Save as flashcard');await click('Save')
  await click('Listen first');assert.doesNotMatch(await text(),/Hello|Bye/)
  await click('Listen first');await click('Quiz this clip');await click('Check answer');await click('Hard')
  console.log('PASS transcript, explanation cache, editing, hidden answers and clip quiz')
  await p.selectOption('#lang','ko');await nav('Tutor')
  await p.selectOption('#mode','Roleplay');await p.selectOption('#scene','Taking a taxi in Seoul')
- await p.selectOption('#level','Beginner')
+ await click('Start with a prompt')
  assert.equal(await p.inputValue('#scene'),'Taking a taxi in Seoul')
- await p.fill('#say','안녕');await click('Send');await p.locator('.bubble:not(.me)').waitFor()
- await p.reload();await p.locator('.bubble:not(.me)').waitFor()
- await nav('Progress');assert.match(await text(),/Use the polite form/)
- console.log('PASS roleplay selection, simulated Claude response, persistent corrections')
+ await p.fill('#say','안녕');await click('Send');await click('Needs practice')
+ await p.reload();await p.locator('.bubble:not(.me)').last().waitFor()
+ await nav('Progress');assert.match(await text(),/Practice the model reply/)
+ console.log('PASS roleplay selection, guided responses, persistent corrections')
  await nav('Learn');await click('Open lesson');await click('Practice this lesson')
  for(let i=0;i<4;i++){await click('Check answer');await click('Good')}
  await click('Continue');assert.match(await text(),/1 of 8 complete/)
@@ -79,11 +75,11 @@ try{
  await click('Open lesson');await click('Practice this lesson')
  for(let i=0;i<4;i++){await click('Check answer');await click('Good')}
  await click('Continue');assert.match(await text(),/1 of 12 complete/)
- await nav('Tutor');await click('Start with a prompt');await p.locator('.bubble').waitFor()
- assert.match(lastRequest.system,/Spanish of Dominican Republic/)
+ await nav('Tutor');await click('Start with a prompt');await p.locator('.bubble').last().waitFor()
+ assert.match(await text(),/Say:/)
  await nav('Watch');assert.match(await text(),/Zaragoza/)
  assert.doesNotMatch(await text(),/Hello/)
- console.log('PASS Spanish course, regional tutor prompts and language isolation')
+ console.log('PASS Spanish course, guided tutor and language isolation')
  const download=p.waitForEvent('download')
  await click('Back up my progress')
  const file=await download
@@ -104,23 +100,22 @@ try{
  await p.selectOption('#lang','es');await nav('Learn')
  assert.match(await text(),/1 of 12 complete/)
  await click('Settings');assert.equal(await p.inputValue('#region'),'Dominican Republic');await click('Close')
- await nav('Tutor');assert.match(await text(),/Qué tal/)
+ await nav('Tutor');assert.match(await text(),/Say:/)
  console.log('PASS export and import across two browser origins')
- await nav('Watch');await click('Make a lesson with Claude')
- await p.getByText('Ask for train directions',{exact:true}).waitFor()
+ await nav('Watch');await click('Make a clip lesson')
+ await p.getByText('Practice using the expressions from this clip.',{exact:true}).waitFor()
  assert.doesNotMatch(await p.locator('dialog').innerText(),/not in the clip/)
  await click('Use in roleplay')
  await p.locator('#custom').waitFor()
- assert.equal(await p.inputValue('#custom'),'Ask for train directions')
+ assert.equal(await p.inputValue('#custom'),'Practice using the expressions from this clip.')
  await click('Start with a prompt')
- await p.locator('.bubble').waitFor()
- assert.ok(JSON.parse(lastRequest.messages[0].content).focus.includes('tren'))
- await nav('Watch');const before=calls;await click('Resume clip lesson')
- assert.equal(calls,before)
+ await p.locator('.bubble').last().waitFor()
+ assert.match(await text(),/Say:/)
+ await nav('Watch');await click('Resume clip lesson')
  await click('Save & practice');await click('Check answer');await click('Again')
  await nav('Progress')
- assert.match(await text(),/tren/)
- console.log('PASS generated clip lesson, grounding, roleplay handoff and adaptive practice')
+ assert.match(await text(),/Practice history/)
+ console.log('PASS local clip lesson, grounding, roleplay handoff and adaptive practice')
  for(const width of [360,768,1366]){
   await p.setViewportSize({width,height:850})
   for(const tab of ['Today','Learn','Watch','Explore','Practice','Tutor','Progress']){
@@ -129,6 +124,17 @@ try{
    assert.ok(await p.evaluate(()=>Array.from(document.querySelectorAll('nav a')).every(a=>a.scrollWidth<=a.clientWidth+1)),tab+' nav')
   }
  }
- console.log('PASS all routes at three viewport sizes')
+ await nav('Tutor');await p.selectOption('#mode','Explain')
+ await p.fill('#say','tren');await click('Look up')
+ assert.match(await text(),/Train/)
+ await p.fill('#say','zzunknownzz');await click('Look up')
+ assert.match(await text(),/No exact dictionary entry/)
+ await nav('Explore')
+ await p.getByText('Build a themed collection',{exact:true}).click()
+ await p.fill('#topic','Travel')
+ await click('Find phrases')
+ assert.match(await p.locator('#grid').innerText(),/Train|Station|ticket/i)
+ console.log('PASS dictionary, collections and all routes at three viewport sizes')
+ assert.deepEqual(unwanted,[],'Unexpected external or API requests')
  assert.deepEqual(errors,[])
 }finally{await browser.close()}

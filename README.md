@@ -1,39 +1,39 @@
-# Sabi Language Lab
+# Sabi Language Lab — free edition
 
-Learn **Japanese, Korean, Bisaya (Cebuano) and Spanish** through short lessons, shows and conversations. The browser app has no build step. A personal Node server can add authenticated backups and Claude access.
+Learn **Japanese, Korean, Bisaya (Cebuano) and Spanish** with guided dialogues, vocabulary, lessons and media. All study features work in the browser without API keys, subscriptions or paid model calls.
 
-## Try it
+## Get started
 
-Use Node.js 22 or later. From this directory, run `npm start` and open [Sabi on localhost](http://127.0.0.1:8080/). No npm install is needed to run the app. Opening index.html directly does not support the module imports.
+Visit the GitHub Pages site or run locally with Node.js 22 or later.
 
-1. Choose a language. Edit your daily goal, level and interests under **Settings**. For Spanish, choose general Spanish or a regional preference.
-2. Start with **Learn**. The placement check recommends a lesson and sets tutor difficulty. It is a short sample of course material, not a proficiency certification.
-3. In **Watch**, use the sample dialogue or open a YouTube link and paste its transcript. For a local video, select the file first and then load SRT, VTT or text subtitles. Use the arrow keys to navigate, L to loop a timed line and H to hide the transcript. Embedded or burned-in captions are controlled by the video itself.
-4. Save a line or a word, edit its meaning and try **Quiz this clip**. With Claude connected, **Make a lesson with Claude** uses up to 60 lines from the selection. Review the suggested expressions, then practice them or try the suggested roleplay.
-5. **Explore** contains the dictionary, starter phrases and generated collections. **Practice** offers eight exercise modes and separate schedules for reading, recall, listening, writing, speaking and use in context.
-6. In **Tutor**, try a scene, request a report and save a correction. In **Progress**, review weak cards, compare recordings and exchange practice packs with a friend. Review the phrases before sharing a pack.
+```sh
+npm start
+```
 
-## Study history
+Open http://127.0.0.1:8080/. No install or build step is required to run Sabi.
 
-The scheduler is a custom interval heuristic. Again retries after a minute. Hard, Good and Easy increase the interval by different amounts. Hints cap a rating at Hard. Dictation, gap fill and sentence building train writing. Most exercises use a learner rating so equivalent translations can count. The six skill bars show observed success rates. Delayed recall counts attempts due after an interval of at least one day.
+- **Today:** A personalized daily practice plan.
+- **Learn:** 36 foundational lessons and a short placement check.
+- **Watch:** Open a YouTube clip or local video. Paste a transcript or load SRT/VTT subtitles. Loop timed lines, hide the transcript, record yourself and practice dictation. To include your own English translation, separate the phrase and meaning with `||` (for example, `0:01 Hola || Hello`).
+- **Explore:** Search the built-in vocabulary, dialogues and your saved expressions. Choose a topic to build a collection locally.
+- **Practice:** Eight exercise formats, separate spaced-repetition schedules for six skills, and weakness-based review.
+- **Tutor:** Prepared roleplays, saved-phrase rehearsal, dictionary lookup, speech practice and model-answer comparison. After each reply, rate your first attempt to update your learning history. Custom scenarios rehearse saved expressions.
+- **Progress:** Review practice history, mistakes, activity, recordings and challenges.
 
-The browser stores version 2 data in IndexedDB with a local storage fallback for study data. On the first visit at the same origin it reads the previous `sabi:v1` deck and clips without deleting them. The old shared schedule becomes the reading schedule. The other skills start independently. Use **Settings → Import backup** to merge an older JSON backup on a different origin. Matching phrases retain existing local schedules. Keep a separate export before switching browsers or clearing site storage.
+## Free learning and limitations
 
-Backups include all languages, chats, generated material, transcripts, bookmarks, notes and practice events. They exclude credentials, local video files and microphone recordings. Reopen a local video from the original file. Avoid editing in multiple tabs at once. Recordings are kept only in this browser's IndexedDB and can be removed from **Progress → Recording archive**.
+The free tutor uses prepared dialogue scripts and dictionary entries. It does not generate unrestricted conversations, translate arbitrary unfamiliar dialogue or certify grammar/pronunciation accuracy. It compares responses with model answers and lets you accept natural alternatives by self-rating. In Watch, known phrases display local dictionary meanings; translated or previously saved lines can be turned into clip lessons. For unfamiliar lines, enter a translation from a trusted source. Existing saved explanations, cards and practice history are preserved.
 
-## Optional Claude and personal sync
+Browser voice playback depends on installed voices, and speech input may use your browser's own recognition service. Neither requires a Sabi API key. YouTube playback and online speech services may require an internet connection. Local recordings, stored lessons and text practice work offline after the app is cached.
 
-For the personal server, supply a long, private `SABI_TOKEN` through the environment. Set `ANTHROPIC_API_KEY` in the server environment to enable Claude. Keep both values outside source control. Restart the server and enter only the Sabi token in **Settings → Claude & server connection**. Use a single personal token per server. Anyone with the token can access the same study data and use the configured AI account.
+## Your data
 
-- The server listens on 127.0.0.1. Set `PORT` to change the default port of 8080. A private HTTPS reverse proxy is needed to use this server remotely. This repository does not provision hosting or accounts.
-- Manual sync writes one versioned snapshot to `.sabi/progress.json`. Use `SABI_DATA` to choose a different directory outside publicly served files. When another device has uploaded changes, merge the server copy before uploading again.
-- The server limits Claude calls to 12 per minute and limits body size. Usage estimates use the standard prices recorded in `models.js`. Check your provider's billing for actual charges. Only use this as a personal service.
-- The static frontend also works on GitHub Pages at the repository root. Pages does not run the Node routes. The optional direct browser key is exposed to scripts running on the page, so prefer the server for AI. New credentials stay in memory until reload. Remove any older locally saved credentials using the cleanup button in Settings.
-- Claude features send selected text, relevant dialogue or transcript excerpts, and study targets to the provider. Video files and local recordings stay on this device. Browser voice input may use a remote recognition service. Regional voice preference depends on installed voices. If there is no matching language, use clip audio. Transcript matching can flag differences in wording but cannot measure pronunciation quality.
-- The service worker caches local app files after a successful first visit on localhost or HTTPS. Offline lessons and reviews work without an API key. YouTube, Claude, server sync and some speech services need a connection.
+Sabi keeps study data in IndexedDB, with a local storage fallback. It migrates the previous deck and clips from the same browser origin without deleting them. Settings removes the old stored API credential on upgrade. Export and import backups to move progress to another device. Backups contain transcripts, chats, vocabulary and review history but exclude credentials, local videos and microphone recordings. The recording archive stays on your device. Avoid editing in multiple tabs at once.
 
-## Verification
+## Optional personal sync
 
-Run `npm test` for the Node tests. For the browser checks, install Playwright as a development tool with `npm install --no-save --package-lock=false playwright`, have Google Chrome installed, then run `npm run test:browser`. Set `CHROME_CHANNEL` for another compatible installed channel.
+The app requires no server other than static hosting. If you run the included Node server on your own computer, set a private `SABI_TOKEN` and enter it in Settings to enable manual backup sync. The server listens on loopback (127.0.0.1) and defaults to port 8080. Backups live in `.sabi/progress.json`; set `SABI_DATA` to customize that location. Anyone with the token can access this personal backup. Remote access requires a secure private connection. GitHub Pages serves the static frontend and does not run sync routes.
 
-The browser tests use isolated browser profiles, scripted Claude replies and simulated microphone audio. The offline test starts a loopback server on a temporary port, verifies sync, then disables network access. These tests use no paid requests and do not touch a personal browser profile.
+## Testing
+
+Run `npm test` for unit tests. To run browser tests, install Playwright with `npm install --no-save --package-lock=false playwright`, have Chrome installed, then run `npm run test:browser`. Browser tests use isolated profiles and simulated microphone recordings. They check desktop/mobile, migration, guided practice, backups, and offline behavior, with no paid requests.

@@ -26,7 +26,7 @@ export function parseSubs(txt){
   let next=null
   for(const c of out.slice().reverse())if(c.s!=null){c.e=next>c.s?next:c.s+4;next=c.s}
  }
- return out
+ return out.map(c=>{const i=c.x.indexOf('||');return i<0?c:{...c,x:c.x.slice(0,i).trim(),en:c.x.slice(i+2).trim()}}).filter(c=>c.x)
 }
 export function youtube(raw){
  try{

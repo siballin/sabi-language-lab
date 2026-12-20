@@ -1,7 +1,7 @@
 import {SAMPLE,FIND} from './content.js'
 import {parseSubs,fmt,youtube,at,tokens,seconds} from './media.js'
 import {lang,db,events,cards,person,save,makeId,btn,main,$,dialog,modal,card,phrases,unique,esc,row,between,panel,muted,tag,title,toast,edit,add,pct,refresh} from './ui.js'
-import {ask} from './ai.js'
+import {clipExpressions,lookUp,contains} from './coach.js'
 import {speak,recordButton,comparison} from './speech.js'
 import {quiz} from './study.js'
 import {record,norm,plan} from './memory.js'
@@ -122,7 +122,7 @@ export function watch(){
  },180)
 }
 function paste(){
- dialog('Paste transcript',`<textarea id="lines" rows="9" placeholder="0:01 First line&#10;0:05 Next line"></textarea>`+muted('Supports SRT, VTT, plain lines and timestamps. This replaces the current transcript.')+btn('Use lines',()=>{
+ dialog('Paste transcript',`<textarea id="lines" rows="9" placeholder="0:01 First line&#10;0:05 Next line"></textarea>`+muted('Supports SRT, VTT, plain lines and timestamps. For bilingual text, separate the phrase and English meaning with ||. This replaces the current transcript.')+btn('Use lines',()=>{
  const a=parseSubs($('lines').value);modal.close();replaceCues(a)
  },'primary'))
 }
@@ -159,7 +159,7 @@ function renderLines(){
  const deck=new Map(cards().map(o=>[o.x,o]))
  const known=words.filter(x=>deck.has(x))
  const lookup=new Map(phrases().map(a=>[a.x,a]))
- const matches=words.map(x=>deck.get(x)||lookup.get(x)).filter(c=>c?.m)
+ const matches=clipExpressions(lang,v.cues.slice(cur,cur+120),[...phrases(),...cards()],12)
  const ready=v.cues.filter(c=>c.en||deck.get(c.x)?.m)
  $('vocab').innerHTML=panel('<h3>Clip practice</h3>'+muted(pct(known.length,words.length)+' of unique words saved · '+ready.length+' translated lines')+
  row(btn('Quiz this clip',()=>{
@@ -167,13 +167,14 @@ function renderLines(){
  if(!cs.length)return toast('Break down a line or save a meaning first.')
  leaveWatch();quiz(cs.map((c,i)=>({c:add(c),skill:i%2?'Recall':'Read'})))
  },'primary')+btn('Extract phrases',()=>extract(v)))+
- row(btn(v.lesson?'Resume clip lesson':'Make a lesson with Claude',()=>clipLesson(v)))+
- muted('The lesson uses up to 60 lines from your current position and saves eight expressions or fewer.')+
+ row(btn(v.lesson?'Resume clip lesson':'Make a clip lesson',()=>clipLesson(v)))+
+ muted('The lesson finds up to eight expressions using the local phrase library and translated lines.')+
  muted('Green means recalled, yellow means saved, peach means new.'))
 }
 function toCard(v,c){
  const n=db.notes[key(v,c)]||{}
- return {x:c.x,m:c.en||n.natural||card(c.x)?.m,r:n.reading,src:source(v,c),video:v.id,s:c.s,e:c.e,words:n.words,grammar:n.grammar,use:n.use,slang:n.slang,literal:n.literal}
+ const match=lookUp(lang,c.x,[...phrases(),...cards()]).entry
+ return {x:c.x,m:card(c.x)?.m||c.en||n.natural||match?.m,r:n.reading||match?.r,src:source(v,c),video:v.id,s:c.s,e:c.e,words:n.words,grammar:n.grammar,use:n.use,slang:n.slang,literal:n.literal}
 }
 function tokenButton(w,c,v){
  const saved=card(w.w)
@@ -185,7 +186,7 @@ function selected(){
  if(!c){box.innerHTML='';return}
  const note=db.notes[key(v,c)]
  const glossary=phrases()
- const words=note?.words||tokens(c.x,lang).map(x=>({w:x,meaning:glossary.find(o=>o.x===x)?.m}))
+ const words=tokens(c.x,lang).map(x=>({w:x,meaning:glossary.find(o=>o.x.toLowerCase()===x.toLowerCase())?.m}))
  const action=row(btn('Hear',()=>{if(player&&c.s!=null)player.seek(c.s);else speak(c.x)})+recordButton(c.x)+btn('Dictation',()=>{
  dialog('What did you hear?','<textarea id="dictate"></textarea>'+row(btn('Replay',()=>{if(player&&c.s!=null)player.seek(c.s);else speak(c.x)})+btn('Check',()=>{
  const attempt=$('dictate').value.trim()
@@ -197,37 +198,34 @@ function selected(){
  },'primary')))
  }))
  box.innerHTML=panel((hidden?'<h3>Listen for the words</h3>':`<div class="big">${esc(c.x)}</div><p>${esc(c.en||card(c.x)?.m)}</p>${row(words.map(w=>tokenButton(w,c,v)).join(''))}`+
- row(btn('Break it down',()=>explain(v,c),'primary')+btn(card(c.x)?'Edit card':'Save as flashcard',()=>edit(toCard(v,c),renderLines))+(v.yid?btn('Bookmark',bookmark):'')))+action+'<div id="take"></div>'+
- (!hidden&&note?`<h3>Breakdown</h3>${tag(note.register)}<p>${esc(note.natural)} · ${esc(note.reading)}</p>${muted('Literally '+esc(note.literal))}${words.map(w=>row(tokenButton(w,c,v)+esc(w.reading)+' · '+esc(w.meaning))).join('')}<p>${esc(note.grammar)}</p><p>${esc(note.slang)}</p><p>${esc(note.use)}</p>`:''))
+ row(btn('Break it down',()=>explain(v,c),'primary')+btn(card(c.x)?'Edit card':'Save as flashcard',()=>edit(toCard(v,c),()=>{c.en=card(c.x)?.m||c.en;save();renderLines()}))+(v.yid?btn('Bookmark',bookmark):'')))+action+'<div id="take"></div>'+
+ (!hidden&&note?`<h3>Breakdown</h3>${tag(note.register)}<p>${esc(note.natural)} · ${esc(note.reading)}</p>${note.literal?muted('Literally '+esc(note.literal)):''}${words.map(w=>row(tokenButton(w,c,v)+esc(w.reading)+' · '+esc(w.meaning))).join('')}<p>${esc(note.grammar)}</p><p>${esc(note.slang)}</p><p>${esc(note.use)}</p>${note.local?muted('Dictionary matches only. The meaning of an unfamiliar line requires your own translation.'):''}`:''))
 }
-async function explain(v,c){
+function explain(v,c){
  const k=key(v,c)
- if(db.notes[k])return toast('The saved explanation is below the controls.')
- const i=v.cues.indexOf(c)
- const n=await ask('Explain the selected line in context. Include social register, grammar and slang.',{line:c.x,previous:v.cues[i-1]?.x,next:v.cues[i+1]?.x},{natural:'',literal:'',reading:'',words:[{w:'',reading:'',meaning:''}],grammar:'',slang:'',use:'',register:''})
- if(!n.natural||!Array.isArray(n.words))throw Error('No breakdown returned.')
- db.notes[k]=n;c.en=n.natural
+ if(db.notes[k]&&!db.notes[k].local)return toast('The saved explanation is below the controls.')
+ const d=lookUp(lang,c.x,[...phrases(),...cards()])
+ const n={natural:card(c.x)?.m||c.en||d.entry?.m||'',reading:d.entry?.r||'',words:d.words.map(o=>({w:o.x,meaning:o.m,reading:o.r})),grammar:d.grammar,register:d.register,use:d.use,local:true}
+ if(!n.natural&&!n.words.length)return edit(toCard(v,c),()=>{c.en=card(c.x)?.m||'';save();renderLines()})
+ db.notes[k]=n
+ if(n.natural)c.en=n.natural
  if(card(c.x))add(toCard(v,c))
- save();if(v===media&&$('cues'))renderLines()
+ save();renderLines()
 }
-async function clipLesson(v){
+function clipLesson(v){
  if(!v.cues.length)return toast('Add a transcript first.')
- const transcript=v.cues
  if(!v.lesson){
   const lines=v.cues.slice(cur,cur+60)
-  const known=cards().filter(c=>c.tracks.Recall?.wins&&lines.some(a=>a.x.includes(c.x))).map(c=>c.x).slice(0,40)
-  const result=await ask('Choose up to eight expressions from these lines. Select useful expressions for the learner goal and avoid known items. Copy x exactly. Give a short English meaning m and reading r. Also give a conversation task in English that requires these phrases.',{level:person().level,goal:person().goal,known,lines:lines.map(c=>c.x)},{task:'',items:[{x:'',m:'',r:''}]})
-  if(v!==media||!$('cues')||v.cues!==transcript||hidden)return
-  const items=unique((result.items||[]).filter(o=>typeof o.x==='string'&&o.x&&typeof o.m==='string'&&o.m&&lines.some(c=>c.x.includes(o.x)))).slice(0,8)
-  if(!items.length)return toast('No matching phrases. Choose a different line.')
-  v.lesson={items,task:String(result.task||person().goal)}
+  const items=clipExpressions(lang,lines,[...phrases(),...cards()])
+  if(!items.length)return toast('No translated phrases found. Save a meaning for one or more lines first.')
+  v.lesson={items,task:'Practice using the expressions from this clip.'}
   if(v.id.startsWith('sample-'))db.videos[v.id]=v
   person().current=v.id
   save();renderLines()
  }
  const {task,items}=v.lesson
  const saveItems=()=>items.map(({x,r,m})=>{
-  const c=v.cues.find(a=>a.x.includes(x))
+  const c=v.cues.find(a=>contains(a.x,x,lang)||norm(a.x)===norm(x))||v.cues[cur]
   return add({x,r,m,video:v.id,src:source(v,c),ex:c.x,s:c.s,e:c.e})
  })
  dialog('Clip lesson',muted(esc(task))+items.map(o=>between('<b>'+esc(o.x)+'</b>'+esc(o.m))).join('')+
@@ -238,19 +236,17 @@ async function clipLesson(v){
  },'primary')+btn('Use in roleplay',()=>{
   const p=person()
   if(p.chat.length)p.history.unshift({at:Date.now(),chat:p.chat,mode:p.mode,scene:p.scene})
-  p.chat=[];p.mode='Roleplay';p.scene='Custom';p.custom=task;p.objective=task
+  p.chat=[];p.guidedSteps=null;p.mode='Roleplay';p.scene='Custom';p.custom=task;p.objective=task
   p.focus=saveItems().map(c=>c.id)
   save();modal.close();location.hash='tutor'
  })))
 }
-async function extract(v){
- const data=await ask('Extract up to eight useful expressions from the transcript for this learner. Use only text in the transcript.',{level:person().level,lines:v.cues.slice(0,120).map(c=>c.x)},{items:[{x:'',m:'',r:''}]})
- if(v!==media||!$('cues'))return
- const arr=data.items.filter(o=>o.x&&o.m&&v.cues.some(c=>c.x.includes(o.x)))
+function extract(v){
+ const arr=clipExpressions(lang,v.cues.slice(cur,cur+120),[...phrases(),...cards()],12)
  dialog('Expressions from this clip',arr.map(o=>between(esc(o.x)+' · '+esc(o.m)+btn('Save',el=>{
- const c=v.cues.find(a=>a.x.includes(o.x))
+ const c=v.cues.find(a=>contains(a.x,o.x,lang)||norm(a.x)===norm(o.x))||v.cues[cur]
  add({x:o.x,m:o.m,r:o.r,video:v.id,src:source(v,c),ex:c.x});el.textContent='Saved';renderLines()
- }))).join('')||muted('No matching phrases. Try a longer transcript.'))
+ }))).join('')||muted('No known phrases matched. Add your own translation with Save as flashcard.'))
 }
 export function watchKeys(e){
  if(!$('cues')||modal.open||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return

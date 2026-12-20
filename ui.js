@@ -1,4 +1,5 @@
-import {LANG,library} from './content.js'
+import {LANG} from './content.js'
+import {localLibrary} from './coach.js'
 import {profile,upsert,cardFor,uid} from './memory.js'
 import {openDB,persist} from './storage.js'
 export const $=id=>document.getElementById(id)
@@ -57,7 +58,7 @@ export const change=l=>{lang=l;localStorage.setItem('sabi:lang',l)}
 export const person=()=>profile(db,lang)
 export const cards=()=>Object.values(db.items).filter(c=>c.lang===lang&&c.kind==='card')
 export const events=()=>db.events.filter(e=>e.lang===lang)
-export const phrases=()=>[...library(lang),...db.generated.filter(c=>c.lang===lang)]
+export const phrases=()=>[...localLibrary(lang),...db.generated.filter(c=>c.lang===lang)]
 export const card=x=>cardFor(db,lang,x)
 export const save=()=>persist(db).catch(()=>toast('Could not save. Export a backup before closing this page.'))
 export function add(o){const c=upsert(db,lang,o);save();return c}
