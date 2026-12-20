@@ -1,174 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sabi language lab</title>
-<meta name="description" content="Learn Japanese, Korean and Bisaya through anime, K-pop variety and Filipino media: loop subtitle lines, break down slang with Claude, and review with flashcards.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Noto+Sans+JP:wght@500;700&family=Noto+Sans+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#f8f7f2">
+<title>Sabi · Language lab</title>
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header class="band"><div class="wrap">
-  <a class="logo" href="#watch"><i></i>Sabi</a>
-  <div class="langs" role="group" aria-label="Language">
-    <button data-l="ja" class="n">日本語</button>
-    <button data-l="ko" class="n">한국어</button>
-    <button data-l="ceb">Bisaya</button>
-  </div>
-  <nav>
-    <a href="#watch" data-v="watch">Watch</a>
-    <a href="#slang" data-v="slang">Slang</a>
-    <a href="#review" data-v="review">Review <span class="badge" id="due">0</span></a>
-    <a href="#tutor" data-v="tutor">Tutor</a>
-  </nav>
-  <button class="navbtn" id="setbtn">Settings</button>
+<header><div class="wrap top">
+<a href="#today" class="logo"><img alt="" src="./mark.svg">Sabi</a>
+<nav id="nav" aria-label="Main"></nav>
+<div class="tools"><select id="lang" aria-label="Study language"><option value="ja">Japanese</option><option value="ko">Korean</option><option value="ceb">Bisaya</option></select>
+<button id="settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></button></div>
 </div></header>
-
-<main>
-<!-- WATCH -->
-<section id="v-watch">
-  <div class="stage band"><div class="wrap">
-    <div>
-      <div class="screen" id="screen">
-        <video id="vid" class="hide" playsinline></video>
-        <div id="ytbox" class="hide"><div id="yt"></div></div>
-        <div class="empty" id="empty"><div><div class="tv"></div><b>Paste a YouTube link or load an episode</b>Running Man, an anime clip, a Bisaya vlog: paste the link below, then paste its transcript with Paste lines.<br>Or load a video file and its .srt or .vtt subtitles.</div></div>
-        <div class="subt" id="subt"><span class="n" id="subx"></span><small id="sube"></small></div>
-      </div>
-      <div class="ctl">
-        <span class="file"><button tabindex="-1">Load video</button><input type="file" id="fvid" accept="video/*" aria-label="Load video"></span>
-        <span class="file"><button tabindex="-1">Load subtitles</button><input type="file" id="fsub" accept=".srt,.vtt,.txt" aria-label="Load subtitles"></span>
-        <button id="bpaste">Paste lines</button>
-        <button id="bprev" aria-label="Previous line">‹ Prev</button>
-        <button id="bnext" aria-label="Next line">Next ›</button>
-        <button id="bloop" title="L">Loop line</button>
-        <button id="bblur" title="H">Listen first</button>
-        <select id="rate" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option></select>
-      </div>
-      <form class="ytrow" id="ytform"><input id="yturl" placeholder="Paste a YouTube link" inputmode="url" aria-label="YouTube link"><button type="submit">Play here</button></form>
-      <form id="pasteform" class="hide" style="margin-top:12px;display:grid;gap:8px">
-        <textarea id="pastetx" placeholder="One line per row. YouTube transcripts work too: open the video, choose More › Show transcript, copy it and paste here." class="n" style="background:#141518;border-color:#34363c;color:#fff"></textarea>
-        
-        <div class="row"><button class="pri" type="submit">Use these lines</button><button type="button" id="pastecancel">Cancel</button></div>
-      </form>
-    </div>
-    <div class="cues">
-      <header><b id="cuetitle">Lines</b><span class="note" id="cuenote"></span></header>
-      <div class="cuelist" id="cuelist"></div>
-    </div>
-  </div></div>
-
-  <div class="brk band"><div class="wrap">
-    <div>
-      <span class="mut sm">Selected line</span>
-      <div class="big n" id="selx">—</div>
-      <div class="mut" id="sele"></div>
-      <div class="row" style="margin-top:14px">
-        <button class="pri" id="bexplain">Break it down</button>
-        <button id="bhear">Hear it</button>
-        <button id="bsave">Save as flashcard</button>
-      </div>
-      <p class="mut sm" style="margin-top:14px">Keys: ← → move between lines, L loops the line, H hides subtitles so you listen first. Shadowing works best at 0.75×: loop a line, say it with the speaker, then speed up.</p>
-    </div>
-    <div class="panel" id="explain"><h3>Breakdown</h3><p class="mut">Pick a line and press Break it down. Claude gives the natural meaning, the literal one, each word, the grammar, any slang and how rude or polite it sounds.</p></div>
-  </div></div>
-
-  <div class="sec band"><div class="wrap">
-    <h2>Find clips to mine</h2>
-    <p class="mut" id="findnote"></p>
-    <div class="chips" id="find"></div>
-    <div class="grid2" style="margin-top:20px">
-      <form class="stack" id="clipform">
-        <h3>Bookmark a clip</h3>
-        <label>YouTube link<input id="curl" placeholder="https://www.youtube.com/watch?v=…" inputmode="url"></label>
-        <label>Starts at<input id="ctime" placeholder="2:15"></label>
-        <label>The line you heard<input id="cline" class="n" placeholder="What they said"></label>
-        <label>Note<input id="cnote" placeholder="Who, what show, why it's funny"></label>
-        <div class="row"><button class="pri" type="submit">Save clip</button><span class="mut sm" id="clipmsg"></span></div>
-      </form>
-      <div><h3>Your clips</h3><div class="clips" id="cliplist" style="margin-top:10px"></div></div>
-    </div>
-  </div></div>
-</section>
-
-<!-- SLANG -->
-<section id="v-slang" class="hide">
-  <div class="hero band"><div class="wrap">
-    <h2 id="slangtitle">Slang you'll actually hear</h2>
-    <p id="slangsub">Ask Claude for more on any topic. It writes each phrase with its reading, meaning, how rude it is and where you'd hear it.</p>
-    <form id="genform"><input id="gentopic" placeholder="Topic, e.g. flirting, roasting your friends, food"><button type="submit" id="genbtn">Get 8 more</button></form>
-    <div class="chips" id="genpre"></div>
-  </div></div>
-  <div class="band"><div class="wrap" style="padding-block:24px">
-    <div id="genout"></div>
-    <div class="row" style="justify-content:space-between;margin-top:8px">
-      <div class="chips" id="regf" style="margin:0"></div>
-      <input id="slangq" placeholder="Search" style="max-width:260px">
-    </div>
-    <div class="cards" id="phlist"></div>
-  </div></div>
-</section>
-
-<!-- REVIEW -->
-<section id="v-review" class="hide rev band"><div class="wrap">
-  <div>
-    <div class="row" style="justify-content:space-between;margin-bottom:12px">
-      <h2>Review</h2>
-      <div class="row"><button id="dirbtn">Native → English</button></div>
-    </div>
-    <div class="flash" id="flash"></div>
-    <div id="gradebox"></div>
-  </div>
-  <aside>
-    <div class="stat"><span>Due now</span><b id="sdue">0</b></div>
-    <div class="stat"><span>Cards in this language</span><b id="stot">0</b></div>
-    <div class="stat"><span>Learned (interval 3 weeks+)</span><b id="slearn">0</b></div>
-    <div style="margin-top:14px" id="sbar"></div>
-  </aside>
-  <div style="grid-column:1/-1">
-    <h3 style="margin:10px 0">Deck</h3>
-    <div class="scroll"><table><thead><tr><th>Phrase</th><th>Meaning</th><th>Next review</th><th></th></tr></thead><tbody id="decktb"></tbody></table></div>
-  </div>
-</div></section>
-
-<!-- TUTOR -->
-<section id="v-tutor" class="hide tut band"><div class="wrap">
-  <div>
-    <h2>Tutor</h2>
-    <p class="mut">Talk with Claude in your target language. It answers in the language, adds the reading and English, and fixes your mistakes.</p>
-    <label>Mode<select id="tmode">
-      <option value="chat">Casual chat partner</option>
-      <option value="explain">Ask about grammar or slang</option>
-      <option value="scene">Act out a scene</option>
-    </select></label>
-    <label style="margin-top:10px" id="tscenel">Scene<select id="tscene"></select></label>
-    <label style="margin-top:10px">Level<select id="tlevel"><option>Beginner</option><option selected>Intermediate</option><option>Advanced</option></select></label>
-    <div class="row" style="margin-top:14px"><button id="tnew">New conversation</button></div>
-  </div>
-  <div class="chat">
-    <div class="msgs" id="msgs"></div>
-    <form id="tform"><textarea id="tin" class="n" placeholder="Type in any language" rows="1"></textarea><button class="pri" type="submit" id="tsend">Send</button></form>
-  </div>
-</div></section>
-</main>
-
-<footer class="band"><div class="wrap" id="foot">Sabi keeps your deck and clips in this browser. Back them up from Settings. Video files never leave your device.</div></footer>
-<div class="toast hide" id="toast"></div>
-<dialog id="setdlg"><form method="dialog" id="setform">
-  <h3>Settings</h3>
-  <div class="keyhint sm">The breakdowns, slang generator and tutor use Claude. Paste your own Anthropic API key from <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a>. It is saved only in this browser and sent only to Anthropic. Never put it in the repo.</div>
-  <label>Anthropic API key<input id="apikey" type="password" autocomplete="off" placeholder="sk-ant-..."></label>
-  <label>Model<select id="model"><option value="claude-opus-5-5">Claude Opus 5.5 (best)</option><option value="claude-sonnet-5-5">Claude Sonnet 5.5 (cheaper)</option><option value="claude-haiku-5-5">Claude Haiku 5.5 (cheapest)</option></select></label>
-  <div class="row"><button class="pri" value="save">Save</button><button value="cancel" formnovalidate>Close</button></div>
-  <h3 style="margin-top:10px">Backup</h3>
-  <p class="mut sm" style="margin:0">Your deck and clips live in this browser. Export a backup now and then, or to move to another device.</p>
-  <div class="row"><button type="button" id="exportbtn">Export backup</button><span class="file"><button type="button" tabindex="-1">Import backup</button><input type="file" id="importf" accept=".json,application/json" aria-label="Import backup"></span></div>
-</form></dialog>
-
-
-<script src="https://www.youtube.com/iframe_api" async></script>
-<script type="module" src="app.js"></script>
-</body>
-</html>
+<main class="wrap" id="main" tabindex="-1">Opening your lab…</main>
+<footer class="wrap"><span>Sabi &nbsp; / &nbsp; Language lab</span><button id="backup">Back up my progress</button></footer>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="./app.js"></script>
+</body></html>
