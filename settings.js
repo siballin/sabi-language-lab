@@ -1,3 +1,4 @@
+import {spanishVoices} from './content.js'
 import {db,person,save,refresh,modal,dialog,toast,esc,$,row,btn,opt,muted,lang} from './ui.js'
 import {readBackup,merge,dateKey} from './memory.js'
 import {token,direct,model,configure,costs} from './ai.js'
@@ -30,6 +31,7 @@ export function settings(){
  ${row(`<label>Daily minutes<select id="minutes">${opt([5,10,15,20,30,45,60,90],p.minutes)}</select></label><label>Level<select id="level">${opt(['Beginner','Intermediate','Advanced'],p.level)}</select></label>`)}
  <label>Goal<input id="goal" value="${esc(p.goal)}"></label>
  <label>Interests<input id="interests" placeholder="Food, music, sports…" value="${esc(p.interests)}"></label>
+ ${lang==='es'?`<label>Spanish region<select id="region">${opt(Object.keys(spanishVoices),p.region)}</select></label>${muted('Applies to tutor conversations, generated vocabulary and voice selection. If a regional voice is unavailable, Sabi uses another installed Spanish voice.')}`:''}
  <label>Speech speed<select id="voiceRate">${opt([.6,.75,1,1.25],p.speed)}</select></label>
  <details class="panel"><summary>Claude & server connection</summary>
  ${muted('Optional. Use a personal server token for sync and AI. Credentials only last until you reload.')}
@@ -43,6 +45,8 @@ export function settings(){
  </details>
  ${btn('Save settings',()=>{
   Object.assign(p,{minutes:+$('minutes').value,level:$('level').value,goal:$('goal').value.trim(),interests:$('interests').value.trim(),speed:+$('voiceRate').value})
+  if(lang==='es')p.region=$('region').value
+  p.customized=true
   configure($('serverToken').value.trim(),$('direct').value.trim(),$('model').value)
   save();modal.close();refresh();toast('Settings saved.')
  },'primary')}

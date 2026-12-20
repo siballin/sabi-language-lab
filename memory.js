@@ -92,7 +92,25 @@ export function merge(db,other){
    }else if(!Object.hasOwn(db.items,c.id))db.items[c.id]=c
    else if(c.kind==='card'){const id=uid();ids.set(c.id,id);db.items[id]={...c,id}}
  }
- for(const k of ['notes','videos','people'])db[k]={...other[k],...db[k]}
+ for(const [l,incoming] of Object.entries(other.people)){
+   const local=db.people[l]
+   if(!local){db.people[l]=incoming;continue}
+   const result=db.people[l]=local.customized?{...incoming,...local}:{...local,...incoming}
+   const union=(a,b,id)=>[...new Map([...a,...b].map(v=>[id(v),v])).values()]
+   result.units=[...new Set([...local.units,...incoming.units])]
+   result.missions=[...new Set([...(local.missions||[]),...(incoming.missions||[])])]
+   result.fixes=union(incoming.fixes,local.fixes,a=>a.id)
+   result.history=union(incoming.history,local.history,a=>a.at)
+   const newest=local.chat.at(-1)?.at||0
+   const remote=incoming.chat.at(-1)?.at||0
+   const active=newest>=remote?local:incoming,previous=newest>=remote?incoming:local
+   result.chat=active.chat
+   if(newest&&remote&&previous.chat[0].at!==active.chat[0].at){
+    const at=previous.chat.at(-1).at
+    if(!result.history.some(h=>h.at===at))result.history.unshift({at,chat:previous.chat,mode:previous.mode,scene:previous.scene})
+   }
+ }
+ for(const k of ['notes','videos'])db[k]={...other[k],...db[k]}
  for(const k of ['events','generated','usage','community']){
    const known=new Set(db[k].map(a=>a.id))
    for(const a of other[k])if(!known.has(a.id))db[k].push(k==='events'?{...a,card:ids.get(a.card)||a.card}:a)

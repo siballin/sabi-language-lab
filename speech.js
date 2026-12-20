@@ -1,13 +1,14 @@
-import {LANG} from './content.js'
+import {LANG,spanishVoices} from './content.js'
 import {lang,person,toast,$,btn,esc,row,muted,makeId} from './ui.js'
 import {saveAudio,recordings,eraseAudio} from './storage.js'
 import {selectVoice} from './voice.js'
+export function speechCode(){return lang==='es'?spanishVoices[person().region]||'es':LANG[lang].bcp}
 export function speak(x){
- const bcp=LANG[lang].bcp
+ const bcp=speechCode()
  const v=selectVoice(window.speechSynthesis?.getVoices()||[],bcp)
  if(!v){toast('No '+LANG[lang].name+' voice installed. Use original clip audio in Watch.');return false}
  const u=new SpeechSynthesisUtterance(x)
- u.voice=v;u.lang=bcp;u.rate=Number(person().speed)||1
+ u.voice=v;u.lang=v.lang;u.rate=Number(person().speed)||1
  speechSynthesis.cancel();speechSynthesis.speak(u);return true
 }
 let rec,recognizer,urls=[],session=0
@@ -23,7 +24,7 @@ export function dictate(field){
  if(!API)return toast('Speech input is unavailable in this browser. Type your answer instead.')
  if(recognizer)recognizer.abort()
  const r=recognizer=new API(),target=$(field)
- r.lang=LANG[lang].bcp
+ r.lang=speechCode()
  r.onresult=e=>{target.value=e.results[0][0].transcript;target.dispatchEvent(new Event('input'))}
  r.onerror=e=>toast('Voice input unavailable ('+e.error+'). Type or record instead.')
  r.onstart=()=>toast('Listening…')

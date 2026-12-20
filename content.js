@@ -1,10 +1,30 @@
+export const spanishVoices={'General Spanish':'es','Spain':'es-ES','Mexico':'es-MX','Dominican Republic':'es-DO','Colombia':'es-CO','Argentina':'es-AR'}
 export const LANG={
+ es:{name:'Spanish',voice:'es',bcp:'es',rom:'pronunciation'},
  ja:{name:'Japanese',voice:'ja',bcp:'ja-JP',rom:'romaji'},
  ko:{name:'Korean',voice:'ko',bcp:'ko-KR',rom:'romanization'},
  ceb:{name:'Bisaya (Cebuano)',voice:null,bcp:'ceb-PH',rom:'pronunciation'}
 };
 // x native, r reading, m meaning, g register, w where you hear it, ex example
 export const PH={
+ es:[
+ ['¿Qué tal?','keh TAHL','How’s it going?','casual','Everyday greetings','¿Qué tal el viaje? How was the trip?'],
+ ['¿Cómo se dice…?','KOH-moh seh DEE-seh','How do you say…?','polite','Asking for a word','¿Cómo se dice esto en español? How do you say this in Spanish?'],
+ ['Más despacio, por favor.','mahs dehs-PAH-syoh por fah-VOR','More slowly, please.','polite','Talking to a fast speaker','¿Puede hablar más despacio, por favor? Can you speak more slowly, please?'],
+ ['¿A qué hora?','ah keh OH-rah','At what time?','casual','Making plans','¿A qué hora empieza el partido? What time does the game start?'],
+ ['La cuenta, por favor.','lah KWEHN-tah por fah-VOR','The check, please.','polite','At a restaurant','¿Me trae la cuenta, por favor? Could you bring me the check?'],
+ ['¿Cuánto cuesta?','KWAHN-toh KWEHS-tah','How much does it cost?','polite','Shopping','¿Cuánto cuesta esta camiseta? How much is this jersey?'],
+ ['No pasa nada.','noh PAH-sah NAH-dah','No worries.','casual','Responding to an apology','No pasa nada, te espero. No worries, I’ll wait for you.'],
+ ['¡Qué golazo!','keh goh-LAH-soh','What a fantastic goal!','casual','Soccer commentary','¡Qué golazo desde fuera del área! What a strike from outside the box!'],
+ ['¡Dale!','DAH-leh','Go for it! / Okay!','casual','Encouragement or agreement in many parts of Latin America','¡Dale, tú puedes! Go for it, you can do it!'],
+ ['Vale','BAH-leh','Okay / sounds good','casual','Especially common in Spain','Vale, nos vemos mañana. Okay, see you tomorrow.'],
+ ['¡Qué guay!','keh GWYE','How cool!','slang','Spain · friends','¡Qué guay la camiseta! What a cool jersey!'],
+ ['¡Qué chido!','keh CHEE-doh','How cool!','slang','Mexico · friends','¡Qué chido tu video! Your video is so cool!'],
+ ['¿Qué lo que?','keh loh keh','What’s up?','slang','Dominican Republic · close friends','¿Qué lo que, hermano? What’s up, brother?'],
+ ['¡Qué chévere!','keh CHEH-beh-reh','That’s great!','slang','Colombia and parts of the Caribbean','¡Qué chévere verte! So good to see you!'],
+ ['Che','cheh','Hey','casual','Argentina and Uruguay · getting someone’s attention','Che, ¿vamos? Hey, shall we go?'],
+ ['¡No me jodas!','noh meh HOH-dahs','You’ve got to be kidding me!','rude','Vulgar, especially in Spain. Avoid in formal settings.','¡No me jodas! ¿Otra vez? You’re kidding me! Again?']
+ ],
 ja:[
 ['やばい','yabai','Crazy / awesome / terrible, all in one word','slang','Everywhere: anime, variety, street interviews','やばい、これ美味しい！ This is insanely good!'],
 ['マジで','maji de','For real? / seriously','casual','Anime, variety reactions','マジで？ For real?'],
@@ -56,24 +76,41 @@ ceb:[
 ['Ganahan ko nimo','ga-NA-han ko NEE-mo','I like you','casual','Love songs, films','Ganahan man ko nimo. I actually like you.']
 ]};
 export const SAMPLE={
+ es:[['Disculpe, ¿cómo llego a Zaragoza?','Excuse me, how do I get to Zaragoza?'],['Puede tomar el tren de las diez.','You can take the ten o’clock train.'],['¿Tengo que cambiar de tren?','Do I have to change trains?'],['No, es directo. Sale de la vía cuatro.','No, it’s direct. It leaves from track four.'],['¡Perfecto, muchas gracias!','Perfect, thank you very much!']],
 ja:[['えっ、マジで？','Wait, seriously?'],['やばい、遅刻する！','Crap, I\'m gonna be late!'],['任せて。俺がやる。','Leave it to me. I\'ll do it.'],['うるさいな、もう。','Ugh, you\'re so loud.'],['お疲れ様でした！','Great work today!']],
 ko:[['헐, 대박! 진짜?','Whoa, no way! Really?'],['막내가 벌칙 받아야지.','The maknae has to take the penalty.'],['갑분싸... 왜 이래?','Suddenly awkward... what\'s with you?'],['아이고, 배고파 죽겠다.','Ugh, I\'m starving to death.'],['수고하셨습니다!','Thank you for your hard work!']],
 ceb:[['Uy, unsa man ni?','Hey, what\'s this?'],['Ambot nimo, bai.','Whatever, bro.'],['Lami kaayo ang lechon diri!','The lechon here is so good!'],['Kapoy na kaayo ko.','I\'m so tired already.'],['Sige, amping ha!','Okay, take care!']]
 };
 export const FIND={
+ es:{note:'Try a short interview or travel clip in Spanish. Pick a speaker, listen once without subtitles and then compare what you heard.',q:[['Soccer interviews','entrevistas futbolistas después del partido'],['Street interviews','entrevistas en la calle español'],['Spanish trains','viaje en tren de Madrid a Zaragoza'],['Dominican Spanish','español dominicano entrevistas'],['Food in Mexico','comida callejera CDMX'],['Bowling tips','técnica de bolos a dos manos'] ]},
 ja:{note:'Anime, Japanese variety and street interviews. Open one, choose Show transcript (or turn on Japanese captions), paste the lines and study them.',q:[['Anime scenes with Japanese subs','アニメ 名場面 日本語字幕'],['Japanese variety shows','日本 バラエティ 爆笑'],['Gaki no Tsukai','ガキの使い'],['Street interviews','Japanese street interview'],['Anime slang explained','anime japanese slang explained'],['Japanese vlogs','日本語 vlog 日常']]},
 ko:{note:'K-pop variety is perfect immersion: fast real speech, slang, captions on screen. Paste the transcript and loop the reactions.',q:[['Running Man','Running Man funny moments'],['Knowing Bros','아는 형님 Knowing Bros'],['2 Days 1 Night','1박2일 레전드'],['Workman','워크맨 Workman'],['Idol variety','idol variety show funny eng sub'],['Korean slang 신조어','신조어 테스트']]},
 ceb:{note:'Heads up: most big Filipino teleseryes are in Tagalog, not Bisaya. For real Bisaya, go to Cebu regional TV, Bisaya vlogs and comedy, Bisaya films and Bisrock music.',q:[['Bisaya comedy','Bisaya comedy'],['Bisaya vlogs','Bisaya vlog'],['Bisaya films','Bisaya movie'],['Bisrock songs with lyrics','Bisrock lyrics'],['Cebu news in Bisaya','Balitang Bisdak'],['Cebuano lessons','learn Cebuano Bisaya']]}
 };
 export const SCENES={
+ es:['Ask about a train to Zaragoza and confirm the platform','Find your section at a soccer stadium','Order tapas and ask for the check','Invite a teammate to go bowling','Catch up with friends in Santo Domingo','Shop for a vintage jersey in Mexico City'],
 ja:['Ordering at a ramen shop','Meeting your friend\'s anime club','Losing a variety show game and getting a penalty','Asking a stranger for directions in Shibuya'],
 ko:['Ordering at a Korean BBQ place','You lose rock-paper-scissors on a variety show mission','Meeting a friend\'s friend at a café','Taking a taxi in Seoul'],
 ceb:['Haggling at a Carbon market stall in Cebu','Riding a jeepney and telling the driver where to stop','Meeting your tita at a family fiesta','Ordering lechon and puso at a carinderia']
 };
-export const PRE={ja:['Gen Z texting','Anime battle lines','Insults and comebacks','Flirting','Food reactions','Otaku words'],ko:['Gen Z 신조어','Variety show game talk','Roasting friends','Flirting','K-pop fan words','Food reactions'],ceb:['Roasting friends','Flirting (pang-uyab)','Market and food','Family and titas','Texting shortcuts','Kanto street talk']};
+export const PRE={es:['Everyday conversation','Soccer reactions','Bowling league night','At a train station','Texting friends','Ordering food'],ja:['Gen Z texting','Anime battle lines','Insults and comebacks','Flirting','Food reactions','Otaku words'],ko:['Gen Z 신조어','Variety show game talk','Roasting friends','Flirting','K-pop fan words','Food reactions'],ceb:['Roasting friends','Flirting (pang-uyab)','Market and food','Family and titas','Texting shortcuts','Kanto street talk']};
 
 // Each lesson has a model, a pattern and an example for independent practice.
 export const courses={
+ es:[
+ ['Greetings','Spanish has five main vowel sounds. Read a, e, i, o, u as ah, eh, ee, oh, oo. The h in hola is silent.','Hola, ¿cómo estás?','OH-lah KOH-moh ehs-TAHS','Hi, how are you?','Muy bien, gracias.','mooy byehn GRAH-syahs','Very well, thanks.'],
+ ['Introductions','Use me llamo for your name. Use soy de with a place to say where you’re from.','Me llamo John.','meh YAH-moh John','My name is John.','Soy de Nueva Jersey.','soy deh NWEH-bah Jersey','I’m from New Jersey.'],
+ ['Nouns and articles','Learn a noun with its article. Use el for a masculine singular noun and la for a feminine singular noun.','El tren','ehl trehn','The train','La estación','lah ehs-tah-SYOHN','The station'],
+ ['Ser and estar','Use ser to identify someone or something. Use estar for the location of a person or object.','Es mi hermana.','ehs mee ehr-MAH-nah','She’s my sister.','Está en Madrid.','ehs-TAH ehn mah-DREED','She’s in Madrid.'],
+ ['Present tense','To say what you do, replace the infinitive ending with -o in regular verbs. Hablar becomes hablo.','Hablo un poco de español.','AH-bloh oon POH-koh deh ehs-pah-NYOHL','I speak a little Spanish.','Como en casa.','KOH-moh ehn KAH-sah','I eat at home.'],
+ ['Getting around','Use dónde for location and cómo to ask how. The written accents mark question words.','¿Dónde está la salida?','DOHN-deh ehs-TAH lah sah-LEE-dah','Where is the exit?','¿Cómo llego al estadio?','KOH-moh YEH-goh ahl ehs-TAH-dyoh','How do I get to the stadium?'],
+ ['Ordering food','Quisiera is a polite way to order. Add sin to leave out an ingredient.','Quisiera un café.','kee-SYEH-rah oon kah-FEH','I’d like a coffee.','Sin azúcar, por favor.','seen ah-SOO-kahr por fah-VOR','Without sugar, please.'],
+ ['Likes and preferences','Use me gusta before a singular noun or an infinitive. Switch to me gustan for plural nouns.','Me gusta el fútbol.','meh GOOS-tah ehl FOOT-bohl','I like soccer.','Me gustan los conciertos.','meh GOOS-tahn lohs kohn-SYEHR-tohs','I like concerts.'],
+ ['Future plans','Use a form of ir, then a, then an infinitive. Voy means I go and vamos means we go.','Voy a ver el partido.','boy ah behr ehl pahr-TEE-doh','I’m going to watch the game.','Vamos a jugar a los bolos.','BAH-mohs ah hoo-GAHR ah lohs BOH-lohs','We’re going bowling.'],
+ ['Finished actions','For completed actions in the past, regular -ar verbs take -é for I and -ir verbs take -í. Stress the final vowel.','Ayer compré una entrada.','ah-YEHR kohm-PREH OO-nah ehn-TRAH-dah','Yesterday I bought a ticket.','Salí a las ocho.','sah-LEE ah lahs OH-choh','I left at eight.'],
+ ['Polite requests','Use puedes for familiar tú and puede for more formal usted. Follow either with an infinitive.','¿Puedes ayudarme?','PWEH-dehs ah-yoo-DAHR-meh','Can you help me?','¿Puede repetirlo?','PWEH-deh reh-peh-TEER-loh','Could you repeat that?'],
+ ['Talking to a group','In most of Spain, use vosotros with friends. Throughout Latin America, ustedes is the usual plural form.','¿De dónde sois?','deh DOHN-deh soys','Where are you all from? (Spain, informal)','¿De dónde son ustedes?','deh DOHN-deh sohn oos-TEH-dehs','Where are you all from? (ustedes)']
+ ],
  ja:[
  ["Hiragana","Read the vowels あ い う え お as a, i, u, e, o. Join them in order.","あお","ao","Blue","いえ","ie","House"],
  ["Katakana","Katakana often marks borrowed words. A long bar extends the preceding vowel.","コーヒー","kōhī","Coffee","ケーキ","kēki","Cake"],

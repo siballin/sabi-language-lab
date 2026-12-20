@@ -22,7 +22,7 @@ export function today(){
  const focus=weak()[0]
  const mins=Math.max(1,Math.floor(p.minutes/4))
  main.innerHTML=`<section class="hero"><div class="copy"><div class="eyebrow kicker">${esc(LANG[lang].name)} · ${p.minutes} min plan</div>
- <h1>${({ja:'こんにちは',ko:'안녕하세요',ceb:'Kumusta!'})[lang]}</h1>
+ <h1>${({es:'¡Hola!',ja:'こんにちは',ko:'안녕하세요',ceb:'Kumusta!'})[lang]}</h1>
  <p>${queue.length?'Practice '+queue.length+' saved expressions, then try one in a new conversation.':i>=0?'Start with '+esc(here()[i][0].toLowerCase())+', then bring what you learn into a real conversation.':'Bring a new phrase from a favorite show into your next conversation.'}</p>
  ${row(daily+btn('Edit plan',settings,'ghost'))}</div><div class="art" role="img" aria-label="A red train crossing the water beneath a mountain at sunset"></div></section>
  <div class="split"><div class="stack">
@@ -43,7 +43,7 @@ function featured(){
 }
 export function learn(){
  const p=person()
- main.innerHTML=title('Foundations','Follow the lessons in order or start with a quick placement check.')+panel(between(`<h2>${p.units.length} of ${here().length} complete</h2>`+btn('Check my level',placement))+meter(p.units.length,here().length,'Course progress'),'mint')+`<div class="cards">${here().map(([name,desc],i)=>panel(tag(p.units.includes(i)?'Complete':'Lesson '+(i+1))+`<h2>${name}</h2><p>${esc(desc)}</p>`+btn('Open lesson',()=>unit(i),nextUnit()===i?'primary':''))).join('')}</div>`
+ main.innerHTML=title('Foundations','Follow the lessons in order or start with a quick placement check.')+(lang==='es'?muted('Reading hints use an approximate Latin American pronunciation. Capitals mark stress. Set a region in Settings for speech and tutor practice.'):'')+panel(between(`<h2>${p.units.length} of ${here().length} complete</h2>`+btn('Check my level',placement))+meter(p.units.length,here().length,'Course progress'),'mint')+`<div class="cards">${here().map(([name,desc],i)=>panel(tag(p.units.includes(i)?'Complete':'Lesson '+(i+1))+`<h2>${name}</h2><p>${esc(desc)}</p>`+btn('Open lesson',()=>unit(i),nextUnit()===i?'primary':''))).join('')}</div>`
 }
 function placement(){
  let i=0,hits=[]

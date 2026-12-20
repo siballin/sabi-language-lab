@@ -8,13 +8,13 @@ const p=await browser.newPage({serviceWorkers:'block'})
 p.setDefaultTimeout(3000)
 const errors=[]
 p.on('pageerror',e=>{console.error(e);errors.push(e)})
-let calls=0
+let calls=0,lastRequest
 await p.route('**/*',async route=>{
  const path=new URL(route.request().url()).pathname.slice(1)||'index.html'
  if(path==='api/lesson'){
   calls++
-  const req=route.request().postDataJSON()
-  const reply=req.system.includes('Explain the selected')?{natural:'Hello',reading:'hello',words:[],grammar:'Greeting'}:{text:'안녕하세요',en:'Hello',fix:'안녕하세요',why:'Use the polite form',meaning:'Hello',used:[]}
+  const req=lastRequest=route.request().postDataJSON()
+  const reply=req.system.includes('Spanish')?{text:'¿Qué tal?',en:'How’s it going?',used:[]}:req.system.includes('Explain the selected')?{natural:'Hello',reading:'hello',words:[],grammar:'Greeting'}:{text:'안녕하세요',en:'Hello',fix:'안녕하세요',why:'Use the polite form',meaning:'Hello',used:[]}
   return route.fulfill({json:{content:[{type:'text',text:JSON.stringify(reply)}],usage:{input_tokens:5,output_tokens:5}}})
  }
  if(!/^[\w.-]+$/.test(path))return route.abort()
@@ -71,6 +71,41 @@ try{
   await click('Check answer');await click('Hard');await nav('Today');await nav('Practice')
  }
  console.log('PASS eight exercise modes')
+ await p.selectOption('#lang','es');await nav('Today')
+ assert.match(await text(),/¡Hola!/)
+ assert.deepEqual(await p.locator('#lang option').allTextContents(),['Japanese','Korean','Bisaya','Spanish'])
+ await click('Settings');await p.selectOption('#region','Dominican Republic');await click('Save settings')
+ await nav('Learn');assert.match(await text(),/0 of 12 complete/)
+ await click('Open lesson');await click('Practice this lesson')
+ for(let i=0;i<4;i++){await click('Check answer');await click('Good')}
+ await click('Continue');assert.match(await text(),/1 of 12 complete/)
+ await nav('Tutor');await click('Start with a prompt');await p.locator('.bubble').waitFor()
+ assert.match(lastRequest.system,/Spanish of Dominican Republic/)
+ await nav('Watch');assert.match(await text(),/Zaragoza/)
+ assert.doesNotMatch(await text(),/Hello/)
+ console.log('PASS Spanish course, regional tutor prompts and language isolation')
+ const download=p.waitForEvent('download')
+ await click('Back up my progress')
+ const file=await download
+ const raw=await (await file.createReadStream()).toArray()
+ const data=JSON.parse(Buffer.concat(raw).toString())
+ assert.equal(data.people.es.region,'Dominican Republic')
+ assert.equal(data.people.ko.units.length,1)
+ assert.equal(data.items.test.x,'書く')
+ assert.equal(data.version,2)
+ assert.equal(data.key,undefined)
+ // Restore into an independent browser origin.
+ await p.goto('http://localhost:9090/')
+ await p.locator('.hero').waitFor()
+ await click('Settings')
+ p.once('dialog',d=>d.accept())
+ await p.setInputFiles('#upload',{name:'backup.json',mimeType:'application/json',buffer:Buffer.concat(raw)})
+ await p.locator('dialog').waitFor({state:'hidden'})
+ await p.selectOption('#lang','es');await nav('Learn')
+ assert.match(await text(),/1 of 12 complete/)
+ await click('Settings');assert.equal(await p.inputValue('#region'),'Dominican Republic');await click('Close')
+ await nav('Tutor');assert.match(await text(),/Qué tal/)
+ console.log('PASS export and import across two browser origins')
  for(const width of [360,768,1366]){
   await p.setViewportSize({width,height:850})
   for(const tab of ['Today','Learn','Watch','Explore','Practice','Tutor','Progress']){

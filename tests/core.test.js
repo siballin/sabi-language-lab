@@ -82,3 +82,29 @@ test('personal server enforces authentication, sync revisions, limits and privat
   assert.equal((await request('/api/lesson','POST',data)).status,429)
  }finally{await rm(dir,{recursive:true,force:true})}
 })
+
+import {LANG,courses,PH,FIND,SAMPLE,PRE,SCENES,lesson,spanishVoices} from '../content.js'
+import {profile} from '../memory.js'
+test('all courses have complete lessons and practice resources',()=>{
+ assert.deepEqual(Object.keys(LANG).sort(),['ceb','es','ja','ko'])
+ for(const l of Object.keys(LANG)){
+  assert.ok(courses[l].length>=8)
+  for(const a of [PH[l],FIND[l].q,SAMPLE[l],SCENES[l],PRE[l]])assert.ok(a.length>0)
+  for(let i=0;i<courses[l].length;i++){
+   for(const c of lesson(l,i))assert.ok(c.x&&c.r&&c.m)
+  }
+ }
+ const voices=[{lang:'es-ES'},{lang:'es-DO'}]
+ assert.equal(selectVoice(voices,spanishVoices['Dominican Republic']).lang,'es-DO')
+})
+test('merge keeps lessons, corrections and chat when a profile already exists',()=>{
+ const a=empty(),b=empty(),p=profile(a,'es'),q=profile(b,'es')
+ p.units=[0];q.units=[1];q.region='Mexico'
+ q.chat=[{text:'Hola',at:1}]
+ p.fixes=[{id:'f1'}];q.fixes=[{id:'f2'}]
+ merge(a,readBackup(b));merge(a,readBackup(b))
+ assert.deepEqual(a.people.es.units,[0,1])
+ assert.equal(a.people.es.region,'Mexico')
+ assert.equal(a.people.es.fixes.length,2)
+ assert.equal(a.people.es.chat[0].text,'Hola')
+})
