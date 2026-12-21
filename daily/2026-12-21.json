@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261221-1",
+          "title": "Trying on a jacket",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "何かお探しですか。",
+              "en": "Are you looking for something?",
+              "task": "Say you are looking for a warm jacket.",
+              "answer": "暖かいジャケットを探しています。",
+              "meaning": "I'm looking for a warm jacket.",
+              "reading": "Atatakai jaketto o sagashite imasu."
+            },
+            {
+              "text": "こちらはいかがですか。",
+              "en": "How about this one?",
+              "task": "Ask if you can try it on.",
+              "answer": "試着してもいいですか。",
+              "meaning": "May I try it on?",
+              "reading": "Shichaku shite mo ii desu ka."
+            },
+            {
+              "text": "サイズはどうですか。",
+              "en": "How is the size?",
+              "task": "Say it is a little too big.",
+              "answer": "少し大きすぎます。",
+              "meaning": "It's a little too big.",
+              "reading": "Sukoshi ōkisugimasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261221-2",
+          "title": "After a concert",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "今日のライブ、どうだった？",
+              "en": "How was today's live show?",
+              "task": "Tell a friend that the singing was great.",
+              "answer": "歌がすごくよかったよ。",
+              "meaning": "The singing was really good.",
+              "reading": "Uta ga sugoku yokatta yo."
+            },
+            {
+              "text": "どの曲が一番よかった？",
+              "en": "Which song was the best?",
+              "task": "Say that you liked the last song the most.",
+              "answer": "最後の曲が一番好きだった。",
+              "meaning": "I liked the last song the most.",
+              "reading": "Saigo no kyoku ga ichiban suki datta."
+            },
+            {
+              "text": "また行きたいね。",
+              "en": "I want to go again, don't you?",
+              "task": "Agree and suggest going together next time.",
+              "answer": "うん、次も一緒に行こう。",
+              "meaning": "Yeah, let's go together next time too.",
+              "reading": "Un, tsugi mo issho ni ikō."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261221-3",
+          "title": "Reporting a lost umbrella",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "何をなくしましたか。",
+              "en": "What did you lose?",
+              "task": "Say that you left your umbrella somewhere.",
+              "answer": "傘をどこかに置き忘れました。",
+              "meaning": "I left my umbrella somewhere.",
+              "reading": "Kasa o dokoka ni okiwasuremashita."
+            },
+            {
+              "text": "どんな傘ですか。",
+              "en": "What kind of umbrella is it?",
+              "task": "Describe it as a black folding umbrella.",
+              "answer": "黒い折りたたみ傘です。",
+              "meaning": "It's a black folding umbrella.",
+              "reading": "Kuroi oritatami-gasa desu."
+            },
+            {
+              "text": "見つかったらご連絡します。",
+              "en": "We'll contact you if it's found.",
+              "task": "Thank them and say you will wait.",
+              "answer": "ありがとうございます。ご連絡をお待ちしています。",
+              "meaning": "Thank you. I'll be waiting to hear from you.",
+              "reading": "Arigatō gozaimasu. Gorenraku o omachi shite imasu."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "試着",
+          "m": "trying on clothes",
+          "r": "shichaku",
+          "w": "clothing stores"
+        },
+        {
+          "x": "暖かい",
+          "m": "warm",
+          "r": "atatakai",
+          "w": "weather or clothing"
+        },
+        {
+          "x": "値札",
+          "m": "price tag",
+          "r": "nefuda",
+          "w": "shopping"
+        },
+        {
+          "x": "売り切れ",
+          "m": "sold out",
+          "r": "urikire",
+          "w": "shops and events"
+        },
+        {
+          "x": "曲",
+          "m": "song; musical piece",
+          "r": "kyoku",
+          "w": "music"
+        },
+        {
+          "x": "拍手",
+          "m": "applause",
+          "r": "hakushu",
+          "w": "performances"
+        },
+        {
+          "x": "舞台",
+          "m": "stage",
+          "r": "butai",
+          "w": "theater and concerts"
+        },
+        {
+          "x": "忘れ物",
+          "m": "something left behind",
+          "r": "wasuremono",
+          "w": "lost property"
+        },
+        {
+          "x": "折りたたみ傘",
+          "m": "folding umbrella",
+          "r": "oritatami-gasa",
+          "w": "weather and lost property"
+        },
+        {
+          "x": "連絡先",
+          "m": "contact information",
+          "r": "renrakusaki",
+          "w": "forms or lost property"
+        }
+      ],
+      "slang": [
+        {
+          "x": "まさか",
+          "m": "No way; surely not",
+          "r": "masaka",
+          "w": "Surprise or disbelief; tone changes the effect.",
+          "g": "Conversational"
+        },
+        {
+          "x": "微妙",
+          "m": "so-so; not quite right",
+          "r": "bimyō",
+          "w": "Casual understated evaluation; literally subtle or delicate.",
+          "g": "Casual in this use"
+        },
+        {
+          "x": "推し",
+          "m": "favorite person or character you support",
+          "r": "oshi",
+          "w": "Japanese fandom and pop culture; can also refer to a favorite thing.",
+          "g": "Community slang"
+        },
+        {
+          "x": "アリ",
+          "m": "acceptable; a viable option",
+          "r": "ari",
+          "w": "Casual Japanese discussion of options; contrast ナシ.",
+          "g": "Informal"
+        },
+        {
+          "x": "しんどい",
+          "m": "exhausting; feeling worn out",
+          "r": "shindoi",
+          "w": "Widespread in everyday speech; especially associated historically with western Japan.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Permission with ～てもいい",
+          "prompt": "Ask: May I take a photo?",
+          "answer": "写真を撮ってもいいですか。",
+          "meaning": "May I take a photo?",
+          "explanation": "Use the verb's て-form plus もいいですか to ask permission politely."
+        },
+        {
+          "title": "Too much with ～すぎる",
+          "prompt": "Say: These shoes are too small.",
+          "answer": "この靴は小さすぎます。",
+          "meaning": "These shoes are too small.",
+          "explanation": "Remove the final い from an い-adjective and attach すぎる; 小さい becomes 小さすぎる."
+        },
+        {
+          "title": "Conditional ～たら",
+          "prompt": "Say: If I find it, I'll contact you.",
+          "answer": "見つけたら連絡します。",
+          "meaning": "If I find it, I'll contact you.",
+          "explanation": "Attach ら to the plain past form; 見つけたら introduces the condition of finding it."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Fitting rooms",
+          "text": "Some Japanese clothing stores ask customers to remove shoes before entering a fitting room, or offer a face cover to protect garments. Follow the store's instructions."
+        },
+        {
+          "title": "Concert photography",
+          "text": "Many Japanese concerts restrict photography and recording, although policies vary by artist and venue. Check the event rules before taking out a camera."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261221-1",
+          "title": "Getting a haircut",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "어떻게 잘라 드릴까요?",
+              "en": "How would you like your hair cut?",
+              "task": "Ask them to cut only the ends a little.",
+              "answer": "끝부분만 조금 잘라 주세요.",
+              "meaning": "Please trim just the ends a little.",
+              "reading": "Kkeutbubunman jogeum jalla juseyo."
+            },
+            {
+              "text": "앞머리도 자를까요?",
+              "en": "Shall I cut your bangs too?",
+              "task": "Say you want to keep your bangs as they are.",
+              "answer": "앞머리는 그대로 두고 싶어요.",
+              "meaning": "I'd like to leave my bangs as they are.",
+              "reading": "Ammeorineun geudaero dugo sipeoyo."
+            },
+            {
+              "text": "이 정도 길이 괜찮으세요?",
+              "en": "Is this length okay?",
+              "task": "Say it's just right.",
+              "answer": "네, 딱 좋아요.",
+              "meaning": "Yes, it's just right.",
+              "reading": "Ne, ttak joayo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261221-2",
+          "title": "Watching basketball with a friend",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "오늘 경기 볼 거야?",
+              "en": "Are you going to watch today's game?",
+              "task": "Say yes and that you hope your team wins.",
+              "answer": "응, 우리 팀이 이겼으면 좋겠어.",
+              "meaning": "Yeah, I hope our team wins.",
+              "reading": "Eung, uri timi igyeosseumyeon jokesseo."
+            },
+            {
+              "text": "지금 몇 점 차이야?",
+              "en": "What's the score difference now?",
+              "task": "Say your team is winning by three points.",
+              "answer": "우리 팀이 3점 앞서고 있어.",
+              "meaning": "Our team is ahead by three points.",
+              "reading": "Uri timi sam jeom apseogo isseo."
+            },
+            {
+              "text": "끝까지 긴장되겠다.",
+              "en": "It's going to be tense right down to the end.",
+              "task": "Say that the game is not over yet.",
+              "answer": "아직 안 끝났잖아.",
+              "meaning": "It's not over yet, you know.",
+              "reading": "Ajik an kkeunnatjana."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261221-3",
+          "title": "Asking to charge your phone",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "무슨 일이세요?",
+              "en": "How can I help?",
+              "task": "Say your phone battery is almost dead.",
+              "answer": "휴대폰 배터리가 거의 없어요.",
+              "meaning": "My phone battery is almost dead.",
+              "reading": "Hyudaepon baeteoriga geoui eopseoyo."
+            },
+            {
+              "text": "저쪽에 콘센트가 있어요.",
+              "en": "There's a power outlet over there.",
+              "task": "Ask if you may use it.",
+              "answer": "써도 돼요?",
+              "meaning": "May I use it?",
+              "reading": "Sseodo dwaeyo."
+            },
+            {
+              "text": "네, 쓰셔도 돼요.",
+              "en": "Yes, you may use it.",
+              "task": "Thank them for their help.",
+              "answer": "도와주셔서 감사합니다.",
+              "meaning": "Thank you for helping me.",
+              "reading": "Dowajusyeoseo gamsahamnida."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "미용실",
+          "m": "hair salon",
+          "r": "miyongsil",
+          "w": "appointments and grooming"
+        },
+        {
+          "x": "앞머리",
+          "m": "bangs; fringe",
+          "r": "ammeori",
+          "w": "haircuts"
+        },
+        {
+          "x": "길이",
+          "m": "length",
+          "r": "giri",
+          "w": "measurements"
+        },
+        {
+          "x": "그대로",
+          "m": "as it is",
+          "r": "geudaero",
+          "w": "requests"
+        },
+        {
+          "x": "경기",
+          "m": "game; match",
+          "r": "gyeonggi",
+          "w": "sports"
+        },
+        {
+          "x": "득점",
+          "m": "scoring; points scored",
+          "r": "deukjeom",
+          "w": "sports reports"
+        },
+        {
+          "x": "역전",
+          "m": "turnaround; taking the lead from behind",
+          "r": "yeokjeon",
+          "w": "sports commentary"
+        },
+        {
+          "x": "충전기",
+          "m": "charger",
+          "r": "chungjeongi",
+          "w": "electronics"
+        },
+        {
+          "x": "콘센트",
+          "m": "power outlet",
+          "r": "konsenteu",
+          "w": "public spaces"
+        },
+        {
+          "x": "배터리",
+          "m": "battery",
+          "r": "baeteori",
+          "w": "electronics"
+        }
+      ],
+      "slang": [
+        {
+          "x": "아깝다",
+          "m": "So close; what a waste",
+          "r": "akkapda",
+          "w": "Everyday reaction to a near miss or lost opportunity; not exclusively slang.",
+          "g": "Casual/conversational"
+        },
+        {
+          "x": "노잼",
+          "m": "not fun; boring",
+          "r": "nojaem",
+          "w": "Shortened internet term used in South Korean casual chat; can sound dismissive.",
+          "g": "Slang"
+        },
+        {
+          "x": "인정",
+          "m": "Agreed; fair point",
+          "r": "injeong",
+          "w": "Literally recognition; used as a short agreement in texts or friendly speech.",
+          "g": "Informal"
+        },
+        {
+          "x": "갑분싸",
+          "m": "suddenly awkward atmosphere",
+          "r": "gapbunssa",
+          "w": "Short for 갑자기 분위기 싸해짐; common internet shorthand in South Korea.",
+          "g": "Slang"
+        },
+        {
+          "x": "멘붕",
+          "m": "mental meltdown; being flustered",
+          "r": "menbung",
+          "w": "Colloquial blend used for feeling bewildered or overwhelmed; not a clinical term.",
+          "g": "Informal slang"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Only with 만",
+          "prompt": "Say: I will trim only the bangs.",
+          "answer": "앞머리만 자를게요.",
+          "meaning": "I'll cut only the bangs.",
+          "explanation": "Attach 만 to the noun to limit the action to that thing. -(으)ㄹ게요 expresses the speaker's intention."
+        },
+        {
+          "title": "Hopes with -았/었으면 좋겠다",
+          "prompt": "Say: I hope it doesn't rain.",
+          "answer": "비가 안 왔으면 좋겠어요.",
+          "meaning": "I hope it doesn't rain.",
+          "explanation": "Use the past-form conditional -았/었으면 with 좋겠다 to express a wish, even about a future situation."
+        },
+        {
+          "title": "Permission with -아/어도 되다",
+          "prompt": "Ask: Is it okay to sit here?",
+          "answer": "여기 앉아도 돼요?",
+          "meaning": "May I sit here?",
+          "explanation": "The verb 앉다 takes -아도 되다 to ask or state that doing something is permitted."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Salon requests",
+          "text": "In South Korean salons, showing a reference photo and confirming the desired length before a cut can help communicate a style. Pricing and included services vary by salon."
+        },
+        {
+          "title": "Supporting a team",
+          "text": "At many South Korean sporting events, organized cheering, songs or chants are part of the atmosphere. The exact customs depend on the sport, league and venue."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261221-1",
+          "title": "Choosing a dish at a carinderia",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Unsa imong gusto nga sud-an?",
+              "en": "What dish would you like with your rice?",
+              "task": "Ask whether they have a dish that isn't spicy.",
+              "answer": "Naa moy sud-an nga dili halang?",
+              "meaning": "Do you have a dish that isn't spicy?",
+              "reading": "Na-a moy sud-an nga di-li ha-lang?"
+            },
+            {
+              "text": "Naa mi og sinugbang isda.",
+              "en": "We have grilled fish.",
+              "task": "Choose that and ask for one plate of rice.",
+              "answer": "Kana lang, ug usa ka platong kan-on, palihog.",
+              "meaning": "Just that and one plate of rice, please.",
+              "reading": "Ka-na lang, ug u-sa ka pla-tong kan-on, pa-li-hog."
+            },
+            {
+              "text": "Ganahan ka og sabaw?",
+              "en": "Would you like some broth?",
+              "task": "Say yes, just a little, please.",
+              "answer": "Oo, gamay lang, palihog.",
+              "meaning": "Yes, just a little, please.",
+              "reading": "O-o, ga-may lang, pa-li-hog."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261221-2",
+          "title": "Helping someone carry books",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsa man imong gidala?",
+              "en": "What are you carrying?",
+              "task": "Say these are books for your class.",
+              "answer": "Mga libro ni para sa akong klase.",
+              "meaning": "These are books for my class.",
+              "reading": "Ma-nga lib-ro ni pa-ra sa a-kong kla-se."
+            },
+            {
+              "text": "Bug-at lagi na. Tabangan tika?",
+              "en": "That looks heavy. Shall I help you?",
+              "task": "Accept politely and thank them.",
+              "answer": "Oo, palihog. Salamat kaayo.",
+              "meaning": "Yes, please. Thank you very much.",
+              "reading": "O-o, pa-li-hog. Sa-la-mat ka-a-yo."
+            },
+            {
+              "text": "Asa nato ibutang?",
+              "en": "Where should we put them?",
+              "task": "Tell them to put them on the table.",
+              "answer": "Ibutang lang sa lamesa.",
+              "meaning": "Just put them on the table.",
+              "reading": "I-bu-tang lang sa la-me-sa."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261221-3",
+          "title": "Taking a photo with a friend",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "Nindot ang suga diri.",
+              "en": "The lighting is nice here.",
+              "task": "Ask if you can take a picture here.",
+              "answer": "Pwede ko magkuha og litrato diri?",
+              "meaning": "Can I take a photo here?",
+              "reading": "Pwe-de ko mag-ku-ha og lit-ra-to di-ri?"
+            },
+            {
+              "text": "Pwede, pero ayaw apila ang mga tawo sa luyo.",
+              "en": "Sure, but don't include the people behind us.",
+              "task": "Agree and say you'll stand here instead.",
+              "answer": "Sige, diri na lang ko mopuwesto.",
+              "meaning": "Okay, I'll just position myself here instead.",
+              "reading": "Si-ge, di-ri na lang ko mo-pu-wes-to."
+            },
+            {
+              "text": "Andam na ka?",
+              "en": "Are you ready?",
+              "task": "Say yes and suggest starting now.",
+              "answer": "Oo, sugdan na nato.",
+              "meaning": "Yes, let's start now.",
+              "reading": "O-o, sug-dan na na-to."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "sud-an",
+          "m": "dish eaten with rice; viand",
+          "r": "sud-an",
+          "w": "meals"
+        },
+        {
+          "x": "halang",
+          "m": "spicy; hot-tasting",
+          "r": "ha-lang",
+          "w": "food"
+        },
+        {
+          "x": "sinugba",
+          "m": "grilled food",
+          "r": "si-nug-ba",
+          "w": "food stalls"
+        },
+        {
+          "x": "sabaw",
+          "m": "broth; soup",
+          "r": "sa-baw",
+          "w": "meals"
+        },
+        {
+          "x": "bug-at",
+          "m": "heavy",
+          "r": "bug-at",
+          "w": "carrying objects"
+        },
+        {
+          "x": "gaan",
+          "m": "light in weight",
+          "r": "ga-an",
+          "w": "carrying objects"
+        },
+        {
+          "x": "lamesa",
+          "m": "table",
+          "r": "la-me-sa",
+          "w": "home or restaurants"
+        },
+        {
+          "x": "suga",
+          "m": "light; lamp",
+          "r": "su-ga",
+          "w": "rooms and photography"
+        },
+        {
+          "x": "litrato",
+          "m": "photograph",
+          "r": "lit-ra-to",
+          "w": "photography"
+        },
+        {
+          "x": "luyo",
+          "m": "back; behind",
+          "r": "lu-yo",
+          "w": "position and location"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Payts!",
+          "m": "Okay! That works!",
+          "r": "payts",
+          "w": "Casual approval among friends in many Cebuano-speaking communities.",
+          "g": "Informal slang"
+        },
+        {
+          "x": "Aw",
+          "m": "Oh; well then",
+          "r": "aw",
+          "w": "Conversational response to new information; meaning depends on tone.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Puhon",
+          "m": "God willing; hopefully in the future",
+          "r": "pu-hon",
+          "w": "Common Cebuano expression for hopes or future plans; not necessarily slang.",
+          "g": "Everyday"
+        },
+        {
+          "x": "Chada",
+          "m": "nice; great",
+          "r": "cha-da",
+          "w": "Especially associated with Cagayan de Oro and nearby areas; variant tsada.",
+          "g": "Regional casual"
+        },
+        {
+          "x": "Kuyawa!",
+          "m": "Wow, that's intense!",
+          "r": "ku-ya-wa",
+          "w": "Can express admiration, shock or fear depending on context.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Existence and possession with naa",
+          "prompt": "Ask: Do you have cold water?",
+          "answer": "Naa moy bugnaw nga tubig?",
+          "meaning": "Do you have cold water?",
+          "explanation": "Naa expresses existence or possession. Naa moy ...? is a common way to ask a vendor or group whether they have something."
+        },
+        {
+          "title": "Negative commands with ayaw",
+          "prompt": "Say: Don't run here.",
+          "answer": "Ayaw pagdagan diri.",
+          "meaning": "Don't run here.",
+          "explanation": "Use ayaw with a suitable verb form to tell someone not to do something; pagdagan comes from dagan, to run."
+        },
+        {
+          "title": "Inclusive nato",
+          "prompt": "Say: Let's start the game now.",
+          "answer": "Sugdan na nato ang duwa.",
+          "meaning": "Let's start the game now.",
+          "explanation": "Nato is inclusive: the speaker and listener are both included. Here it marks the actors in sugdan, to start something."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Rice and sud-an",
+          "text": "In many Filipino eateries, rice and the dish eaten with it may be ordered separately. Asking what sud-an is available helps you choose a meal."
+        },
+        {
+          "title": "Addressing older people",
+          "text": "Ate and kuya, and regional forms such as manang and manong, may be used for older siblings or as respectful familiar forms of address. Usage varies by community and relationship."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261221-1",
+          "title": "Exchanging a shirt",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Buenos días, ¿en qué puedo ayudarle?",
+              "en": "Good morning, how can I help you?",
+              "task": "Say you'd like to exchange this shirt.",
+              "answer": "Quería cambiar esta camiseta.",
+              "meaning": "I'd like to exchange this shirt.",
+              "reading": "ke-REE-a kam-BYAR ES-ta ka-mee-SE-ta."
+            },
+            {
+              "text": "¿Qué problema tiene?",
+              "en": "What's the problem with it?",
+              "task": "Say the shirt is too small for you.",
+              "answer": "Me queda demasiado pequeña.",
+              "meaning": "It's too small for me.",
+              "reading": "me KE-da de-ma-SYA-do pe-KE-nya."
+            },
+            {
+              "text": "¿Tiene el recibo?",
+              "en": "Do you have the receipt?",
+              "task": "Say yes and hand it over.",
+              "answer": "Sí, aquí lo tiene.",
+              "meaning": "Yes, here you are.",
+              "reading": "see, a-KEE lo TYE-ne."
+            }
+          ]
+        },
+        {
+          "id": "es-20261221-2",
+          "title": "Requesting a quieter hotel room",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "Recepción, buenas noches. ¿En qué podemos ayudarle?",
+              "en": "Reception, good evening. How can we help?",
+              "task": "Explain that you can hear a lot of noise from the hallway.",
+              "answer": "Se oye mucho ruido en el pasillo.",
+              "meaning": "A lot of noise can be heard in the hallway.",
+              "reading": "se O-ye MOO-cho RWEE-do en el pa-SEE-yo (roll the initial r in ruido)."
+            },
+            {
+              "text": "Lo sentimos. Podemos enviar a alguien para comprobarlo.",
+              "en": "We're sorry. We can send someone to check.",
+              "task": "Politely ask whether they could move you to a quieter room.",
+              "answer": "¿Sería posible que me cambiaran a una habitación más tranquila?",
+              "meaning": "Would it be possible for you to move me to a quieter room?",
+              "reading": "se-REE-a po-SEE-ble ke me kam-BYA-ran a OO-na a-bee-ta-SYON mas tran-KEE-la?"
+            },
+            {
+              "text": "Hay una disponible en el cuarto piso.",
+              "en": "There's one available on the fourth floor.",
+              "task": "Say you'd appreciate it very much.",
+              "answer": "Se lo agradecería mucho.",
+              "meaning": "I'd really appreciate it.",
+              "reading": "se lo a-gra-de-se-REE-a MOO-cho."
+            }
+          ]
+        },
+        {
+          "id": "es-20261221-3",
+          "title": "Discussing a movie without spoilers",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Has visto la película de la que te hablé?",
+              "en": "Have you seen the movie I told you about?",
+              "task": "Say you started it last night but haven't finished.",
+              "answer": "La empecé anoche, pero todavía no la he terminado.",
+              "meaning": "I started it last night, but I haven't finished it yet.",
+              "reading": "la em-pe-SE a-NO-che, PE-ro to-da-VEE-a no la e ter-mee-NA-do."
+            },
+            {
+              "text": "¿Qué te está pareciendo?",
+              "en": "How are you liking it so far?",
+              "task": "Say that the story is interesting.",
+              "answer": "La trama me parece interesante.",
+              "meaning": "I find the plot interesting.",
+              "reading": "la TRA-ma me pa-RE-se een-te-re-SAN-te."
+            },
+            {
+              "text": "El final es sorprendente.",
+              "en": "The ending is surprising.",
+              "task": "Ask your friend not to tell you the ending.",
+              "answer": "¡No me cuentes cómo acaba!",
+              "meaning": "Don't tell me how it ends!",
+              "reading": "no me KWEN-tes KO-mo a-KA-ba."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "la devolución",
+          "m": "return; refund depending on context",
+          "r": "de-bo-loo-SYON",
+          "w": "shopping"
+        },
+        {
+          "x": "la talla",
+          "m": "clothing size",
+          "r": "TA-ya",
+          "w": "shopping"
+        },
+        {
+          "x": "el recibo",
+          "m": "receipt",
+          "r": "re-SEE-bo",
+          "w": "purchases"
+        },
+        {
+          "x": "defectuoso",
+          "m": "defective",
+          "r": "de-fek-TWO-so",
+          "w": "shopping complaints"
+        },
+        {
+          "x": "el ruido",
+          "m": "noise",
+          "r": "RWEE-do (rolled initial r)",
+          "w": "hotel or neighbors"
+        },
+        {
+          "x": "el pasillo",
+          "m": "hallway; aisle",
+          "r": "pa-SEE-yo",
+          "w": "buildings"
+        },
+        {
+          "x": "disponible",
+          "m": "available",
+          "r": "dees-po-NEE-ble",
+          "w": "reservations"
+        },
+        {
+          "x": "los subtítulos",
+          "m": "subtitles",
+          "r": "soob-TEE-too-los",
+          "w": "film and television"
+        },
+        {
+          "x": "la trama",
+          "m": "plot",
+          "r": "TRA-ma",
+          "w": "storytelling"
+        },
+        {
+          "x": "el desenlace",
+          "m": "ending; resolution",
+          "r": "de-sen-LA-se",
+          "w": "storytelling"
+        }
+      ],
+      "slang": [
+        {
+          "x": "¡Qué guay!",
+          "m": "How cool!",
+          "r": "ke GWAI",
+          "w": "Spain; common friendly reaction.",
+          "g": "Informal"
+        },
+        {
+          "x": "Chévere",
+          "m": "cool; great",
+          "r": "CHE-be-re",
+          "w": "Widely used in several Latin American regions, notably Venezuela and Colombia.",
+          "g": "Casual"
+        },
+        {
+          "x": "¡Qué rollo!",
+          "m": "What a bore; what a hassle",
+          "r": "ke RO-yo",
+          "w": "Spain; complaint about something tedious or annoying.",
+          "g": "Informal"
+        },
+        {
+          "x": "De una",
+          "m": "Sure; right away",
+          "r": "de OO-na",
+          "w": "Colombia and other parts of Latin America; can signal quick agreement.",
+          "g": "Colloquial"
+        },
+        {
+          "x": "Me da igual",
+          "m": "Either is fine; I don't mind",
+          "r": "me da ee-GWAL",
+          "w": "Widely understood; can sound dismissive depending on tone.",
+          "g": "Conversational"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Fit with quedar",
+          "prompt": "Say: These pants are too big for me.",
+          "answer": "Estos pantalones me quedan demasiado grandes.",
+          "meaning": "These pants are too big for me.",
+          "explanation": "The clothing item is the subject, so quedan agrees with pantalones; me identifies the person wearing it."
+        },
+        {
+          "title": "Polite requests with the imperfect subjunctive",
+          "prompt": "Ask: Would it be possible for you to change my room?",
+          "answer": "¿Sería posible que me cambiaran de habitación?",
+          "meaning": "Would it be possible for you to move me to another room?",
+          "explanation": "A conditional expression like sería posible que commonly takes the imperfect subjunctive (cambiaran) in this hypothetical request."
+        },
+        {
+          "title": "Negative tú commands",
+          "prompt": "Tell a friend: Don't tell me anything.",
+          "answer": "No me cuentes nada.",
+          "meaning": "Don't tell me anything.",
+          "explanation": "Negative tú commands use the present subjunctive (cuentes), with object pronouns before the verb."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Exchange policies",
+          "text": "Exchange and return rules differ by country, shop and purchase method. Keep the recibo or ticket de compra and check the conditions before assuming you can return an item."
+        },
+        {
+          "title": "Movie versions",
+          "text": "In Spanish cinemas, VO means original language, and VOS or VOSE indicates an original-language screening with subtitles (VOSE specifically Spanish subtitles). Check the listing; some films are dubbed."
+        }
+      ]
+    }
+  }
+}
