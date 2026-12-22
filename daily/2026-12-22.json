@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261222-1",
+          "title": "Borrowing a library book",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "貸出カードはお持ちですか。",
+              "en": "Do you have a library card?",
+              "task": "Say that you don't have one yet.",
+              "answer": "まだ持っていません。",
+              "meaning": "I don't have one yet.",
+              "reading": "Mada motte imasen."
+            },
+            {
+              "text": "こちらでカードを作れますよ。",
+              "en": "You can make a card here.",
+              "task": "Say you would like to make one.",
+              "answer": "カードを作りたいです。",
+              "meaning": "I'd like to get a card.",
+              "reading": "Kādo o tsukuritai desu."
+            },
+            {
+              "text": "ほかに何かご質問はありますか。",
+              "en": "Do you have any other questions?",
+              "task": "Ask when you need to return the book.",
+              "answer": "この本はいつまでに返せばいいですか。",
+              "meaning": "By when should I return this book?",
+              "reading": "Kono hon wa itsu made ni kaeseba ii desu ka."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261222-2",
+          "title": "Rescheduling a delivery",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "明日の午前中にお届けする予定です。",
+              "en": "We're planning to deliver it tomorrow morning.",
+              "task": "Say you'll be out in the morning.",
+              "answer": "午前中は出かけています。",
+              "meaning": "I'll be out in the morning.",
+              "reading": "Gozenchū wa dekakete imasu."
+            },
+            {
+              "text": "では、午後はいかがですか。",
+              "en": "Then how about the afternoon?",
+              "task": "Ask whether anytime after three is possible.",
+              "answer": "三時以降でも大丈夫ですか。",
+              "meaning": "Would sometime after three be all right?",
+              "reading": "Sanji ikō demo daijōbu desu ka."
+            },
+            {
+              "text": "四時ごろなら可能です。",
+              "en": "Around four is possible.",
+              "task": "Confirm that you'll be waiting at home.",
+              "answer": "わかりました。家で待っています。",
+              "meaning": "Understood. I'll be waiting at home.",
+              "reading": "Wakarimashita. Ie de matte imasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261222-3",
+          "title": "Practicing badminton",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "今日はどんな練習をする？",
+              "en": "What kind of practice shall we do today?",
+              "task": "Suggest practicing serves first.",
+              "answer": "まずサーブの練習をしよう。",
+              "meaning": "Let's practice serves first.",
+              "reading": "Mazu sābu no renshū o shiyō."
+            },
+            {
+              "text": "さっきのサーブ、どうだった？",
+              "en": "How was that last serve?",
+              "task": "Tell your friend it would be better a little lower.",
+              "answer": "もう少し低いほうがいいね。",
+              "meaning": "A little lower would be better.",
+              "reading": "Mō sukoshi hikui hō ga ii ne."
+            },
+            {
+              "text": "もう一回やってみる？",
+              "en": "Want to try one more time?",
+              "task": "Agree and say you want to get more consistent.",
+              "answer": "うん、もっと安定させたい。",
+              "meaning": "Yeah, I want to make it more consistent.",
+              "reading": "Un, motto antei sasetai."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "図書館",
+          "m": "library",
+          "r": "toshokan",
+          "w": "public facilities"
+        },
+        {
+          "x": "貸出",
+          "m": "lending; checkout",
+          "r": "kashidashi",
+          "w": "libraries and rentals"
+        },
+        {
+          "x": "返却",
+          "m": "returning a borrowed item",
+          "r": "henkyaku",
+          "w": "libraries and rentals"
+        },
+        {
+          "x": "期限",
+          "m": "deadline; time limit",
+          "r": "kigen",
+          "w": "due dates"
+        },
+        {
+          "x": "配達",
+          "m": "delivery",
+          "r": "haitatsu",
+          "w": "packages and orders"
+        },
+        {
+          "x": "不在",
+          "m": "absence; not at home",
+          "r": "fuzai",
+          "w": "delivery notices"
+        },
+        {
+          "x": "以降",
+          "m": "from a point in time onward",
+          "r": "ikō",
+          "w": "scheduling"
+        },
+        {
+          "x": "体育館",
+          "m": "gymnasium",
+          "r": "taiikukan",
+          "w": "sports facilities"
+        },
+        {
+          "x": "練習",
+          "m": "practice",
+          "r": "renshū",
+          "w": "sports and skills"
+        },
+        {
+          "x": "安定",
+          "m": "stability; consistency",
+          "r": "antei",
+          "w": "performance and daily life"
+        }
+      ],
+      "slang": [
+        {
+          "x": "たしかに",
+          "m": "True; fair point",
+          "r": "tashika ni",
+          "w": "Common nationwide conversational agreement; can also be used politely.",
+          "g": "Conversational"
+        },
+        {
+          "x": "どんまい",
+          "m": "Don't worry about it; shake it off",
+          "r": "donmai",
+          "w": "Casual encouragement after a mistake, especially in sports; sometimes written ドンマイ.",
+          "g": "Informal"
+        },
+        {
+          "x": "ぼちぼち",
+          "m": "So-so; little by little",
+          "r": "bochibochi",
+          "w": "Especially associated with Kansai speech but widely understood; meaning depends on context.",
+          "g": "Casual"
+        },
+        {
+          "x": "バタバタ",
+          "m": "Hectic; rushing around",
+          "r": "batabata",
+          "w": "Mimetic expression used to describe busy or chaotic activity in everyday speech.",
+          "g": "Conversational"
+        },
+        {
+          "x": "無理ゲー",
+          "m": "An impossibly hard task",
+          "r": "murigē",
+          "w": "From gaming slang; also used humorously about difficult situations, not formal workplace language.",
+          "g": "Slang"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Deadline with までに",
+          "prompt": "Say: Please return it by Friday.",
+          "answer": "金曜日までに返してください。",
+          "meaning": "Please return it by Friday.",
+          "explanation": "までに marks the deadline by which an action should be completed; まで without に usually marks a continuing endpoint."
+        },
+        {
+          "title": "Negative duration with まだ",
+          "prompt": "Say: I haven't decided yet.",
+          "answer": "まだ決めていません。",
+          "meaning": "I haven't decided yet.",
+          "explanation": "まだ with a negative ている form expresses that a state or action has not happened yet."
+        },
+        {
+          "title": "Trying an action with ～てみる",
+          "prompt": "Say: I'll try reading this book.",
+          "answer": "この本を読んでみます。",
+          "meaning": "I'll try reading this book.",
+          "explanation": "Attach みる to the て-form of a verb to express trying an action to see how it goes."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Library borrowing",
+          "text": "Japanese public libraries may require a registration card and proof of eligibility to borrow materials. Check the local library's rules before applying."
+        },
+        {
+          "title": "Encouragement in sports",
+          "text": "ドンマイ is a familiar way to encourage teammates after a small mistake. よし (all right) can express readiness or satisfaction; neither is necessary in a formal interaction."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261222-1",
+          "title": "Using a self-service laundry",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "세탁기를 처음 이용하세요?",
+              "en": "Is this your first time using the washing machine?",
+              "task": "Say yes and ask how to pay.",
+              "answer": "네, 어떻게 결제해요?",
+              "meaning": "Yes, how do I pay?",
+              "reading": "Ne, eotteoke gyeoljehaeyo?"
+            },
+            {
+              "text": "카드로 결제하시면 돼요.",
+              "en": "You can pay by card.",
+              "task": "Ask whether detergent is included.",
+              "answer": "세제도 포함돼 있어요?",
+              "meaning": "Is detergent included too?",
+              "reading": "Sejedo pohamdwae isseoyo?"
+            },
+            {
+              "text": "네, 자동으로 나와요.",
+              "en": "Yes, it's dispensed automatically.",
+              "task": "Ask how long the wash takes.",
+              "answer": "세탁하는 데 얼마나 걸려요?",
+              "meaning": "How long does the wash take?",
+              "reading": "Setakhaneun de eolmana geollyeoyo?"
+            }
+          ]
+        },
+        {
+          "id": "ko-20261222-2",
+          "title": "Checking a project deadline",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "자료는 언제까지 준비할 수 있어요?",
+              "en": "By when can you have the materials ready?",
+              "task": "Say you think you can finish by Thursday.",
+              "answer": "목요일까지는 끝낼 수 있을 것 같아요.",
+              "meaning": "I think I can finish by Thursday.",
+              "reading": "Mogyoilkkajineun kkeunnael su isseul geot gatayo."
+            },
+            {
+              "text": "검토할 시간이 좀 필요해요.",
+              "en": "We need some time to review it.",
+              "task": "Offer to send a draft first.",
+              "answer": "그럼 초안을 먼저 보내 드릴게요.",
+              "meaning": "Then I'll send you a draft first.",
+              "reading": "Geureom choaneul meonjeo bonae deurilgeyo."
+            },
+            {
+              "text": "좋아요. 수정할 부분이 있으면 알려 드릴게요.",
+              "en": "Great. I'll tell you if anything needs revision.",
+              "task": "Say that would be helpful.",
+              "answer": "네, 그렇게 해 주시면 도움이 될 것 같아요.",
+              "meaning": "Yes, I think that would be helpful.",
+              "reading": "Ne, geureoke hae jusimyeon doumi doel geot gatayo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261222-3",
+          "title": "Choosing seats at a movie theater",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "어느 시간대로 예매해 드릴까요?",
+              "en": "Which showtime would you like me to book?",
+              "task": "Ask for the screening after seven.",
+              "answer": "일곱 시 이후 상영으로 부탁드려요.",
+              "meaning": "The screening after seven, please.",
+              "reading": "Ilgop si ihu sangyeongeuro butakdeuryeoyo."
+            },
+            {
+              "text": "어느 쪽 좌석을 원하세요?",
+              "en": "Which seats would you prefer?",
+              "task": "Say you prefer the middle rather than the front.",
+              "answer": "앞쪽보다 가운데가 좋아요.",
+              "meaning": "I prefer the middle to the front.",
+              "reading": "Apjjokboda gaundega joayo."
+            },
+            {
+              "text": "가운데 두 자리가 남아 있어요.",
+              "en": "There are two seats left in the middle.",
+              "task": "Ask if they are next to each other.",
+              "answer": "두 자리가 붙어 있어요?",
+              "meaning": "Are the two seats next to each other?",
+              "reading": "Du jariga buteo isseoyo?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "세탁기",
+          "m": "washing machine",
+          "r": "setakgi",
+          "w": "laundry"
+        },
+        {
+          "x": "세제",
+          "m": "detergent",
+          "r": "seje",
+          "w": "laundry and cleaning"
+        },
+        {
+          "x": "건조기",
+          "m": "dryer",
+          "r": "geonjogi",
+          "w": "laundry"
+        },
+        {
+          "x": "자료",
+          "m": "materials; data",
+          "r": "jaryo",
+          "w": "work and school"
+        },
+        {
+          "x": "초안",
+          "m": "draft",
+          "r": "choan",
+          "w": "documents"
+        },
+        {
+          "x": "검토",
+          "m": "review; examination",
+          "r": "geomto",
+          "w": "work"
+        },
+        {
+          "x": "마감",
+          "m": "deadline; closing",
+          "r": "magam",
+          "w": "projects and applications"
+        },
+        {
+          "x": "상영",
+          "m": "screening",
+          "r": "sangyeong",
+          "w": "movies"
+        },
+        {
+          "x": "좌석",
+          "m": "seat",
+          "r": "jwaseok",
+          "w": "events and transport"
+        },
+        {
+          "x": "예매",
+          "m": "advance booking",
+          "r": "yemae",
+          "w": "tickets"
+        }
+      ],
+      "slang": [
+        {
+          "x": "귀찮아",
+          "m": "I can't be bothered; it's a hassle",
+          "r": "gwichana",
+          "w": "Common in informal South Korean conversation; can sound blunt about another person's request.",
+          "g": "Casual"
+        },
+        {
+          "x": "깜놀",
+          "m": "Totally startled",
+          "r": "kkamnol",
+          "w": "Shortened from 깜짝 놀라다; used in friendly chat and online reactions.",
+          "g": "Slang"
+        },
+        {
+          "x": "수고했어",
+          "m": "Good work; thanks for your effort",
+          "r": "sugohaesseo",
+          "w": "Friendly expression after a shared task; the casual ending is best with close peers or juniors.",
+          "g": "Informal"
+        },
+        {
+          "x": "눈치",
+          "m": "Social awareness; ability to read the room",
+          "r": "nunchi",
+          "w": "Common Korean conversational concept; 눈치가 있다 means being perceptive.",
+          "g": "Everyday"
+        },
+        {
+          "x": "찐",
+          "m": "Real; genuine; the real thing",
+          "r": "jjin",
+          "w": "Colloquial South Korean intensifier, often seen in online comments such as 찐친 (a genuine close friend).",
+          "g": "Slang"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Ability with -(으)ㄹ 수 있다",
+          "prompt": "Say: I can finish it today.",
+          "answer": "오늘 끝낼 수 있어요.",
+          "meaning": "I can finish it today.",
+          "explanation": "Use the verb stem plus -(으)ㄹ 수 있어요 for ability or possibility. 끝내다 becomes 끝낼 수 있어요."
+        },
+        {
+          "title": "Comparison with 보다",
+          "prompt": "Say: I like the middle better than the front.",
+          "answer": "앞쪽보다 가운데가 더 좋아요.",
+          "meaning": "I like the middle better than the front.",
+          "explanation": "Attach 보다 to the comparison baseline; 더 emphasizes more or better."
+        },
+        {
+          "title": "Duration with -는 데 걸리다",
+          "prompt": "Ask: Does it take long to dry the clothes?",
+          "answer": "옷을 말리는 데 오래 걸려요?",
+          "meaning": "Does it take long to dry the clothes?",
+          "explanation": "The verb modifier -는 plus 데 introduces the activity whose duration is expressed with 걸리다."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Self-service signs",
+          "text": "At a Korean self-service laundromat, 세탁 identifies washing and 건조 identifies drying. Check the machine's payment and detergent instructions rather than assuming they're all the same."
+        },
+        {
+          "title": "Polite work messages",
+          "text": "When a Korean coworker sends a draft, 확인했습니다 (I've checked/received it) is a useful acknowledgment in a relatively formal message; use a tone appropriate to your workplace."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261222-1",
+          "title": "A neighborhood power outage",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Napalong pud ang inyong suga?",
+              "en": "Did your lights go out too?",
+              "task": "Say yes, you have no electricity.",
+              "answer": "Oo, wala mi kuryente.",
+              "meaning": "Yes, we have no electricity.",
+              "reading": "O-o, wa-la mi kur-yen-te."
+            },
+            {
+              "text": "Naa ba moy flashlight?",
+              "en": "Do you have a flashlight?",
+              "task": "Say you have one, but the battery is weak.",
+              "answer": "Naa, pero hapit na mahurot ang baterya.",
+              "meaning": "Yes, but the battery is almost dead.",
+              "reading": "Na-a, pe-ro ha-pit na ma-hu-rot ang ba-ter-ya."
+            },
+            {
+              "text": "Basig mobalik ra unya ang kuryente.",
+              "en": "Maybe the electricity will come back later.",
+              "task": "Say you hope it comes back soon.",
+              "answer": "Unta mobalik na dayon.",
+              "meaning": "I hope it comes back soon.",
+              "reading": "Un-ta mo-ba-lik na da-yon."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261222-2",
+          "title": "Joining a basketball game",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Kulang pa mig usa ka magdudula.",
+              "en": "We're still one player short.",
+              "task": "Ask if you can join.",
+              "answer": "Pwede ko moapil?",
+              "meaning": "Can I join?",
+              "reading": "Pwe-de ko mo-a-pil?"
+            },
+            {
+              "text": "Oo, kabalo ka modula og basketbol?",
+              "en": "Yes, do you know how to play basketball?",
+              "task": "Say you know a little, but you're not very good yet.",
+              "answer": "Kabalo ko gamay, pero dili pa kaayo ko maayo.",
+              "meaning": "I know a little, but I'm not very good yet.",
+              "reading": "Ka-ba-lo ko ga-may, pe-ro di-li pa ka-a-yo ko ma-a-yo."
+            },
+            {
+              "text": "Sige, ikaw sa among team.",
+              "en": "Okay, you'll be on our team.",
+              "task": "Say you'll do your best.",
+              "answer": "Sige, paningkamotan nako.",
+              "meaning": "Okay, I'll do my best.",
+              "reading": "Si-ge, pa-ning-ka-mo-tan na-ko."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261222-3",
+          "title": "Borrowing a tool from a neighbor",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Nganong nangita man ka og martilyo?",
+              "en": "Why are you looking for a hammer?",
+              "task": "Say you need to fix your chair.",
+              "answer": "Kinahanglan nakong ayohon ang akong lingkoranan.",
+              "meaning": "I need to fix my chair.",
+              "reading": "Ki-na-hang-lan na-kong a-yo-hon ang a-kong ling-ko-ra-nan."
+            },
+            {
+              "text": "Naa koy martilyo diri.",
+              "en": "I have a hammer here.",
+              "task": "Ask if you can borrow it for a little while.",
+              "answer": "Pwede ko makahulam ana kadiyot?",
+              "meaning": "Can I borrow that for a little while?",
+              "reading": "Pwe-de ko ma-ka-hu-lam a-na ka-di-yot?"
+            },
+            {
+              "text": "Oo, basta iuli lang pagkahuman.",
+              "en": "Yes, just return it when you're done.",
+              "task": "Promise to return it this afternoon.",
+              "answer": "Iuli nako unyang hapon.",
+              "meaning": "I'll return it this afternoon.",
+              "reading": "I-u-li na-ko un-yang ha-pon."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "kuryente",
+          "m": "electricity",
+          "r": "kur-yen-te",
+          "w": "household utilities"
+        },
+        {
+          "x": "napalong",
+          "m": "went out; was extinguished",
+          "r": "na-pa-long",
+          "w": "lights and flames"
+        },
+        {
+          "x": "baterya",
+          "m": "battery",
+          "r": "ba-ter-ya",
+          "w": "devices"
+        },
+        {
+          "x": "balik",
+          "m": "return; come back",
+          "r": "ba-lik",
+          "w": "everyday actions"
+        },
+        {
+          "x": "magdudula",
+          "m": "player",
+          "r": "mag-du-du-la",
+          "w": "sports"
+        },
+        {
+          "x": "apil",
+          "m": "join; take part",
+          "r": "a-pil",
+          "w": "group activities"
+        },
+        {
+          "x": "kulang",
+          "m": "short; insufficient",
+          "r": "ku-lang",
+          "w": "quantities and teams"
+        },
+        {
+          "x": "martilyo",
+          "m": "hammer",
+          "r": "mar-til-yo",
+          "w": "tools"
+        },
+        {
+          "x": "lansang",
+          "m": "nail (hardware)",
+          "r": "lan-sang",
+          "w": "repairs"
+        },
+        {
+          "x": "hulam",
+          "m": "borrow; loan",
+          "r": "hu-lam",
+          "w": "sharing items"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Lagi",
+          "m": "Indeed; yes, exactly",
+          "r": "la-gi",
+          "w": "Common Cebuano conversational response; tone may express agreement or mild impatience.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Kapoya!",
+          "m": "That's exhausting!; I'm so tired!",
+          "r": "ka-po-ya",
+          "w": "Common Cebuano exclamation derived from kapoy (tired); casual reaction after exertion or a tiring task.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Kalma lang",
+          "m": "Just stay calm; take it easy",
+          "r": "kal-ma lang",
+          "w": "Common mixed-origin everyday expression among Cebuano speakers; may sound dismissive if someone is upset.",
+          "g": "Casual"
+        },
+        {
+          "x": "Nindota!",
+          "m": "How nice!; that's great!",
+          "r": "nin-do-ta",
+          "w": "Cebuano exclamation formed from nindot; common friendly reaction to something impressive.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Ay, hala!",
+          "m": "Oh my!; oh no!",
+          "r": "ay, ha-la",
+          "w": "Spontaneous exclamation of surprise or alarm; meaning and intensity depend on tone.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Hope with unta",
+          "prompt": "Say: I hope it doesn't rain.",
+          "answer": "Unta dili mag-ulan.",
+          "meaning": "I hope it doesn't rain.",
+          "explanation": "Unta expresses a hope or wish; dili negates the expected action here."
+        },
+        {
+          "title": "Contrasting mi and ta",
+          "prompt": "Say to someone joining you: Let's play now.",
+          "answer": "Magdula na ta.",
+          "meaning": "Let's play now.",
+          "explanation": "Ta includes both speaker and listener. Mi means we excluding the listener, so it would not express an inclusive invitation."
+        },
+        {
+          "title": "Actor marking with nako",
+          "prompt": "Say: I'll return the hammer tomorrow.",
+          "answer": "Iuli nako ang martilyo ugma.",
+          "meaning": "I'll return the hammer tomorrow.",
+          "explanation": "Nako can mark the first-person actor with a verb such as iuli. The item being returned is marked with ang."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Community games",
+          "text": "Basketball is a popular community sport in the Philippines; informal games may take place on neighborhood courts. Ask whether you may join and follow the group's arrangements."
+        },
+        {
+          "title": "Borrowing and returning",
+          "text": "When borrowing something, returning it on time and thanking the lender is considerate. Salamat kaayo means thank you very much; the spelling and pronunciation of other expressions vary across Cebuano-speaking communities."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261222-1",
+          "title": "At a bicycle repair shop",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "¿Qué le pasa a la bicicleta?",
+              "en": "What's wrong with the bicycle?",
+              "task": "Say the rear tire is flat.",
+              "answer": "La rueda trasera está pinchada.",
+              "meaning": "The rear tire is flat.",
+              "reading": "la RWE-da tra-SE-ra es-TA peen-CHA-da."
+            },
+            {
+              "text": "¿Quiere que revisemos también los frenos?",
+              "en": "Would you like us to check the brakes too?",
+              "task": "Say yes, because they make a noise.",
+              "answer": "Sí, porque hacen ruido.",
+              "meaning": "Yes, because they make a noise.",
+              "reading": "see, POR-ke A-sen RWI-do."
+            },
+            {
+              "text": "Estará lista mañana por la tarde.",
+              "en": "It will be ready tomorrow afternoon.",
+              "task": "Ask approximately how much the repair will cost.",
+              "answer": "¿Cuánto costará la reparación, más o menos?",
+              "meaning": "How much will the repair cost, approximately?",
+              "reading": "KWAN-to kos-ta-RA la re-pa-ra-SYON, mas o ME-nos?"
+            }
+          ]
+        },
+        {
+          "id": "es-20261222-2",
+          "title": "Swapping a shift at work",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Puedes trabajar el martes por la mañana?",
+              "en": "Can you work Tuesday morning?",
+              "task": "Say you have an appointment and can't work in the morning.",
+              "answer": "Tengo una cita y no puedo trabajar por la mañana.",
+              "meaning": "I have an appointment and can't work in the morning.",
+              "reading": "TEN-go OO-na SEE-ta ee no PWE-do tra-ba-HAR por la ma-NYA-na."
+            },
+            {
+              "text": "¿Te vendría mejor el turno de tarde?",
+              "en": "Would the afternoon/evening shift work better for you?",
+              "task": "Say it would work great for you.",
+              "answer": "Sí, me vendría de maravilla.",
+              "meaning": "Yes, that would work great for me.",
+              "reading": "see, me ben-DREE-a de ma-ra-BEE-ya."
+            },
+            {
+              "text": "Entonces se lo comento a la encargada.",
+              "en": "Then I'll mention it to the supervisor.",
+              "task": "Thank your coworker for helping you.",
+              "answer": "Muchas gracias por echarme una mano.",
+              "meaning": "Thanks a lot for giving me a hand.",
+              "reading": "MOO-chas GRA-syas por e-CHAR-me OO-na MA-no."
+            }
+          ]
+        },
+        {
+          "id": "es-20261222-3",
+          "title": "Troubleshooting a home connection",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Desde cuándo tiene problemas con la conexión?",
+              "en": "How long have you been having problems with the connection?",
+              "task": "Say it has been cutting out since last night.",
+              "answer": "Desde anoche se corta cada pocos minutos.",
+              "meaning": "Since last night it has been cutting out every few minutes.",
+              "reading": "DES-de a-NO-che se KOR-ta KA-da PO-kos mee-NOO-tos."
+            },
+            {
+              "text": "¿Ha probado a reiniciar el rúter?",
+              "en": "Have you tried restarting the router?",
+              "task": "Say you already restarted it, but it still doesn't work properly.",
+              "answer": "Ya lo he reiniciado, pero sigue sin funcionar bien.",
+              "meaning": "I've already restarted it, but it still doesn't work properly.",
+              "reading": "ya lo e rey-nee-SYA-do, PE-ro SEE-ge seen foon-syo-NAR byen."
+            },
+            {
+              "text": "Podemos enviar a un técnico mañana.",
+              "en": "We can send a technician tomorrow.",
+              "task": "Ask them to let you know before the technician arrives.",
+              "answer": "Le agradecería que me avisara antes de que llegue el técnico.",
+              "meaning": "I'd appreciate it if you let me know before the technician arrives.",
+              "reading": "le a-gra-de-se-REE-a ke me a-bee-SA-ra AN-tes de ke YE-ge el TEK-nee-ko."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "la rueda",
+          "m": "wheel",
+          "r": "RWE-da",
+          "w": "cycling and vehicles"
+        },
+        {
+          "x": "pinchado/a",
+          "m": "punctured; flat (tire)",
+          "r": "peen-CHA-do/a",
+          "w": "repairs, especially Spain"
+        },
+        {
+          "x": "los frenos",
+          "m": "brakes",
+          "r": "FRE-nos",
+          "w": "vehicles"
+        },
+        {
+          "x": "el taller",
+          "m": "workshop; repair shop",
+          "r": "ta-YER",
+          "w": "repairs"
+        },
+        {
+          "x": "el turno",
+          "m": "shift; turn",
+          "r": "TOOR-no",
+          "w": "work and scheduling"
+        },
+        {
+          "x": "la cita",
+          "m": "appointment",
+          "r": "SEE-ta",
+          "w": "appointments and plans"
+        },
+        {
+          "x": "el encargado / la encargada",
+          "m": "person in charge; supervisor",
+          "r": "en-kar-GA-do / en-kar-GA-da",
+          "w": "work"
+        },
+        {
+          "x": "la conexión",
+          "m": "connection",
+          "r": "ko-nek-SYON",
+          "w": "internet"
+        },
+        {
+          "x": "reiniciar",
+          "m": "to restart",
+          "r": "rey-nee-SYAR",
+          "w": "devices"
+        },
+        {
+          "x": "la avería",
+          "m": "fault; breakdown",
+          "r": "a-be-REE-a",
+          "w": "repair and technical problems"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Echar una mano",
+          "m": "To lend a hand",
+          "r": "e-CHAR OO-na MA-no",
+          "w": "Common colloquial expression in Spain and understood widely elsewhere.",
+          "g": "Conversational"
+        },
+        {
+          "x": "¡Ándale!",
+          "m": "Come on!; go ahead!",
+          "r": "AN-da-le",
+          "w": "Especially common in Mexico; may encourage, urge or express surprise depending on tone.",
+          "g": "Informal"
+        },
+        {
+          "x": "Estar hecho polvo",
+          "m": "To be worn out; exhausted",
+          "r": "es-TAR E-cho POL-bo",
+          "w": "Common especially in Spain; can describe emotional or physical exhaustion.",
+          "g": "Informal"
+        },
+        {
+          "x": "¡Qué lata!",
+          "m": "What a nuisance!",
+          "r": "ke LA-ta",
+          "w": "Informal complaint heard in several Spanish-speaking regions; usage varies by country.",
+          "g": "Casual"
+        },
+        {
+          "x": "Copado/a",
+          "m": "Cool; great",
+          "r": "ko-PA-do/a",
+          "w": "Common colloquial praise in Argentina and Uruguay; not equally common everywhere.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Softening with the conditional",
+          "prompt": "Say: Would Thursday work better for you?",
+          "answer": "¿Te vendría mejor el jueves?",
+          "meaning": "Would Thursday work better for you?",
+          "explanation": "The conditional vendría softens a question about what would be convenient for another person."
+        },
+        {
+          "title": "Continuing a negative state with seguir sin",
+          "prompt": "Say: The connection still doesn't work.",
+          "answer": "La conexión sigue sin funcionar.",
+          "meaning": "The connection still doesn't work.",
+          "explanation": "Seguir sin plus an infinitive indicates that something continues not to happen or work."
+        },
+        {
+          "title": "Before a future event with antes de que",
+          "prompt": "Say: Call me before the technician arrives.",
+          "answer": "Llámame antes de que llegue el técnico.",
+          "meaning": "Call me before the technician arrives.",
+          "explanation": "Antes de que takes the subjunctive for the subordinate action; here llegue refers to a technician's arrival that has not happened."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Bicycle repair vocabulary",
+          "text": "A flat tire may be described as una rueda pinchada in Spain or una llanta ponchada in parts of Latin America, notably Mexico. Local terms differ, so pointing to the tire can help."
+        },
+        {
+          "title": "Workplace address",
+          "text": "Tú and usted signal different levels of familiarity in many Spanish-speaking communities. Some also use vos. With coworkers, follow local practice and the relationship rather than assuming one form suits every workplace."
+        }
+      ]
+    }
+  }
+}
