@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261224-1",
+          "title": "Sending a parcel overseas",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "お荷物はどちらまで送りますか。",
+              "en": "Where are you sending your parcel?",
+              "task": "Say you are sending it to the United States.",
+              "answer": "アメリカまでお願いします。",
+              "meaning": "To the United States, please.",
+              "reading": "Amerika made onegai shimasu."
+            },
+            {
+              "text": "中身は何ですか。",
+              "en": "What's inside?",
+              "task": "Say that there are clothes and a book inside.",
+              "answer": "服と本が入っています。",
+              "meaning": "There are clothes and a book inside.",
+              "reading": "Fuku to hon ga haitte imasu."
+            },
+            {
+              "text": "航空便と船便があります。",
+              "en": "There is airmail and surface mail by sea.",
+              "task": "Ask approximately how long airmail takes.",
+              "answer": "航空便だと何日くらいかかりますか。",
+              "meaning": "Approximately how many days does it take by airmail?",
+              "reading": "Kōkūbin da to nannichi kurai kakarimasu ka."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261224-2",
+          "title": "Connecting to an online meeting",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "こちらの声が聞こえますか。",
+              "en": "Can you hear me?",
+              "task": "Say yes, you can hear them clearly.",
+              "answer": "はい、よく聞こえます。",
+              "meaning": "Yes, I can hear you clearly.",
+              "reading": "Hai, yoku kikoemasu."
+            },
+            {
+              "text": "そちらの声が聞こえません。",
+              "en": "I can't hear you.",
+              "task": "Say you will check your microphone.",
+              "answer": "マイクを確認します。",
+              "meaning": "I'll check my microphone.",
+              "reading": "Maiku o kakunin shimasu."
+            },
+            {
+              "text": "あ、今は聞こえます。",
+              "en": "Oh, I can hear you now.",
+              "task": "Apologize for making them wait.",
+              "answer": "お待たせしてすみません。",
+              "meaning": "Sorry for keeping you waiting.",
+              "reading": "Omatase shite sumimasen."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261224-3",
+          "title": "Discussing a year-end gathering",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "今年の忘年会、来られそう？",
+              "en": "Do you think you can make it to this year's year-end party?",
+              "task": "Tell a friend you can go as long as it starts at seven or later.",
+              "answer": "七時以降なら行けそう。",
+              "meaning": "I think I can go if it starts at seven or later.",
+              "reading": "Shichi-ji ikō nara ikesō."
+            },
+            {
+              "text": "じゃあ、七時半にしようか。",
+              "en": "Then shall we make it half past seven?",
+              "task": "Say that would really help because you have work until six.",
+              "answer": "六時まで仕事だから、そうしてくれると助かる。",
+              "meaning": "I have work until six, so that would really help.",
+              "reading": "Roku-ji made shigoto da kara, sō shite kureru to tasukaru."
+            },
+            {
+              "text": "お店、予約しておくね。",
+              "en": "I'll book the restaurant in advance.",
+              "task": "Thank them and offer to message the others.",
+              "answer": "ありがとう。ほかのみんなには私から連絡するね。",
+              "meaning": "Thanks. I'll contact the others myself.",
+              "reading": "Arigatō. Hoka no minna ni wa watashi kara renraku suru ne."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "中身",
+          "m": "contents",
+          "r": "nakami",
+          "w": "packages and containers"
+        },
+        {
+          "x": "航空便",
+          "m": "airmail",
+          "r": "kōkūbin",
+          "w": "mailing goods"
+        },
+        {
+          "x": "船便",
+          "m": "surface mail by sea",
+          "r": "funabin",
+          "w": "shipping"
+        },
+        {
+          "x": "送料",
+          "m": "shipping charge",
+          "r": "sōryō",
+          "w": "postage and online shopping"
+        },
+        {
+          "x": "重さ",
+          "m": "weight",
+          "r": "omosa",
+          "w": "packages and measurements"
+        },
+        {
+          "x": "聞こえる",
+          "m": "to be audible / can hear",
+          "r": "kikoeru",
+          "w": "sound and calls"
+        },
+        {
+          "x": "音声",
+          "m": "audio / voice",
+          "r": "onsei",
+          "w": "online meetings"
+        },
+        {
+          "x": "画面",
+          "m": "screen",
+          "r": "gamen",
+          "w": "devices"
+        },
+        {
+          "x": "忘年会",
+          "m": "year-end gathering",
+          "r": "bōnenkai",
+          "w": "social events in December"
+        },
+        {
+          "x": "予約",
+          "m": "reservation",
+          "r": "yoyaku",
+          "w": "booking"
+        }
+      ],
+      "slang": [
+        {
+          "x": "助かる",
+          "m": "That helps a lot",
+          "r": "tasukaru",
+          "w": "Thanking someone informally for practical help; also literally to be saved.",
+          "g": "Casual"
+        },
+        {
+          "x": "了解！",
+          "m": "Got it!",
+          "r": "ryōkai!",
+          "w": "Quick acknowledgment among peers; use a more polite form with customers.",
+          "g": "Casual"
+        },
+        {
+          "x": "さすが",
+          "m": "Just what I'd expect of you",
+          "r": "sasuga",
+          "w": "Praising someone who lives up to expectations; can be ironic depending on tone.",
+          "g": "Conversational"
+        },
+        {
+          "x": "ドタキャン",
+          "m": "last-minute cancellation",
+          "r": "dotakyan",
+          "w": "Friends' plans or reservations; has a disapproving nuance.",
+          "g": "Informal"
+        },
+        {
+          "x": "ノリ",
+          "m": "vibe / willingness to play along",
+          "r": "nori",
+          "w": "Social mood, enthusiasm or a sense of rhythm; depends on context.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Condition with ～なら",
+          "prompt": "Say: If it's Friday, I can go.",
+          "answer": "金曜日なら行けます。",
+          "meaning": "If it's Friday, I can go.",
+          "explanation": "Use なら after the proposed condition; 行けます is the polite potential form of 行く."
+        },
+        {
+          "title": "Resulting state with ～ている",
+          "prompt": "Say: There is a letter inside (it has been put in).",
+          "answer": "手紙が入っています。",
+          "meaning": "There is a letter inside.",
+          "explanation": "入っています describes the state of something being inside, not the ongoing act of placing it there."
+        },
+        {
+          "title": "Preparation with ～ておく",
+          "prompt": "Say: I'll make a reservation in advance.",
+          "answer": "予約しておきます。",
+          "meaning": "I'll make a reservation in advance.",
+          "explanation": "The construction ～ておく expresses doing something beforehand for a later purpose."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Year-end social gatherings",
+          "text": "忘年会 are gatherings held toward the end of the year by some workplaces or friend groups. Participation and formality depend on the group."
+        },
+        {
+          "title": "Postal counter etiquette",
+          "text": "When mailing an overseas parcel, staff may ask about contents and destination. Check the current carrier requirements rather than assuming every shipping option is available."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261224-1",
+          "title": "Choosing bread at a bakery",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "어떤 빵을 드릴까요?",
+              "en": "Which bread would you like?",
+              "task": "Ask for two salt rolls.",
+              "answer": "소금빵 두 개 주세요.",
+              "meaning": "Two salt rolls, please.",
+              "reading": "Sogeumppang du gae juseyo."
+            },
+            {
+              "text": "지금 나온 빵도 있어요.",
+              "en": "We also have bread that just came out of the oven.",
+              "task": "Ask which bread is still warm.",
+              "answer": "어떤 빵이 아직 따뜻해요?",
+              "meaning": "Which bread is still warm?",
+              "reading": "Eotteon ppangi ajik ttatteuthaeyo?"
+            },
+            {
+              "text": "이 크루아상이 따뜻해요.",
+              "en": "This croissant is warm.",
+              "task": "Say you'll have one of those too.",
+              "answer": "그것도 하나 주세요.",
+              "meaning": "One of those too, please.",
+              "reading": "Geugeotdo hana juseyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261224-2",
+          "title": "Booking a karaoke room",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "몇 분이세요?",
+              "en": "How many people are in your party?",
+              "task": "Say there are four of you.",
+              "answer": "네 명이에요.",
+              "meaning": "There are four of us.",
+              "reading": "Ne myeongieyo."
+            },
+            {
+              "text": "한 시간 이용하실 거예요?",
+              "en": "Will you use the room for one hour?",
+              "task": "Ask if you can add time later.",
+              "answer": "나중에 시간을 더 추가할 수 있나요?",
+              "meaning": "Can we add more time later?",
+              "reading": "Najunge siganeul deo chugahal su innayo?"
+            },
+            {
+              "text": "네, 방이 비어 있으면 가능해요.",
+              "en": "Yes, if the room is available afterward, that's possible.",
+              "task": "Say you will start with one hour.",
+              "answer": "일단 한 시간만 할게요.",
+              "meaning": "We'll start with just one hour.",
+              "reading": "Ildan han siganman halgeyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261224-3",
+          "title": "Talking to a roommate about noise",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "어제 좀 시끄러웠지?",
+              "en": "It was a bit noisy yesterday, wasn't it?",
+              "task": "Tell your roommate you had trouble sleeping.",
+              "answer": "응, 잠을 잘 못 잤어.",
+              "meaning": "Yeah, I didn't sleep well.",
+              "reading": "Eung, jameul jal mot jasseo."
+            },
+            {
+              "text": "미안해. 오늘은 친구들이 안 와.",
+              "en": "Sorry. My friends aren't coming over today.",
+              "task": "Ask if they can keep the volume down after ten anyway.",
+              "answer": "그래도 열 시 이후에는 소리 좀 줄여 줄래?",
+              "meaning": "Could you still keep the volume down after ten?",
+              "reading": "Geuraedo yeol si ihueneun sori jom juryeo jullae?"
+            },
+            {
+              "text": "알았어. 앞으로 조심할게.",
+              "en": "Got it. I'll be more careful from now on.",
+              "task": "Say thanks for understanding.",
+              "answer": "이해해 줘서 고마워.",
+              "meaning": "Thanks for understanding.",
+              "reading": "Ihaehae jwoseo gomawo."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "소금빵",
+          "m": "salt butter roll",
+          "r": "sogeumppang",
+          "w": "bakeries"
+        },
+        {
+          "x": "갓",
+          "m": "just / freshly",
+          "r": "gat",
+          "w": "freshly cooked food"
+        },
+        {
+          "x": "따뜻하다",
+          "m": "to be warm",
+          "r": "ttatteuthada",
+          "w": "food or weather"
+        },
+        {
+          "x": "노래방",
+          "m": "karaoke room",
+          "r": "noraebang",
+          "w": "entertainment"
+        },
+        {
+          "x": "이용료",
+          "m": "usage fee",
+          "r": "iyongnyo",
+          "w": "venues and facilities"
+        },
+        {
+          "x": "추가",
+          "m": "addition / extra",
+          "r": "chuga",
+          "w": "extra time or orders"
+        },
+        {
+          "x": "일단",
+          "m": "for now / to begin with",
+          "r": "ildan",
+          "w": "planning"
+        },
+        {
+          "x": "소음",
+          "m": "noise",
+          "r": "soeum",
+          "w": "housing"
+        },
+        {
+          "x": "볼륨",
+          "m": "volume",
+          "r": "bollyum",
+          "w": "audio devices"
+        },
+        {
+          "x": "이후",
+          "m": "after / thereafter",
+          "r": "ihu",
+          "w": "time and schedules"
+        }
+      ],
+      "slang": [
+        {
+          "x": "짱",
+          "m": "awesome / the best",
+          "r": "jjang",
+          "w": "Playful praise, especially among friends; can sound youthful.",
+          "g": "Informal"
+        },
+        {
+          "x": "혼코노",
+          "m": "going to coin karaoke alone",
+          "r": "honkono",
+          "w": "Abbreviation of 혼자 코인 노래방 in casual conversation or posts.",
+          "g": "Very casual"
+        },
+        {
+          "x": "빵 터지다",
+          "m": "to burst out laughing",
+          "r": "ppang teojida",
+          "w": "Reacting to something unexpectedly funny, unrelated to bread here.",
+          "g": "Casual"
+        },
+        {
+          "x": "쩐다",
+          "m": "That's incredible",
+          "r": "jjeonda",
+          "w": "Strong slang for an impressive or intense thing; not for formal settings.",
+          "g": "Very casual"
+        },
+        {
+          "x": "아싸!",
+          "m": "Yes! / Hooray!",
+          "r": "assa!",
+          "w": "An excited exclamation when something goes your way; distinct from 아싸 as slang for outsider.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Native Korean numbers and counters",
+          "prompt": "Say: Three rolls, please.",
+          "answer": "빵 세 개 주세요.",
+          "meaning": "Three rolls, please.",
+          "explanation": "Use the short native Korean form 세 before the general counter 개."
+        },
+        {
+          "title": "Contrast with 그래도",
+          "prompt": "Complete: 비가 와요. ___ 갈 거예요. (Even so)",
+          "answer": "비가 와요. 그래도 갈 거예요.",
+          "meaning": "It's raining. Even so, I'll go.",
+          "explanation": "그래도 introduces an action or situation that holds despite the preceding fact."
+        },
+        {
+          "title": "Requesting a favor with -아/어 줄래?",
+          "prompt": "Ask a close friend: Can you close the window for me?",
+          "answer": "창문 좀 닫아 줄래?",
+          "meaning": "Could you close the window for me?",
+          "explanation": "Attach -아/어 줄래? to a verb stem for a friendly request. Use a polite equivalent with people you do not know well."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Karaoke rooms",
+          "text": "A 노래방 usually offers private rooms for groups, while 코인 노래방 commonly charges by song or time and can be used solo. Pricing varies by venue."
+        },
+        {
+          "title": "Counting in bakeries",
+          "text": "With a noun followed by a quantity, 개 is a common general counter. 하나, 둘, 셋 become 한, 두, 세 before counters."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261224-1",
+          "title": "Getting a tricycle ride",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Asa ka padulong?",
+              "en": "Where are you headed?",
+              "task": "Say you're going to the public market.",
+              "answer": "Padulong ko sa merkado.",
+              "meaning": "I'm headed to the market.",
+              "reading": "Pa-du-long ko sa mer-ka-do."
+            },
+            {
+              "text": "Sige, moagi ta didto.",
+              "en": "All right, we'll pass by there.",
+              "task": "Ask how much the fare is.",
+              "answer": "Pila ang plete?",
+              "meaning": "How much is the fare?",
+              "reading": "Pi-la ang ple-te?"
+            },
+            {
+              "text": "Baynte pesos. Diri ka monaog?",
+              "en": "Twenty pesos. Are you getting off here?",
+              "task": "Ask to be dropped off right here.",
+              "answer": "Dinhi lang ko, palihog.",
+              "meaning": "Right here is fine, please.",
+              "reading": "Din-hi lang ko, pa-li-hog."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261224-2",
+          "title": "Setting up for a family gathering",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Naa pa tay andamon para sa panagtigom.",
+              "en": "We still have things to prepare for the gathering.",
+              "task": "Ask how you can help.",
+              "answer": "Unsay akong ikatabang?",
+              "meaning": "How can I help?",
+              "reading": "Un-say a-kong i-ka-ta-bang?"
+            },
+            {
+              "text": "Ibutang ang mga baso sa lamesa, palihog.",
+              "en": "Put the glasses on the table, please.",
+              "task": "Say sure, and ask how many glasses are needed.",
+              "answer": "Sige. Pila ka baso ang kinahanglan?",
+              "meaning": "Sure. How many glasses do we need?",
+              "reading": "Si-ge. Pi-la ka ba-so ang ki-na-hang-lan?"
+            },
+            {
+              "text": "Walo lang. Unya, isabit nato ang mga dekorasyon.",
+              "en": "Just eight. Then let's hang up the decorations.",
+              "task": "Offer to hang the decorations near the door.",
+              "answer": "Ako na lang ang mosabit sa mga dekorasyon dapit sa pultahan.",
+              "meaning": "I'll hang the decorations near the door.",
+              "reading": "A-ko na lang ang mo-sa-bit sa ma-nga de-ko-ras-yon da-pit sa pul-ta-han."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261224-3",
+          "title": "At a phone repair shop",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsay problema sa imong cellphone?",
+              "en": "What's wrong with your phone?",
+              "task": "Say that it won't charge anymore.",
+              "answer": "Dili na mo-charge akong cellphone.",
+              "meaning": "My phone won't charge anymore.",
+              "reading": "Di-li na mo-charge a-kong cellphone."
+            },
+            {
+              "text": "Nakasulay na ka ug laing charger?",
+              "en": "Have you tried another charger?",
+              "task": "Say yes, but it still won't charge.",
+              "answer": "Oo, pero dili gihapon mo-charge.",
+              "meaning": "Yes, but it still won't charge.",
+              "reading": "O-o, pe-ro di-li gi-ha-pon mo-charge."
+            },
+            {
+              "text": "Tan-awon sa nako ang charging port.",
+              "en": "I'll check the charging port first.",
+              "task": "Ask roughly how much it would cost if it has to be replaced.",
+              "answer": "Pila kaha ang bayad kung kinahanglan ilisan?",
+              "meaning": "About how much would it cost if it needs replacing?",
+              "reading": "Pi-la ka-ha ang ba-yad kung ki-na-hang-lan i-li-san?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "plete",
+          "m": "fare",
+          "r": "ple-te",
+          "w": "public transport; spelling plite also occurs"
+        },
+        {
+          "x": "hunong",
+          "m": "to stop",
+          "r": "hu-nong",
+          "w": "transport"
+        },
+        {
+          "x": "dapit",
+          "m": "near / area",
+          "r": "da-pit",
+          "w": "locations"
+        },
+        {
+          "x": "panagtigom",
+          "m": "gathering",
+          "r": "pa-nag-ti-gom",
+          "w": "social events"
+        },
+        {
+          "x": "andam",
+          "m": "ready / prepare",
+          "r": "an-dam",
+          "w": "preparations"
+        },
+        {
+          "x": "sabit",
+          "m": "to hang",
+          "r": "sa-bit",
+          "w": "decorations or clothing"
+        },
+        {
+          "x": "pultahan",
+          "m": "door",
+          "r": "pul-ta-han",
+          "w": "home"
+        },
+        {
+          "x": "sulayan",
+          "m": "to try or test",
+          "r": "su-la-yan",
+          "w": "checking something"
+        },
+        {
+          "x": "gihapon",
+          "m": "still / nevertheless",
+          "r": "gi-ha-pon",
+          "w": "continuing situations"
+        },
+        {
+          "x": "ilisan",
+          "m": "to replace or change something",
+          "r": "i-li-san",
+          "w": "repairs"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Atik ra",
+          "m": "Just kidding",
+          "r": "a-tik ra",
+          "w": "Common among Cebuano-speaking friends; atik can also refer to a lie or trick.",
+          "g": "Informal"
+        },
+        {
+          "x": "Chika ta",
+          "m": "Let's chat",
+          "r": "chi-ka ta",
+          "w": "Friendly invitation to catch up; chika is widely used in Philippine casual speech.",
+          "g": "Casual"
+        },
+        {
+          "x": "Sakto ka!",
+          "m": "You're right!",
+          "r": "sak-to ka",
+          "w": "Agreeing with a friend's point; ordinary conversational expression rather than strong slang.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Keri ra",
+          "m": "It's manageable / I can handle it",
+          "r": "ke-ri ra",
+          "w": "Philippine informal borrowed slang combined with Cebuano ra; usage varies by speaker.",
+          "g": "Very casual"
+        },
+        {
+          "x": "Larga na!",
+          "m": "Let's go now!",
+          "r": "lar-ga na",
+          "w": "Casual urging when a group is ready to depart.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Asking a quantity with pila ka",
+          "prompt": "Ask: How many chairs do we need?",
+          "answer": "Pila ka lingkuranan ang kinahanglan?",
+          "meaning": "How many chairs do we need?",
+          "explanation": "Use pila ka before a countable noun to ask how many."
+        },
+        {
+          "title": "Continuing states with gihapon",
+          "prompt": "Say: The store is still closed.",
+          "answer": "Sirado gihapon ang tindahan.",
+          "meaning": "The store is still closed.",
+          "explanation": "Gihapon indicates that a state persists, even when a change might have been expected."
+        },
+        {
+          "title": "Arranging a service with magpa-",
+          "prompt": "Say: I'll have my phone repaired.",
+          "answer": "Magpaayo ko sa akong cellphone.",
+          "meaning": "I'll have my phone repaired.",
+          "explanation": "The magpa- construction indicates arranging for someone else to perform an action; magpaayo means to have something fixed."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Tricycle fares",
+          "text": "Tricycle routes and rates depend on the locality and whether the ride is shared or hired privately. Ask the fare before boarding if you're unsure."
+        },
+        {
+          "title": "English in repair shops",
+          "text": "Cebuano speakers often mix English terms for technology into Cebuano sentences, such as charger and cellphone. This is normal conversational code-switching."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261224-1",
+          "title": "Joining a gym",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "¿Ya es socio o quiere inscribirse?",
+              "en": "Are you already a member, or would you like to sign up?",
+              "task": "Say you would like to sign up for a month.",
+              "answer": "Quiero inscribirme por un mes.",
+              "meaning": "I'd like to sign up for one month.",
+              "reading": "KYE-ro in-skri-BEER-me por un mes."
+            },
+            {
+              "text": "Tenemos un plan sin permanencia.",
+              "en": "We have a plan with no long-term commitment.",
+              "task": "Ask whether group classes are included.",
+              "answer": "¿Están incluidas las clases colectivas?",
+              "meaning": "Are group classes included?",
+              "reading": "es-TAN in-klu-EE-das las KLA-ses ko-lek-TEE-bas?"
+            },
+            {
+              "text": "Sí, pero hay que reservar plaza.",
+              "en": "Yes, but you have to reserve a spot.",
+              "task": "Ask how to book a class.",
+              "answer": "¿Cómo se reserva una clase?",
+              "meaning": "How do you book a class?",
+              "reading": "KO-mo se re-SER-ba OO-na KLA-se?"
+            }
+          ]
+        },
+        {
+          "id": "es-20261224-2",
+          "title": "Picking up repaired shoes",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Viene a recoger unos zapatos?",
+              "en": "Are you here to pick up some shoes?",
+              "task": "Say yes, you dropped them off on Tuesday.",
+              "answer": "Sí, los dejé el martes.",
+              "meaning": "Yes, I dropped them off on Tuesday.",
+              "reading": "see, los de-HE el MAR-tes."
+            },
+            {
+              "text": "Aquí están. Les hemos cambiado las suelas.",
+              "en": "Here they are. We've replaced the soles.",
+              "task": "Ask whether you can try them on before leaving.",
+              "answer": "¿Me los puedo probar antes de irme?",
+              "meaning": "Can I try them on before I go?",
+              "reading": "me los PWE-do pro-BAR AN-tes de EER-me?"
+            },
+            {
+              "text": "Claro. ¿Le resultan cómodos?",
+              "en": "Of course. Do they feel comfortable?",
+              "task": "Say they are much more comfortable now.",
+              "answer": "Sí, ahora son mucho más cómodos.",
+              "meaning": "Yes, they're much more comfortable now.",
+              "reading": "see, a-O-ra son MOO-cho mas KO-mo-dos."
+            }
+          ]
+        },
+        {
+          "id": "es-20261224-3",
+          "title": "Planning a shared holiday meal",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Qué te parece si cada uno trae algo para cenar?",
+              "en": "How about everyone bringing something for dinner?",
+              "task": "Say that's a good idea and offer to bring dessert.",
+              "answer": "Me parece buena idea. Yo me encargo del postre.",
+              "meaning": "That's a good idea. I'll take care of dessert.",
+              "reading": "me pa-RE-se BWE-na i-DE-a. yo me en-KAR-go del POS-tre."
+            },
+            {
+              "text": "El problema es que aún no sabemos cuántos seremos.",
+              "en": "The problem is we still don't know how many of us there'll be.",
+              "task": "Suggest preparing enough for ten just in case.",
+              "answer": "Podríamos preparar para diez, por si acaso.",
+              "meaning": "We could prepare enough for ten, just in case.",
+              "reading": "po-DREE-a-mos pre-pa-RAR PA-ra dyes, por si a-KA-so."
+            },
+            {
+              "text": "Perfecto. Te aviso en cuanto lo confirme.",
+              "en": "Perfect. I'll let you know as soon as I confirm it.",
+              "task": "Tell them to let you know by Friday at the latest.",
+              "answer": "Avísame como muy tarde el viernes.",
+              "meaning": "Let me know by Friday at the latest.",
+              "reading": "a-BEE-sa-me KO-mo mwee TAR-de el BYER-nes."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "la cuota",
+          "m": "membership fee / installment",
+          "r": "KWO-ta",
+          "w": "gym and subscriptions"
+        },
+        {
+          "x": "inscribirse",
+          "m": "to sign up",
+          "r": "in-skri-BEER-se",
+          "w": "classes and clubs"
+        },
+        {
+          "x": "la permanencia",
+          "m": "minimum commitment period",
+          "r": "per-ma-NEN-sya",
+          "w": "contracts, especially in Spain"
+        },
+        {
+          "x": "el vestuario",
+          "m": "changing room / locker room",
+          "r": "bes-TWA-ryo",
+          "w": "gyms and sports facilities"
+        },
+        {
+          "x": "el zapatero / la zapatera",
+          "m": "shoe repairer / shoemaker",
+          "r": "sa-pa-TE-ro / sa-pa-TE-ra",
+          "w": "repair shops"
+        },
+        {
+          "x": "la suela",
+          "m": "sole of a shoe",
+          "r": "SWE-la",
+          "w": "footwear"
+        },
+        {
+          "x": "el arreglo",
+          "m": "repair / fix",
+          "r": "a-RRE-glo",
+          "w": "repairs"
+        },
+        {
+          "x": "encargarse de",
+          "m": "to take responsibility for",
+          "r": "en-kar-GAR-se de",
+          "w": "dividing tasks"
+        },
+        {
+          "x": "el postre",
+          "m": "dessert",
+          "r": "POS-tre",
+          "w": "meals"
+        },
+        {
+          "x": "por si acaso",
+          "m": "just in case",
+          "r": "por si a-KA-so",
+          "w": "contingency plans"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Estar a tope",
+          "m": "To be very busy / at full capacity",
+          "r": "es-TAR a TO-pe",
+          "w": "Spain; people, gyms or venues; can also mean full of energy.",
+          "g": "Casual"
+        },
+        {
+          "x": "¡Qué chido!",
+          "m": "How cool!",
+          "r": "ke CHEE-do",
+          "w": "Mexico; enthusiastic reaction among acquaintances or friends.",
+          "g": "Informal"
+        },
+        {
+          "x": "Me late",
+          "m": "Sounds good to me / I like it",
+          "r": "me LA-te",
+          "w": "Mexico; agreeing to a proposed plan.",
+          "g": "Informal"
+        },
+        {
+          "x": "Currar",
+          "m": "To work",
+          "r": "ku-RRAR",
+          "w": "Spain; colloquial verb in everyday speech.",
+          "g": "Informal"
+        },
+        {
+          "x": "Ni de broma",
+          "m": "No way / not a chance",
+          "r": "nee de BRO-ma",
+          "w": "Common in Spain and understood elsewhere; emphatic rejection, sometimes playful.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Two object pronouns together",
+          "prompt": "Say: I'm going to try them on. (the shoes)",
+          "answer": "Me los voy a probar.",
+          "meaning": "I'm going to try them on.",
+          "explanation": "For probarse, the reflexive me precedes direct-object los. Both can go before the conjugated voy, or together after the infinitive: Voy a probármelos."
+        },
+        {
+          "title": "Taking charge with encargarse de",
+          "prompt": "Say: I'll take care of the drinks.",
+          "answer": "Me encargo de las bebidas.",
+          "meaning": "I'll take care of the drinks.",
+          "explanation": "Use encargarse de + noun or infinitive to indicate who assumes responsibility for a task."
+        },
+        {
+          "title": "Distribution with cada uno",
+          "prompt": "Say: Each person brings a dish.",
+          "answer": "Cada uno trae un plato.",
+          "meaning": "Each person brings a dish.",
+          "explanation": "Cada uno refers to each individual in a group and takes a singular verb such as trae. Use cada una for an all-feminine group where appropriate."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Club memberships",
+          "text": "In Spain, sin permanencia usually indicates a plan without a minimum commitment period. Check the cancellation notice and fees separately, as conditions vary."
+        },
+        {
+          "title": "Christmas Eve meal",
+          "text": "Nochebuena is December 24 and in many Spanish-speaking communities is a time for gathering with family or friends. Meal timing, dishes and traditions vary by household and region."
+        }
+      ]
+    }
+  }
+}
