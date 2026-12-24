@@ -4,7 +4,7 @@ Learn **Japanese, Korean, Bisaya (Cebuano) and Spanish** with guided dialogues, 
 
 ## Get started
 
-Visit the GitHub Pages site or run locally with Node.js 22 or later.
+[Open Sabi Language Lab](https://siballin.github.io/sabi-language-lab/) or run locally with Node.js 22 or later.
 
 ```sh
 npm start
