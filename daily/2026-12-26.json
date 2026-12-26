@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261226-1",
+          "title": "Getting your glasses adjusted",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "今日はどうされましたか。",
+              "en": "How can I help you today?",
+              "task": "Explain that your glasses keep slipping down.",
+              "answer": "メガネがずり落ちるんですが。",
+              "meaning": "My glasses keep slipping down.",
+              "reading": "Megane ga zuri ochiru n desu ga."
+            },
+            {
+              "text": "鼻当てを調整しましょうか。",
+              "en": "Shall I adjust the nose pads?",
+              "task": "Accept and explain that your right ear also hurts.",
+              "answer": "お願いします。右の耳も痛いです。",
+              "meaning": "Yes, please. My right ear hurts too.",
+              "reading": "Onegai shimasu. Migi no mimi mo itai desu."
+            },
+            {
+              "text": "これでいかがですか。",
+              "en": "How are they now?",
+              "task": "Say they feel much more comfortable.",
+              "answer": "だいぶ楽になりました。",
+              "meaning": "They feel much more comfortable now.",
+              "reading": "Daibu raku ni narimashita."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261226-2",
+          "title": "Changing picnic plans because of rain",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "明日は雨が降りそうだね。",
+              "en": "It looks like it's going to rain tomorrow, doesn't it?",
+              "task": "Suggest eating indoors instead.",
+              "answer": "じゃあ、室内で食べようか。",
+              "meaning": "Then shall we eat indoors?",
+              "reading": "Jā, shitsunai de tabeyō ka."
+            },
+            {
+              "text": "駅前の食堂はどう？",
+              "en": "How about the cafeteria in front of the station?",
+              "task": "Say it might be crowded at lunchtime.",
+              "answer": "昼ごろは混んでるかも。",
+              "meaning": "It might be crowded around noon.",
+              "reading": "Hiru goro wa konderu kamo."
+            },
+            {
+              "text": "少し早めに行く？",
+              "en": "Shall we go a little earlier?",
+              "task": "Suggest meeting at eleven.",
+              "answer": "十一時に待ち合わせしよう。",
+              "meaning": "Let's meet at eleven.",
+              "reading": "Jūichi-ji ni machiawase shiyō."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261226-3",
+          "title": "Trying a keyboard at a music store",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "何かお探しですか。",
+              "en": "Are you looking for something?",
+              "task": "Explain that you are looking for a keyboard you can use at home.",
+              "answer": "自宅で使えるキーボードを探しています。",
+              "meaning": "I'm looking for a keyboard I can use at home.",
+              "reading": "Jitaku de tsukaeru kībōdo o sagashite imasu."
+            },
+            {
+              "text": "こちらの機種はいかがですか。",
+              "en": "How about this model?",
+              "task": "Ask whether you can try playing it with headphones.",
+              "answer": "ヘッドホンで試奏することはできますか。",
+              "meaning": "Is it possible to try playing it with headphones?",
+              "reading": "Heddohon de shisō suru koto wa dekimasu ka."
+            },
+            {
+              "text": "はい、鍵盤のタッチも確かめてみてください。",
+              "en": "Yes, please check how the keys feel, too.",
+              "task": "Say you like the feel but want a lighter model.",
+              "answer": "タッチは好きですが、もう少し軽い機種はありますか。",
+              "meaning": "I like the feel, but do you have a slightly lighter model?",
+              "reading": "Tacchi wa suki desu ga, mō sukoshi karui kishu wa arimasu ka."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "鼻当て",
+          "m": "nose pad (on glasses)",
+          "r": "hanaate",
+          "w": "optician"
+        },
+        {
+          "x": "調整",
+          "m": "adjustment",
+          "r": "chōsei",
+          "w": "fitting equipment or settings"
+        },
+        {
+          "x": "ずり落ちる",
+          "m": "to slip down",
+          "r": "zuri ochiru",
+          "w": "glasses or clothing"
+        },
+        {
+          "x": "天気予報",
+          "m": "weather forecast",
+          "r": "tenki yohō",
+          "w": "planning an outing"
+        },
+        {
+          "x": "室内",
+          "m": "indoors",
+          "r": "shitsunai",
+          "w": "weather alternatives"
+        },
+        {
+          "x": "混雑",
+          "m": "crowding / congestion",
+          "r": "konzatsu",
+          "w": "shops or public spaces"
+        },
+        {
+          "x": "待ち合わせ",
+          "m": "meeting up at an agreed place and time",
+          "r": "machiawase",
+          "w": "social plans"
+        },
+        {
+          "x": "機種",
+          "m": "model (of a device)",
+          "r": "kishu",
+          "w": "shopping for electronics"
+        },
+        {
+          "x": "試奏",
+          "m": "trying out a musical instrument by playing it",
+          "r": "shisō",
+          "w": "music stores"
+        },
+        {
+          "x": "鍵盤",
+          "m": "keyboard / keys of a musical instrument",
+          "r": "kenban",
+          "w": "instruments"
+        }
+      ],
+      "slang": [
+        {
+          "x": "それな",
+          "m": "Exactly / that's so true",
+          "r": "sore na",
+          "w": "Friends and online chat in Japan; agreement with what someone just said.",
+          "g": "Very casual"
+        },
+        {
+          "x": "ざっくり",
+          "m": "roughly / in broad strokes",
+          "r": "zakkuri",
+          "w": "Common conversational Japanese; summaries, estimates and plans.",
+          "g": "Conversational"
+        },
+        {
+          "x": "ワンチャン",
+          "m": "There's a chance / maybe it'll work",
+          "r": "wanchan",
+          "w": "Youth and internet slang; implies a slim or uncertain possibility.",
+          "g": "Very informal"
+        },
+        {
+          "x": "イケてる",
+          "m": "cool / stylish",
+          "r": "iketeru",
+          "w": "Colloquial compliment for an outfit, idea or person; may sound dated to some speakers.",
+          "g": "Informal"
+        },
+        {
+          "x": "しょうがない",
+          "m": "It can't be helped",
+          "r": "shō ga nai",
+          "w": "Common everyday contraction of 仕様がない; can sound dismissive depending on tone.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Appearance with ～そう",
+          "prompt": "Use the appearance form of 降る to say: It looks like it will snow.",
+          "answer": "雪が降りそうです。",
+          "meaning": "It looks like it will snow.",
+          "explanation": "Attach そう to the verb's ます stem (降り). This expresses how a situation looks, rather than reported information."
+        },
+        {
+          "title": "Ease with ～やすい",
+          "prompt": "Say: These keys are easy to press.",
+          "answer": "この鍵盤は押しやすいです。",
+          "meaning": "These keys are easy to press.",
+          "explanation": "Attach やすい to the ます stem of a verb (押し) to describe something that is easy to do."
+        },
+        {
+          "title": "Giving a reason with ～ので",
+          "prompt": "Say: Because it's cold, let's eat inside.",
+          "answer": "寒いので、室内で食べましょう。",
+          "meaning": "Because it's cold, let's eat indoors.",
+          "explanation": "ので connects a reason to a result or suggestion. After an i-adjective such as 寒い, attach it directly."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Trying musical instruments",
+          "text": "At many Japanese instrument stores, 試奏 (trial playing) is welcome after asking staff. Keep the volume modest or use headphones when offered."
+        },
+        {
+          "title": "Getting glasses fitted",
+          "text": "An optician may offer adjustments to the nose pads or ear pieces. Ask whether there is a fee if the glasses were purchased elsewhere."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261226-1",
+          "title": "Booking a badminton court",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "어떤 시설을 이용하실 건가요?",
+              "en": "Which facility will you be using?",
+              "task": "Say you would like to book a badminton court.",
+              "answer": "배드민턴 코트를 예약하고 싶은데요.",
+              "meaning": "I'd like to book a badminton court.",
+              "reading": "Baedeuminteon koteureul yeyakago sipeundeyo."
+            },
+            {
+              "text": "토요일 오전 열 시에 한 코트가 비어 있어요.",
+              "en": "One court is free at ten on Saturday morning.",
+              "task": "Ask whether you can use it for two hours.",
+              "answer": "두 시간 동안 이용할 수 있나요?",
+              "meaning": "Can we use it for two hours?",
+              "reading": "Du sigan dongan iyonghal su innayo?"
+            },
+            {
+              "text": "네, 라켓도 대여하실 건가요?",
+              "en": "Yes. Will you be renting rackets too?",
+              "task": "Say no, you will bring your own rackets.",
+              "answer": "아니요, 저희 라켓을 가져갈게요.",
+              "meaning": "No, we'll bring our own rackets.",
+              "reading": "Aniyo, jeohui rakeseul gajyeogalgeyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261226-2",
+          "title": "Collecting a parcel from an apartment locker",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "택배를 찾으러 오셨어요?",
+              "en": "Are you here to pick up a parcel?",
+              "task": "Say yes, but you did not receive a notification message.",
+              "answer": "네, 그런데 안내 문자를 못 받았어요.",
+              "meaning": "Yes, but I didn't receive a notification text.",
+              "reading": "Ne, geureonde annae munjareul mot badasseoyo."
+            },
+            {
+              "text": "보관함 번호는 아세요?",
+              "en": "Do you know the locker number?",
+              "task": "Say you do not know the number and ask how to check it.",
+              "answer": "번호를 모르는데 어떻게 확인해요?",
+              "meaning": "I don't know the number; how can I check it?",
+              "reading": "Beonhoreul moreuneunde eotteoke hwaginhaeyo?"
+            },
+            {
+              "text": "이 화면에서 배송 정보를 확인하시면 돼요.",
+              "en": "You can check the delivery information on this screen.",
+              "task": "Thank the attendant and say you found it.",
+              "answer": "감사합니다. 찾았어요.",
+              "meaning": "Thank you. I found it.",
+              "reading": "Gamsahamnida. Chajasseoyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261226-3",
+          "title": "Choosing a gift at a bookstore",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "찾으시는 책이 있으세요?",
+              "en": "Is there a book you are looking for?",
+              "task": "Say you are looking for a book to give as a gift.",
+              "answer": "선물할 책을 찾고 있어요.",
+              "meaning": "I'm looking for a book to give as a gift.",
+              "reading": "Seonmulhal chaegeul chatgo isseoyo."
+            },
+            {
+              "text": "어떤 종류의 책을 원하세요?",
+              "en": "What kind of book would you like?",
+              "task": "Say you would like a travel essay collection.",
+              "answer": "여행 에세이를 보고 싶어요.",
+              "meaning": "I'd like to look at travel essays.",
+              "reading": "Yeohaeng eseireul bogo sipeoyo."
+            },
+            {
+              "text": "이 책은 어떠세요?",
+              "en": "How about this book?",
+              "task": "Say you will take it and ask for gift wrapping.",
+              "answer": "이걸로 할게요. 선물 포장도 부탁드려요.",
+              "meaning": "I'll take this one. Please gift-wrap it too.",
+              "reading": "Igeollo halgeyo. Seonmul pojangdo butakdeuryeoyo."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "시설",
+          "m": "facility",
+          "r": "siseol",
+          "w": "sports centers and public venues"
+        },
+        {
+          "x": "코트",
+          "m": "court",
+          "r": "koteu",
+          "w": "racket sports"
+        },
+        {
+          "x": "대여",
+          "m": "rental / lending",
+          "r": "daeyeo",
+          "w": "renting equipment"
+        },
+        {
+          "x": "비어 있다",
+          "m": "to be empty / unoccupied",
+          "r": "bieo itda",
+          "w": "rooms or reservations"
+        },
+        {
+          "x": "택배",
+          "m": "parcel delivery / delivered parcel",
+          "r": "taekbae",
+          "w": "deliveries"
+        },
+        {
+          "x": "보관함",
+          "m": "locker / storage compartment",
+          "r": "bogwanham",
+          "w": "parcel collection"
+        },
+        {
+          "x": "안내 문자",
+          "m": "notification text / informational text message",
+          "r": "annae munja",
+          "w": "service messages"
+        },
+        {
+          "x": "배송",
+          "m": "delivery / shipping",
+          "r": "baesong",
+          "w": "tracking orders"
+        },
+        {
+          "x": "서점",
+          "m": "bookstore",
+          "r": "seojeom",
+          "w": "shopping for books"
+        },
+        {
+          "x": "종류",
+          "m": "kind / type",
+          "r": "jongnyu",
+          "w": "choosing between options"
+        }
+      ],
+      "slang": [
+        {
+          "x": "현타 왔어",
+          "m": "Reality hit me / I suddenly snapped back to reality",
+          "r": "hyeonta wasseo",
+          "w": "South Korean youth and internet speech; often describes a sobering realization after excitement or indulgence.",
+          "g": "Very casual"
+        },
+        {
+          "x": "칼퇴",
+          "m": "leaving work right on time",
+          "r": "kaltoe",
+          "w": "South Korean workplace slang; short for 칼퇴근, usually among colleagues or friends.",
+          "g": "Informal"
+        },
+        {
+          "x": "어이없어",
+          "m": "That's ridiculous / unbelievable",
+          "r": "eoieopseo",
+          "w": "Casual frustration or disbelief; can sound rude if directed at someone.",
+          "g": "Casual"
+        },
+        {
+          "x": "괜찮네",
+          "m": "Not bad / that's pretty good",
+          "r": "gwaenchane",
+          "w": "Familiar conversational reaction when pleasantly surprised.",
+          "g": "Casual"
+        },
+        {
+          "x": "오케이",
+          "m": "Okay / agreed",
+          "r": "okei",
+          "w": "English-derived conversational borrowing widely used among friends in South Korea.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Introducing a situation with -는데요",
+          "prompt": "Say politely: I'm looking for a rental racket.",
+          "answer": "대여할 라켓을 찾고 있는데요.",
+          "meaning": "I'm looking for a racket to rent.",
+          "explanation": "A clause ending in -는데요 can give background and invite the listener to respond or offer help. Here it follows the progressive 찾고 있다."
+        },
+        {
+          "title": "Before an action with -기 전에",
+          "prompt": "Say: Check the number before opening the locker.",
+          "answer": "보관함을 열기 전에 번호를 확인하세요.",
+          "meaning": "Check the number before opening the locker.",
+          "explanation": "Attach -기 전에 to a verb stem to indicate that another action happens before it."
+        },
+        {
+          "title": "Condition with -(으)면",
+          "prompt": "Say: If it rains, I'll exercise indoors.",
+          "answer": "비가 오면 실내에서 운동할 거예요.",
+          "meaning": "If it rains, I'll exercise indoors.",
+          "explanation": "Use -(으)면 to introduce a condition. The stem 오- ends in a vowel, so it takes -면."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Community sports halls",
+          "text": "Public recreation centers in South Korea may have separate booking systems or time slots. Look for 예약 (reservation) and 대여 (rental) before you visit."
+        },
+        {
+          "title": "Parcel lockers",
+          "text": "무인 택배함 refers to an unattended parcel locker. Instructions may arrive by text or app notification; keep pickup codes private and check the compartment number."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261226-1",
+          "title": "Calling about a room for rent",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Nangita kag abangan?",
+              "en": "Are you looking for a place to rent?",
+              "task": "Say yes and ask whether a room is still available.",
+              "answer": "Oo. Naa pa bay bakanteng kuwarto?",
+              "meaning": "Yes. Is there still a vacant room?",
+              "reading": "O-o. Na-a pa bay ba-kan-teng ku-war-to?"
+            },
+            {
+              "text": "Naa pa. Apil na ang tubig sa abang, pero lahi ang bayad sa kuryente.",
+              "en": "There's still one available. Water is included in the rent, but electricity is paid separately.",
+              "task": "Ask how much rent costs per month.",
+              "answer": "Pila ang abang matag bulan?",
+              "meaning": "How much is the rent each month?",
+              "reading": "Pi-la ang a-bang ma-tag bu-lan?"
+            },
+            {
+              "text": "Pwede nimo tan-awon karong Sabado.",
+              "en": "You can view it this Saturday.",
+              "task": "Ask if you can come around two in the afternoon.",
+              "answer": "Pwede ko moanhi mga alas dos sa hapon?",
+              "meaning": "Can I come around two in the afternoon?",
+              "reading": "Pwe-de ko mo-an-hi mga a-las dos sa ha-pon?"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261226-2",
+          "title": "Looking for a lost ID at a community center",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsa imong gipangita?",
+              "en": "What are you looking for?",
+              "task": "Explain that you lost your ID earlier.",
+              "answer": "Nawala akong ID ganina.",
+              "meaning": "I lost my ID earlier.",
+              "reading": "Na-wa-la a-kong ay-di ga-ni-na."
+            },
+            {
+              "text": "Asa nimo to kataposang nakita?",
+              "en": "Where did you last see it?",
+              "task": "Explain that you saw it near the entrance.",
+              "answer": "Nakita nako to sa may pultahan.",
+              "meaning": "I saw it near the doorway.",
+              "reading": "Na-ki-ta na-ko to sa may pul-ta-han."
+            },
+            {
+              "text": "Ibilin lang diri imong numero para matawagan ka namo.",
+              "en": "Just leave your number here so we can call you.",
+              "task": "Agree and say you'll write it here.",
+              "answer": "Sige, isulat nako diri.",
+              "meaning": "Okay, I'll write it here.",
+              "reading": "Si-ge, i-su-lat na-ko di-ri."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261226-3",
+          "title": "Having coffee at a friend's house",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Magkape ta?",
+              "en": "Shall we have coffee?",
+              "task": "Accept, but ask for coffee without sugar.",
+              "answer": "Oo, pero ayaw lang butangi og asukar ang ako.",
+              "meaning": "Yes, but please don't put sugar in mine.",
+              "reading": "O-o, pe-ro a-yaw lang bu-tang-i og a-su-kar ang a-ko."
+            },
+            {
+              "text": "Ganahan kag gatas?",
+              "en": "Would you like milk?",
+              "task": "Ask for just a little milk, please.",
+              "answer": "Gamay lang nga gatas, palihog.",
+              "meaning": "Just a little milk, please.",
+              "reading": "Ga-may lang nga ga-tas, pa-li-hog."
+            },
+            {
+              "text": "Init pa kaayo ang kape.",
+              "en": "The coffee is still very hot.",
+              "task": "Say you will wait for it to cool down a little.",
+              "answer": "Hulaton sa nako nga mobugnaw og gamay.",
+              "meaning": "I'll wait for it to cool down a little first.",
+              "reading": "Hu-la-ton sa na-ko nga mo-bug-naw og ga-may."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "abang",
+          "m": "rent",
+          "r": "a-bang",
+          "w": "housing"
+        },
+        {
+          "x": "deposito",
+          "m": "deposit",
+          "r": "de-po-si-to",
+          "w": "renting or booking"
+        },
+        {
+          "x": "matag bulan",
+          "m": "each month",
+          "r": "ma-tag bu-lan",
+          "w": "recurring payments"
+        },
+        {
+          "x": "bakante",
+          "m": "vacant / available",
+          "r": "ba-kan-te",
+          "w": "rooms or seats"
+        },
+        {
+          "x": "nawala",
+          "m": "was lost / went missing",
+          "r": "na-wa-la",
+          "w": "misplaced items"
+        },
+        {
+          "x": "ganina",
+          "m": "earlier today / a little while ago",
+          "r": "ga-ni-na",
+          "w": "describing a recent event"
+        },
+        {
+          "x": "ibilin",
+          "m": "to leave something behind",
+          "r": "i-bi-lin",
+          "w": "a message or contact detail"
+        },
+        {
+          "x": "asukar",
+          "m": "sugar",
+          "r": "a-su-kar",
+          "w": "food and drink"
+        },
+        {
+          "x": "gatas",
+          "m": "milk",
+          "r": "ga-tas",
+          "w": "drink orders"
+        },
+        {
+          "x": "mobugnaw",
+          "m": "to become cool / cool down",
+          "r": "mo-bug-naw",
+          "w": "temperature"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Bai",
+          "m": "buddy / mate",
+          "r": "bay",
+          "w": "Familiar form of address among peers in many Cebuano-speaking communities; often used among men.",
+          "g": "Informal"
+        },
+        {
+          "x": "Pastilan!",
+          "m": "Good grief! / Oh my!",
+          "r": "pas-ti-lan",
+          "w": "Cebuano exclamation of frustration, surprise or disbelief; tone matters.",
+          "g": "Casual"
+        },
+        {
+          "x": "Mao gyud!",
+          "m": "Exactly! / That's right!",
+          "r": "ma-o gyud",
+          "w": "Strong agreement; gyud may be pronounced or written jud in some varieties.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Bahala na",
+          "m": "Whatever happens / we'll take our chances",
+          "r": "ba-ha-la na",
+          "w": "Widely used Philippine expression; can communicate resolve or resignation depending on context.",
+          "g": "Casual"
+        },
+        {
+          "x": "Lamia!",
+          "m": "How delicious!",
+          "r": "la-mi-a",
+          "w": "Excited reaction to good food; also heard in the fuller form Lamia uy!",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Not yet with wala pa",
+          "prompt": "Say: I haven't paid yet.",
+          "answer": "Wala pa ko kabayad.",
+          "meaning": "I haven't paid yet.",
+          "explanation": "Wala pa expresses an action or state that has not happened yet; kabayad here expresses having managed to pay."
+        },
+        {
+          "title": "No longer with dili na",
+          "prompt": "Say: I don't drink coffee anymore.",
+          "answer": "Dili na ko moinom og kape.",
+          "meaning": "I don't drink coffee anymore.",
+          "explanation": "Dili negates the action; na adds the sense of a change from a previous habit or state."
+        },
+        {
+          "title": "Purpose with para",
+          "prompt": "Say: I came here to look at the room.",
+          "answer": "Mianhi ko diri para tan-awon ang kuwarto.",
+          "meaning": "I came here to look at the room.",
+          "explanation": "Para introduces the purpose of the main action. Tan-awon points to the room as the thing to be viewed."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Clarifying rental terms",
+          "text": "Abang refers to rent. Electricity and water may or may not be included, so apil na ba ang tubig? (Is water included?) is a practical question before agreeing."
+        },
+        {
+          "title": "Coffee and hospitality",
+          "text": "Coffee may be served already sweetened or with sugar and milk offered separately. Ayaw lang butangi og asukar (please don't add sugar) helps explain a preference politely."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261226-1",
+          "title": "Asking for a trim at a hair salon",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Cómo quiere que se lo corte?",
+              "en": "How would you like your hair cut?",
+              "task": "Ask for just the ends to be trimmed and say you want to keep the length.",
+              "answer": "Solo las puntas, por favor. Quiero mantener el largo.",
+              "meaning": "Just the ends, please. I want to keep the length.",
+              "reading": "SO-lo las PUN-tas, por fa-VOR. KYE-ro man-te-NER el LAR-go."
+            },
+            {
+              "text": "¿Le dejo el flequillo como está?",
+              "en": "Shall I leave your bangs as they are?",
+              "task": "Say yes, and ask them not to cut it.",
+              "answer": "Sí, no me lo corte, por favor.",
+              "meaning": "Yes, please don't cut it.",
+              "reading": "see, no me lo KOR-te, por fa-VOR."
+            },
+            {
+              "text": "¿Quiere que le ponga laca al final?",
+              "en": "Would you like me to apply hairspray at the end?",
+              "task": "Politely decline the hairspray.",
+              "answer": "No, gracias. Prefiero que no me ponga laca.",
+              "meaning": "No, thank you. I'd prefer you not to put hairspray on my hair.",
+              "reading": "no, GRA-syas. pre-FYE-ro ke no me PON-ga LA-ka."
+            }
+          ]
+        },
+        {
+          "id": "es-20261226-2",
+          "title": "Navigating a bus detour",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Por las obras, esta línea no pasa por el centro.",
+              "en": "Because of construction, this route doesn't go through the city center.",
+              "task": "Ask if there is another way to get downtown.",
+              "answer": "¿Hay otra forma de llegar al centro?",
+              "meaning": "Is there another way to get downtown?",
+              "reading": "ai O-tra FOR-ma de ye-GAR al SEN-tro?"
+            },
+            {
+              "text": "Puede coger el 24 en la parada provisional.",
+              "en": "You can catch the number 24 at the temporary stop.",
+              "task": "Ask how far away the stop is.",
+              "answer": "¿A qué distancia está la parada?",
+              "meaning": "How far away is the stop?",
+              "reading": "a ke dis-TAN-sya es-TA la pa-RA-da?"
+            },
+            {
+              "text": "A dos calles de aquí, después de la farmacia.",
+              "en": "Two streets away from here, past the pharmacy.",
+              "task": "Ask how often the number 24 runs.",
+              "answer": "¿Cada cuánto pasa el veinticuatro?",
+              "meaning": "How often does the number 24 come by?",
+              "reading": "KA-da KWAN-to PA-sa el beyn-ti-KWA-tro?"
+            }
+          ]
+        },
+        {
+          "id": "es-20261226-3",
+          "title": "Buying a used digital camera",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Te interesa esta cámara de segunda mano?",
+              "en": "Are you interested in this secondhand camera?",
+              "task": "Say yes and ask how many shutter actuations it has.",
+              "answer": "Sí, ¿cuántos disparos tiene el obturador?",
+              "meaning": "Yes, what is the shutter count?",
+              "reading": "see, KWAN-tos dis-PA-ros TYE-ne el ob-tu-ra-DOR?"
+            },
+            {
+              "text": "Tiene unos diez mil. La puedes probar.",
+              "en": "It has about ten thousand. You can test it.",
+              "task": "Ask whether the autofocus works well in low light.",
+              "answer": "¿Funciona bien el enfoque automático con poca luz?",
+              "meaning": "Does the autofocus work well in low light?",
+              "reading": "fun-SYO-na byen el en-FO-ke aw-to-MA-ti-ko kon PO-ka loos?"
+            },
+            {
+              "text": "Sí, pero no incluye tarjeta de memoria.",
+              "en": "Yes, but a memory card isn't included.",
+              "task": "Ask if you can test it with your own memory card.",
+              "answer": "¿Puedo probarla con mi propia tarjeta?",
+              "meaning": "Can I test it using my own card?",
+              "reading": "PWE-do pro-BAR-la kon mee PRO-pya tar-HE-ta?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "las puntas",
+          "m": "the ends (of hair)",
+          "r": "las PUN-tas",
+          "w": "haircuts"
+        },
+        {
+          "x": "el flequillo",
+          "m": "bangs / fringe",
+          "r": "el fle-KEE-yo",
+          "w": "hair styling"
+        },
+        {
+          "x": "la laca",
+          "m": "hairspray",
+          "r": "la LA-ka",
+          "w": "hair products"
+        },
+        {
+          "x": "el desvío",
+          "m": "detour / diversion",
+          "r": "el des-BEE-o",
+          "w": "road works and transit"
+        },
+        {
+          "x": "la parada provisional",
+          "m": "temporary stop",
+          "r": "la pa-RA-da pro-bi-syo-NAL",
+          "w": "public transport changes"
+        },
+        {
+          "x": "las obras",
+          "m": "construction / roadworks",
+          "r": "las O-bras",
+          "w": "service disruptions"
+        },
+        {
+          "x": "cada cuánto",
+          "m": "how often",
+          "r": "KA-da KWAN-to",
+          "w": "asking about frequency"
+        },
+        {
+          "x": "de segunda mano",
+          "m": "secondhand / used",
+          "r": "de se-GUN-da MA-no",
+          "w": "shopping"
+        },
+        {
+          "x": "el obturador",
+          "m": "shutter",
+          "r": "el ob-tu-ra-DOR",
+          "w": "digital cameras"
+        },
+        {
+          "x": "el enfoque automático",
+          "m": "autofocus",
+          "r": "el en-FO-ke aw-to-MA-ti-ko",
+          "w": "camera features"
+        }
+      ],
+      "slang": [
+        {
+          "x": "De lujo",
+          "m": "fantastic / great",
+          "r": "de LOO-ho",
+          "w": "Common conversational expression in Spain, often when approving a plan or outcome.",
+          "g": "Informal"
+        },
+        {
+          "x": "¡No manches!",
+          "m": "No way! / Come on!",
+          "r": "no MAN-ches",
+          "w": "Mexico; mild slang expressing disbelief, irritation or surprise, depending on tone.",
+          "g": "Informal"
+        },
+        {
+          "x": "Al tiro",
+          "m": "right away",
+          "r": "al TEE-ro",
+          "w": "Chile; common colloquial way to say immediately. In other regions, similar phrases can have different meanings.",
+          "g": "Casual"
+        },
+        {
+          "x": "Me da cosa",
+          "m": "It makes me uneasy / I feel awkward about it",
+          "r": "me da KO-sa",
+          "w": "Common in Spain and understood elsewhere; deliberately vague about the source of discomfort.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Hacer una vaca",
+          "m": "to pool money for something",
+          "r": "a-SER OO-na BA-ka",
+          "w": "Colombia and some other Latin American regions; friends contributing toward a shared purchase.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Preference with preferir que",
+          "prompt": "Say: I'd prefer you not to cut my bangs. (Use formal usted.)",
+          "answer": "Prefiero que no me corte el flequillo.",
+          "meaning": "I'd prefer you not to cut my bangs.",
+          "explanation": "Preferir que followed by a different subject normally takes the subjunctive; corte is the usted subjunctive of cortar."
+        },
+        {
+          "title": "Duration with llevar + gerund",
+          "prompt": "Say: I've been waiting for the bus for twenty minutes.",
+          "answer": "Llevo veinte minutos esperando el autobús.",
+          "meaning": "I've been waiting for the bus for twenty minutes.",
+          "explanation": "Llevar + a period of time + gerund describes an action that began earlier and continues now."
+        },
+        {
+          "title": "Without an action with sin + infinitive",
+          "prompt": "Say: I want to test the camera without buying it.",
+          "answer": "Quiero probar la cámara sin comprarla.",
+          "meaning": "I want to test the camera without buying it.",
+          "explanation": "When both actions have the same subject, sin + infinitive is a natural way to express doing one without doing the other. La refers to la cámara."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Hair terminology varies",
+          "text": "Flequillo is common in Spain for bangs; cerquillo and copete can be heard in parts of Latin America. Pointing to the length you want helps avoid misunderstandings."
+        },
+        {
+          "title": "Bus vocabulary across regions",
+          "text": "Coger el autobús is ordinary in Spain. Tomar el autobús or tomar el bus is a broadly useful alternative in Latin America, where coger has a vulgar meaning in some countries."
+        }
+      ]
+    }
+  }
+}
