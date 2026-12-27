@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-27",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261227-1",
+          "title": "At a public swimming pool",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "初めてのご利用ですか。",
+              "en": "Is this your first time using the facility?",
+              "task": "Say yes, and ask where the changing room is.",
+              "answer": "はい、更衣室はどこですか。",
+              "meaning": "Yes. Where is the changing room?",
+              "reading": "Hai, kōishitsu wa doko desu ka."
+            },
+            {
+              "text": "あちらです。水泳帽はお持ちですか。",
+              "en": "Over there. Do you have a swim cap?",
+              "task": "Say you don't have one and ask whether you can buy one here.",
+              "answer": "持っていません。ここで買えますか。",
+              "meaning": "I don't have one. Can I buy one here?",
+              "reading": "Motte imasen. Koko de kaemasu ka."
+            },
+            {
+              "text": "受付で販売しています。",
+              "en": "We sell them at reception.",
+              "task": "Ask how much one costs.",
+              "answer": "一ついくらですか。",
+              "meaning": "How much is one?",
+              "reading": "Hitotsu ikura desu ka."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261227-2",
+          "title": "Reading food labels at a supermarket",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "何かお探しですか。",
+              "en": "Are you looking for something?",
+              "task": "Say you're looking for a dressing that doesn't contain sugar.",
+              "answer": "砂糖が入っていないドレッシングを探しています。",
+              "meaning": "I'm looking for a dressing that doesn't contain sugar.",
+              "reading": "Satō ga haitte inai doresshingu o sagashite imasu."
+            },
+            {
+              "text": "こちらはどうでしょうか。",
+              "en": "How about this one?",
+              "task": "Ask where the ingredients are listed.",
+              "answer": "原材料はどこに書いてありますか。",
+              "meaning": "Where are the ingredients listed?",
+              "reading": "Genzairyō wa doko ni kaite arimasu ka."
+            },
+            {
+              "text": "裏面に書いてあります。",
+              "en": "They're written on the back.",
+              "task": "Say you'll check the label first.",
+              "answer": "まず表示を確認します。",
+              "meaning": "I'll check the label first.",
+              "reading": "Mazu hyōji o kakunin shimasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261227-3",
+          "title": "Planning a flea-market stall",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "フリーマーケットに何を出すつもり？",
+              "en": "What are you planning to sell at the flea market?",
+              "task": "Say you're planning to sell clothes you no longer wear.",
+              "answer": "着なくなった服を売るつもりだよ。",
+              "meaning": "I'm planning to sell clothes I no longer wear.",
+              "reading": "Kinaku natta fuku o uru tsumori da yo."
+            },
+            {
+              "text": "値段はもう決めた？",
+              "en": "Have you set the prices yet?",
+              "task": "Say you'll decide after checking the condition of each item.",
+              "answer": "一着ずつ状態を確かめてから決めるよ。",
+              "meaning": "I'll decide after checking the condition of each garment.",
+              "reading": "Icchaku zutsu jōtai o tashikamete kara kimeru yo."
+            },
+            {
+              "text": "当日はお釣りも必要だね。",
+              "en": "We'll need change on the day, too.",
+              "task": "Say you'll bring small coins and bills so you won't have trouble.",
+              "answer": "困らないように、小銭と細かいお札を持っていくね。",
+              "meaning": "I'll bring coins and small bills so we won't have trouble.",
+              "reading": "Komaranai yō ni, kozeni to komakai osatsu o motte iku ne."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "更衣室",
+          "m": "changing room",
+          "r": "kōishitsu",
+          "w": "sports facilities"
+        },
+        {
+          "x": "水泳帽",
+          "m": "swim cap",
+          "r": "suieibō",
+          "w": "pool equipment"
+        },
+        {
+          "x": "受付",
+          "m": "reception desk",
+          "r": "uketsuke",
+          "w": "public facilities and offices"
+        },
+        {
+          "x": "原材料",
+          "m": "ingredients / raw materials",
+          "r": "genzairyō",
+          "w": "packaged food labels"
+        },
+        {
+          "x": "裏面",
+          "m": "reverse side / back",
+          "r": "uramen",
+          "w": "labels and documents"
+        },
+        {
+          "x": "表示",
+          "m": "labeling / display",
+          "r": "hyōji",
+          "w": "signs and packaging"
+        },
+        {
+          "x": "状態",
+          "m": "condition / state",
+          "r": "jōtai",
+          "w": "evaluating used items"
+        },
+        {
+          "x": "小銭",
+          "m": "coins / small change",
+          "r": "kozeni",
+          "w": "cash payments"
+        },
+        {
+          "x": "お釣り",
+          "m": "change received from a payment",
+          "r": "otsuri",
+          "w": "cash transactions"
+        },
+        {
+          "x": "出店",
+          "m": "opening or operating a stall",
+          "r": "shutten",
+          "w": "markets and festivals"
+        }
+      ],
+      "slang": [
+        {
+          "x": "とりあえず",
+          "m": "for now / as a first step",
+          "r": "toriaezu",
+          "w": "Common in casual spoken Japanese when making a provisional decision.",
+          "g": "Conversational"
+        },
+        {
+          "x": "ぶっちゃけ",
+          "m": "honestly / to be blunt",
+          "r": "bucchake",
+          "w": "Informal conversation in Japan; introduces a candid opinion and may sound rude in formal settings.",
+          "g": "Very casual"
+        },
+        {
+          "x": "お得",
+          "m": "a good deal / good value",
+          "r": "otoku",
+          "w": "Everyday shopping language and advertisements in Japan; not vulgar.",
+          "g": "Conversational"
+        },
+        {
+          "x": "ハマる",
+          "m": "to get hooked on something",
+          "r": "hamaru",
+          "w": "Casual talk about hobbies, shows or games; literally can mean to fit into something.",
+          "g": "Casual"
+        },
+        {
+          "x": "いける",
+          "m": "can manage it / looks doable",
+          "r": "ikeru",
+          "w": "Common informal reassurance about a plan or ability; the meaning depends on context.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Completed action with ～てから",
+          "prompt": "Say: I'll go home after I swim.",
+          "answer": "泳いでから帰ります。",
+          "meaning": "I'll go home after swimming.",
+          "explanation": "Use the te-form plus から to put one action before the next."
+        },
+        {
+          "title": "Written result with ～てある",
+          "prompt": "Say: The price is written on the box.",
+          "answer": "箱に値段が書いてあります。",
+          "meaning": "The price is written on the box.",
+          "explanation": "A transitive verb in ～てある describes the resulting state of an intentional action."
+        },
+        {
+          "title": "Change with ～なくなる",
+          "prompt": "Say: I no longer wear this jacket.",
+          "answer": "このジャケットは着なくなりました。",
+          "meaning": "I no longer wear this jacket.",
+          "explanation": "Use the negative stem in ～なくなる to describe a change from doing something to not doing it."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Pool equipment rules",
+          "text": "Some pools in Japan require swim caps or have specific rules about lockers and equipment. Check the facility's posted rules before swimming."
+        },
+        {
+          "title": "Cash at small markets",
+          "text": "At flea markets and small stalls, a seller may accept cash only. Having smaller bills and coins is useful even where electronic payments are available."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261227-1",
+          "title": "Picking up concert tickets at the venue",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "예매하셨어요?",
+              "en": "Did you make a reservation?",
+              "task": "Say yes, and say you booked two tickets.",
+              "answer": "네, 두 장 예매했어요.",
+              "meaning": "Yes, I booked two tickets.",
+              "reading": "Ne, du jang yemaehaesseoyo."
+            },
+            {
+              "text": "신분증을 보여 주세요.",
+              "en": "Please show me your ID.",
+              "task": "Say here it is, and ask where the entrance is.",
+              "answer": "여기요. 입구가 어디예요?",
+              "meaning": "Here you go. Where is the entrance?",
+              "reading": "Yeogiyo. Ipgu-ga eodiyeyo?"
+            },
+            {
+              "text": "저쪽 문으로 들어가시면 돼요.",
+              "en": "You can go in through that door over there.",
+              "task": "Thank them and ask when the doors open.",
+              "answer": "감사합니다. 몇 시에 입장할 수 있어요?",
+              "meaning": "Thank you. What time can we enter?",
+              "reading": "Gamsahamnida. Myeot sie ipjanghal su isseoyo?"
+            }
+          ]
+        },
+        {
+          "id": "ko-20261227-2",
+          "title": "Correcting a mixed-up takeout order",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "주문하신 음식 나왔습니다.",
+              "en": "Your order is ready.",
+              "task": "Explain that you ordered dumplings, but received noodles.",
+              "answer": "만두를 주문했는데 국수가 나왔어요.",
+              "meaning": "I ordered dumplings, but I got noodles.",
+              "reading": "Mandureul jumunhaenneunde guksuga nawasseoyo."
+            },
+            {
+              "text": "죄송합니다. 바로 바꿔 드릴게요.",
+              "en": "I'm sorry. I'll replace it right away.",
+              "task": "Say it's fine and ask how long it will take.",
+              "answer": "괜찮아요. 얼마나 걸려요?",
+              "meaning": "It's okay. How long will it take?",
+              "reading": "Gwaenchanayo. Eolmana geollyeoyo?"
+            },
+            {
+              "text": "오 분 정도 걸릴 것 같아요.",
+              "en": "It will probably take about five minutes.",
+              "task": "Say you'll wait here.",
+              "answer": "그럼 여기서 기다릴게요.",
+              "meaning": "Then I'll wait here.",
+              "reading": "Geureom yeogiseo gidarilgeyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261227-3",
+          "title": "Arranging pet grooming by phone",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "어떤 서비스를 원하세요?",
+              "en": "What kind of service would you like?",
+              "task": "Say you want to have your dog's fur trimmed and nails cut.",
+              "answer": "강아지 털을 다듬고 발톱도 깎아 주셨으면 해요.",
+              "meaning": "I'd like my dog's fur trimmed and nails cut too.",
+              "reading": "Gangaji teoreul dadeumgo baltopdo kkakka jusyeosseumyeon haeyo."
+            },
+            {
+              "text": "낯선 곳에서 많이 긴장하는 편인가요?",
+              "en": "Does your dog tend to get very nervous in unfamiliar places?",
+              "task": "Say your dog is a little timid but calms down when someone speaks gently.",
+              "answer": "조금 겁이 많지만 부드럽게 말해 주면 진정해요.",
+              "meaning": "My dog is a little timid but calms down when someone speaks gently.",
+              "reading": "Jogeum geobi manchiman budeureopge malhae jumyeon jinjeonghaeyo."
+            },
+            {
+              "text": "그럼 한 시간 반 정도 예상하시면 됩니다.",
+              "en": "Then you can expect about an hour and a half.",
+              "task": "Ask them to contact you as soon as the grooming is finished.",
+              "answer": "미용이 끝나는 대로 연락해 주실 수 있을까요?",
+              "meaning": "Could you contact me as soon as the grooming is finished?",
+              "reading": "Miyongi kkeunnaneun daero yeollakhae jusil su isseulkkayo?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "신분증",
+          "m": "identity document",
+          "r": "sinbunjeung",
+          "w": "ticket collection and identification"
+        },
+        {
+          "x": "입장",
+          "m": "admission / entry",
+          "r": "ipjang",
+          "w": "events and venues"
+        },
+        {
+          "x": "공연장",
+          "m": "performance venue",
+          "r": "gongyeonjang",
+          "w": "concerts and theater"
+        },
+        {
+          "x": "주문",
+          "m": "order",
+          "r": "jumun",
+          "w": "food and shopping"
+        },
+        {
+          "x": "만두",
+          "m": "dumplings",
+          "r": "mandu",
+          "w": "restaurant menus"
+        },
+        {
+          "x": "국수",
+          "m": "noodles",
+          "r": "guksu",
+          "w": "restaurant menus"
+        },
+        {
+          "x": "강아지",
+          "m": "puppy / dog",
+          "r": "gangaji",
+          "w": "pets"
+        },
+        {
+          "x": "발톱",
+          "m": "toenail / claw",
+          "r": "baltop",
+          "w": "pet grooming"
+        },
+        {
+          "x": "다듬다",
+          "m": "to trim / tidy up",
+          "r": "dadeumda",
+          "w": "hair, fur and crafts"
+        },
+        {
+          "x": "진정하다",
+          "m": "to calm down",
+          "r": "jinjeonghada",
+          "w": "emotional states"
+        }
+      ],
+      "slang": [
+        {
+          "x": "실화야?",
+          "m": "Is this for real?",
+          "r": "silhwaya?",
+          "w": "South Korean casual speech and online posts; expresses disbelief.",
+          "g": "Very casual"
+        },
+        {
+          "x": "아무거나",
+          "m": "whatever / anything",
+          "r": "amugeona",
+          "w": "Common with friends making a choice; tone can make it sound indifferent.",
+          "g": "Conversational"
+        },
+        {
+          "x": "완판",
+          "m": "sold out completely",
+          "r": "wanpan",
+          "w": "Common in South Korean shopping, ticketing and entertainment news when an entire stock has sold.",
+          "g": "Informal / media shorthand"
+        },
+        {
+          "x": "뭘 또",
+          "m": "Oh, come on / you didn't have to",
+          "r": "mwol tto",
+          "w": "Informal reaction, often modestly dismissing praise or a gift; tone matters.",
+          "g": "Casual"
+        },
+        {
+          "x": "개이득",
+          "m": "a huge win / great deal",
+          "r": "gaeideuk",
+          "w": "South Korean youth and internet slang; 개- is a coarse intensifier, so avoid formal settings.",
+          "g": "Very informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "While doing something with -(으)면서",
+          "prompt": "Say: I listen to music while I wait.",
+          "answer": "기다리면서 음악을 들어요.",
+          "meaning": "I listen to music while I wait.",
+          "explanation": "Attach -면서 after a vowel-ending verb stem or an ㄹ-ending stem, and -으면서 after other consonants, for simultaneous actions by the same subject."
+        },
+        {
+          "title": "A tendency with -는 편이다",
+          "prompt": "Say: My dog tends to bark a lot.",
+          "answer": "우리 강아지는 많이 짖는 편이에요.",
+          "meaning": "My dog tends to bark a lot.",
+          "explanation": "A verb stem plus -는 편이다 expresses a general tendency rather than an absolute rule."
+        },
+        {
+          "title": "As soon as with -는 대로",
+          "prompt": "Say: I'll call as soon as I get there.",
+          "answer": "도착하는 대로 전화할게요.",
+          "meaning": "I'll call as soon as I arrive.",
+          "explanation": "Verb stem + -는 대로 indicates acting immediately after the first event occurs."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Ticket pickup procedures",
+          "text": "For in-person pickup at a South Korean concert venue, organizers may ask for the reservation details and matching identification. Check the event's notice rather than assuming every venue uses the same procedure."
+        },
+        {
+          "title": "Polite corrections",
+          "text": "When an order is incorrect, calmly explaining what you ordered with polite 요 endings is useful; you can ask for a correction without accusing the employee."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261227-1",
+          "title": "Arranging a water delivery",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Pila ka galon imong kinahanglan?",
+              "en": "How many gallons do you need?",
+              "task": "Say you need two gallons.",
+              "answer": "Duha ka galon, palihog.",
+              "meaning": "Two gallons, please.",
+              "reading": "du-HA ka ga-LON, pa-LI-hog."
+            },
+            {
+              "text": "Asa namo ihatod?",
+              "en": "Where should we deliver them?",
+              "task": "Say to the house next to the bakery.",
+              "answer": "Sa balay nga tapad sa panaderya.",
+              "meaning": "To the house next to the bakery.",
+              "reading": "sa ba-LAY nga TA-pad sa pa-na-DER-ya."
+            },
+            {
+              "text": "Karong hapon pwede?",
+              "en": "Is this afternoon okay?",
+              "task": "Say yes and ask how much everything costs.",
+              "answer": "Oo. Pila tanan?",
+              "meaning": "Yes. How much is everything?",
+              "reading": "O-o. PI-la ta-NAN?"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261227-2",
+          "title": "Volunteering for a beach cleanup",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Naa kay guwantes?",
+              "en": "Do you have gloves?",
+              "task": "Say yes, and say you also brought a sack.",
+              "answer": "Oo, nagdala pud ko og sako.",
+              "meaning": "Yes, I also brought a sack.",
+              "reading": "O-o, nag-da-LA pud ko og SA-ko."
+            },
+            {
+              "text": "Adto ta dapit sa mga bato.",
+              "en": "Let's go over near the rocks.",
+              "task": "Ask where to put the trash we collect.",
+              "answer": "Asa nato ibutang ang basura nga atong makuha?",
+              "meaning": "Where should we put the trash we collect?",
+              "reading": "A-sa na-to i-bu-TANG ang ba-SU-ra nga a-tong ma-ku-HA?"
+            },
+            {
+              "text": "Ibutang sa dakong sako didto.",
+              "en": "Put it in the big sack over there.",
+              "task": "Suggest separating the plastic bottles.",
+              "answer": "Ilain nato ang mga plastik nga botelya.",
+              "meaning": "Let's separate the plastic bottles.",
+              "reading": "i-LA-in na-to ang ma-nga plas-TIK nga bo-TEL-ya."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261227-3",
+          "title": "Calling a friend who is waiting for you",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Asa na ka? Dugay na kong naghulat.",
+              "en": "Where are you now? I've been waiting a while.",
+              "task": "Apologize and say the road is very congested.",
+              "answer": "Pasayloa ko, grabe ang trapik.",
+              "meaning": "I'm sorry, the traffic is terrible.",
+              "reading": "pa-sa-YLO-a ko, GRA-be ang TRA-pik."
+            },
+            {
+              "text": "Mga pila pa ka minuto?",
+              "en": "About how many more minutes?",
+              "task": "Say maybe ten more minutes.",
+              "answer": "Mga napulo pa ka minuto tingali.",
+              "meaning": "Maybe about ten more minutes.",
+              "reading": "ma-nga na-PU-lo pa ka mi-NU-to ti-NGA-li."
+            },
+            {
+              "text": "Sige, maghulat ko diri sa gawas.",
+              "en": "Okay, I'll wait here outside.",
+              "task": "Tell them you'll send a message when you arrive.",
+              "answer": "Mag-message ko nimo inig abot nako.",
+              "meaning": "I'll message you when I arrive.",
+              "reading": "mag-MES-ij ko ni-mo I-nig a-BOT na-ko."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "galon",
+          "m": "gallon",
+          "r": "ga-LON",
+          "w": "water delivery or containers"
+        },
+        {
+          "x": "ihatod",
+          "m": "to deliver / take something or someone somewhere",
+          "r": "i-HA-tod",
+          "w": "deliveries and rides"
+        },
+        {
+          "x": "tapad",
+          "m": "beside / next to",
+          "r": "TA-pad",
+          "w": "location and directions"
+        },
+        {
+          "x": "panaderya",
+          "m": "bakery",
+          "r": "pa-na-DER-ya",
+          "w": "neighborhood shops"
+        },
+        {
+          "x": "guwantes",
+          "m": "gloves",
+          "r": "gu-WAN-tes",
+          "w": "work or protective equipment"
+        },
+        {
+          "x": "sako",
+          "m": "sack",
+          "r": "SA-ko",
+          "w": "carrying or collecting items"
+        },
+        {
+          "x": "basura",
+          "m": "trash / rubbish",
+          "r": "ba-SU-ra",
+          "w": "cleaning and waste"
+        },
+        {
+          "x": "bato",
+          "m": "stone / rock",
+          "r": "BA-to",
+          "w": "outdoor locations"
+        },
+        {
+          "x": "trapik",
+          "m": "traffic / congestion",
+          "r": "TRA-pik",
+          "w": "road travel; English-derived"
+        },
+        {
+          "x": "minuto",
+          "m": "minute",
+          "r": "mi-NU-to",
+          "w": "estimating time"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Okay ra",
+          "m": "It's fine / no problem",
+          "r": "o-KEY ra",
+          "w": "Common in Cebuano code-switching; can reassure someone or say something is acceptable.",
+          "g": "Casual"
+        },
+        {
+          "x": "Astig!",
+          "m": "Cool! / impressive!",
+          "r": "as-TIG",
+          "w": "Widely understood Filipino slang, including in Cebuano-speaking communities; borrowed from Filipino usage.",
+          "g": "Informal"
+        },
+        {
+          "x": "Karon pa ko",
+          "m": "I've only just now (done or realized something)",
+          "r": "ka-RON pa ko",
+          "w": "Cebuano conversational fragment; normally followed by an action, such as nakabalo (found out).",
+          "g": "Casual"
+        },
+        {
+          "x": "Hay naku!",
+          "m": "Oh dear! / honestly!",
+          "r": "hay na-KU",
+          "w": "Common Philippine exclamation across languages, including among Cebuano speakers who code-switch; expresses exasperation.",
+          "g": "Informal"
+        },
+        {
+          "x": "Di jud",
+          "m": "Definitely not / really not",
+          "r": "di jud",
+          "w": "Colloquial shortening of dili gyud, widely heard in Cebuano; spellings include di jud and di gyud.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Next to with tapad sa",
+          "prompt": "Say: The house is next to the bakery.",
+          "answer": "Ang balay tapad sa panaderya.",
+          "meaning": "The house is next to the bakery.",
+          "explanation": "Tapad sa identifies something located beside another place or object."
+        },
+        {
+          "title": "Addition with pud",
+          "prompt": "Say: I brought gloves too.",
+          "answer": "Nagdala pud ko og guwantes.",
+          "meaning": "I brought gloves too.",
+          "explanation": "Pud (also spelled pod) adds an item or action; usab can serve a similar role."
+        },
+        {
+          "title": "When an event occurs with inig",
+          "prompt": "Say: I'll call when I arrive.",
+          "answer": "Motawag ko inig abot nako.",
+          "meaning": "I'll call when I arrive.",
+          "explanation": "Inig followed by an event phrase marks the time at which another action will happen; nako here identifies who arrives."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Water delivery vocabulary",
+          "text": "In many Philippine neighborhoods, drinking water can be purchased from refilling stations, sometimes with local delivery. Some sellers refer to containers as galon; confirm the actual size and price."
+        },
+        {
+          "title": "Cebuano community cleanups",
+          "text": "Local volunteer activities may be organized by a barangay, school or community group. Follow the organizer's instructions for sorting collected waste."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261227-1",
+          "title": "Buying fish at a market counter",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Buenos días, ¿qué le pongo?",
+              "en": "Good morning, what can I get you?",
+              "task": "Ask for half a kilo of shrimp.",
+              "answer": "Medio kilo de gambas, por favor.",
+              "meaning": "Half a kilo of shrimp, please.",
+              "reading": "ME-dio KI-lo de GAM-bas, por fa-VOR."
+            },
+            {
+              "text": "¿Las quiere peladas?",
+              "en": "Would you like them peeled?",
+              "task": "Say yes, please, and ask the price per kilo.",
+              "answer": "Sí, por favor. ¿Cuánto cuesta el kilo?",
+              "meaning": "Yes, please. How much is a kilo?",
+              "reading": "si, por fa-VOR. KWAN-to KWES-ta el KI-lo?"
+            },
+            {
+              "text": "Dieciséis euros el kilo.",
+              "en": "Sixteen euros per kilo.",
+              "task": "Say that is fine and that you will take them.",
+              "answer": "Está bien, me las llevo.",
+              "meaning": "That's fine, I'll take them.",
+              "reading": "es-TA byen, me las YE-vo."
+            }
+          ]
+        },
+        {
+          "id": "es-20261227-2",
+          "title": "Asking a coworker to check a report",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Ya terminaste el informe?",
+              "en": "Have you finished the report yet?",
+              "task": "Say you've finished it, but you're not sure about one figure.",
+              "answer": "Ya lo terminé, pero no estoy seguro de una cifra.",
+              "meaning": "I've finished it, but I'm not sure about one figure.",
+              "reading": "ya lo ter-mi-NE, PE-ro no es-TOY se-GU-ro de U-na SI-fra."
+            },
+            {
+              "text": "¿Quieres que le eche un vistazo?",
+              "en": "Do you want me to take a look at it?",
+              "task": "Say yes, and ask them to check the last table.",
+              "answer": "Sí, ¿podrías revisar la última tabla?",
+              "meaning": "Yes, could you check the last table?",
+              "reading": "si, po-DRI-as re-vi-SAR la UL-ti-ma TA-bla."
+            },
+            {
+              "text": "Te aviso en cuanto la revise.",
+              "en": "I'll let you know as soon as I've checked it.",
+              "task": "Thank them and say you will wait before sending it.",
+              "answer": "Muchas gracias. Esperaré antes de enviarlo.",
+              "meaning": "Thank you very much. I'll wait before sending it.",
+              "reading": "MU-chas GRA-syas. es-pe-ra-RE AN-tes de en-vyar-lo."
+            }
+          ]
+        },
+        {
+          "id": "es-20261227-3",
+          "title": "Birdwatching in a nature reserve",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Has visto aquel pájaro junto al río?",
+              "en": "Have you seen that bird by the river?",
+              "task": "Say you'd like to get closer without scaring it.",
+              "answer": "Me gustaría acercarme sin asustarlo.",
+              "meaning": "I'd like to get closer without scaring it.",
+              "reading": "me gus-ta-RI-a a-ser-KAR-me sin a-sus-TAR-lo."
+            },
+            {
+              "text": "Conviene quedarse en el sendero.",
+              "en": "It's best to stay on the trail.",
+              "task": "Say that even from here you think you'll be able to see it with binoculars.",
+              "answer": "Creo que podré verlo con los prismáticos incluso desde aquí.",
+              "meaning": "I think I'll be able to see it with binoculars even from here.",
+              "reading": "KRE-o ke po-DRE VER-lo kon los pris-MA-ti-kos in-KLU-so DES-de a-KI."
+            },
+            {
+              "text": "Parece que se está acercando otra ave.",
+              "en": "It looks like another bird is getting closer.",
+              "task": "Suggest staying completely quiet until the birds move away.",
+              "answer": "Quedémonos en silencio hasta que se alejen.",
+              "meaning": "Let's stay quiet until they move away.",
+              "reading": "ke-DE-mo-nos en si-LEN-syo AS-ta ke se a-LE-hen."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "la gamba",
+          "m": "shrimp / prawn",
+          "r": "GAM-ba",
+          "w": "seafood; especially Spain"
+        },
+        {
+          "x": "pelado/a",
+          "m": "peeled",
+          "r": "pe-LA-do / pe-LA-da",
+          "w": "food preparation"
+        },
+        {
+          "x": "el mostrador",
+          "m": "counter",
+          "r": "mos-tra-DOR",
+          "w": "markets and businesses"
+        },
+        {
+          "x": "el informe",
+          "m": "report",
+          "r": "in-FOR-me",
+          "w": "work and administration"
+        },
+        {
+          "x": "la cifra",
+          "m": "number / figure",
+          "r": "SI-fra",
+          "w": "data and reports"
+        },
+        {
+          "x": "echar un vistazo",
+          "m": "to take a quick look",
+          "r": "e-CHAR un vis-TA-so",
+          "w": "everyday requests"
+        },
+        {
+          "x": "el sendero",
+          "m": "trail / footpath",
+          "r": "sen-DE-ro",
+          "w": "outdoor activities"
+        },
+        {
+          "x": "los prismáticos",
+          "m": "binoculars",
+          "r": "pris-MA-ti-kos",
+          "w": "especially Spain; binoculares also common"
+        },
+        {
+          "x": "el ave",
+          "m": "bird",
+          "r": "A-ve",
+          "w": "nature; feminine noun (las aves)"
+        },
+        {
+          "x": "alejarse",
+          "m": "to move away",
+          "r": "a-le-HAR-se",
+          "w": "distance and movement"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Ni tan mal",
+          "m": "Not bad at all",
+          "r": "ni tan mal",
+          "w": "Spain; casual, often understated reaction to a surprisingly good result.",
+          "g": "Casual"
+        },
+        {
+          "x": "¡Qué buena onda!",
+          "m": "How cool! / What a nice vibe!",
+          "r": "ke BWE-na ON-da",
+          "w": "Mexico and parts of Latin America; a friendly positive reaction or compliment.",
+          "g": "Informal"
+        },
+        {
+          "x": "Finde",
+          "m": "Weekend",
+          "r": "FIN-de",
+          "w": "Common abbreviation of fin de semana in Spain and informal messages.",
+          "g": "Casual"
+        },
+        {
+          "x": "Tirar la toalla",
+          "m": "To throw in the towel / give up",
+          "r": "ti-RAR la to-A-ya",
+          "w": "Widely understood idiom in Spanish-speaking regions; works beyond sports.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Estar en las nubes",
+          "m": "To have one's head in the clouds",
+          "r": "es-TAR en las NU-bes",
+          "w": "Widely used for being distracted or daydreaming; may be teasing.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Object pronoun agreement",
+          "prompt": "Replace las gambas with a pronoun: Me llevo las gambas.",
+          "answer": "Me las llevo.",
+          "meaning": "I'll take them.",
+          "explanation": "Las replaces a feminine plural direct object. With the pronominal verb llevarse, me comes before las."
+        },
+        {
+          "title": "Concessions with aunque",
+          "prompt": "Say: Even if it rains, we'll go.",
+          "answer": "Aunque llueva, iremos.",
+          "meaning": "Even if it rains, we'll go.",
+          "explanation": "Use aunque with the subjunctive when expressing a hypothetical or uncertain obstacle."
+        },
+        {
+          "title": "Future limit with hasta que",
+          "prompt": "Say: We'll wait until the birds leave.",
+          "answer": "Esperaremos hasta que se vayan las aves.",
+          "meaning": "We'll wait until the birds leave.",
+          "explanation": "A future event introduced by hasta que normally takes the subjunctive."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Seafood regional vocabulary",
+          "text": "In Spain you may see gambas on a menu or at the fish counter; camarones is common in many Latin American regions. Usage and species names can vary, so ask if you are unsure."
+        },
+        {
+          "title": "Greetings at small shops",
+          "text": "In many Spanish-speaking communities, beginning a counter interaction with buenos días or buenas tardes is a friendly and polite habit. Match the level of formality of the interaction."
+        }
+      ]
+    }
+  }
+}
