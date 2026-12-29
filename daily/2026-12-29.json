@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261229-1",
+          "title": "Visiting a neighborhood public bath",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "入浴だけですか。",
+              "en": "Are you just here to bathe?",
+              "task": "Say yes, and ask if they sell towels.",
+              "answer": "はい。タオルは売っていますか。",
+              "meaning": "Yes. Do you sell towels?",
+              "reading": "Hai. Taoru wa utte imasu ka."
+            },
+            {
+              "text": "小さいタオルならありますよ。",
+              "en": "We have small towels.",
+              "task": "Ask for one small towel.",
+              "answer": "小さいタオルを一枚ください。",
+              "meaning": "One small towel, please.",
+              "reading": "Chiisai taoru o ichimai kudasai."
+            },
+            {
+              "text": "石けんもいりますか。",
+              "en": "Do you need soap too?",
+              "task": "Say you brought your own.",
+              "answer": "石けんは持ってきました。",
+              "meaning": "I brought my own soap.",
+              "reading": "Sekken wa motte kimashita."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261229-2",
+          "title": "Choosing a desk lamp",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "どんな照明をお探しですか。",
+              "en": "What kind of lighting are you looking for?",
+              "task": "Say you want a lamp for reading at your desk.",
+              "answer": "机で読書をするときに使うライトが欲しいです。",
+              "meaning": "I want a lamp to use when reading at my desk.",
+              "reading": "Tsukue de dokusho o suru toki ni tsukau raito ga hoshii desu."
+            },
+            {
+              "text": "こちらは明るさを変えられます。",
+              "en": "You can change the brightness on this one.",
+              "task": "Ask whether the direction of the light can also be adjusted.",
+              "answer": "光の向きも変えられますか。",
+              "meaning": "Can you change the direction of the light too?",
+              "reading": "Hikari no muki mo kaeraremasu ka."
+            },
+            {
+              "text": "はい、ここで角度を調節できます。",
+              "en": "Yes, you can adjust the angle here.",
+              "task": "Say you'll take this model because it seems easy to use.",
+              "answer": "使いやすそうなので、これにします。",
+              "meaning": "It looks easy to use, so I'll take this one.",
+              "reading": "Tsukaiyasu-sō na node, kore ni shimasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261229-3",
+          "title": "Giving feedback on a draft at work",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "この案内文、読んでみてどう思いましたか。",
+              "en": "What did you think after reading this announcement?",
+              "task": "Say it is easy to understand overall but the ending is a little long.",
+              "answer": "全体的に分かりやすいですが、最後の部分が少し長い気がします。",
+              "meaning": "It's easy to understand overall, but I feel the last part is a little long.",
+              "reading": "Zentaiteki ni wakariyasui desu ga, saigo no bubun ga sukoshi nagai ki ga shimasu."
+            },
+            {
+              "text": "どんなふうに直すといいでしょうか。",
+              "en": "How do you think we should revise it?",
+              "task": "Suggest keeping only the important information.",
+              "answer": "重要な情報だけを残したらどうでしょうか。",
+              "meaning": "How about keeping only the important information?",
+              "reading": "Jūyō na jōhō dake o nokoshitara dō deshō ka."
+            },
+            {
+              "text": "修正したら、もう一度見てもらえますか。",
+              "en": "Could you take another look once I've revised it?",
+              "task": "Say of course, and ask them to send it when it's ready.",
+              "answer": "もちろんです。でき次第、送ってください。",
+              "meaning": "Of course. Please send it as soon as it's ready.",
+              "reading": "Mochiron desu. Deki shidai, okutte kudasai."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "銭湯",
+          "m": "public bathhouse",
+          "r": "sentō",
+          "w": "neighborhood bathing facilities"
+        },
+        {
+          "x": "入浴料",
+          "m": "bathing fee",
+          "r": "nyūyokuryō",
+          "w": "admission to a bath"
+        },
+        {
+          "x": "石けん",
+          "m": "soap",
+          "r": "sekken",
+          "w": "washing"
+        },
+        {
+          "x": "照明",
+          "m": "lighting",
+          "r": "shōmei",
+          "w": "home furnishings"
+        },
+        {
+          "x": "明るさ",
+          "m": "brightness",
+          "r": "akarusa",
+          "w": "lighting settings"
+        },
+        {
+          "x": "向き",
+          "m": "direction / orientation",
+          "r": "muki",
+          "w": "positioning an object"
+        },
+        {
+          "x": "角度",
+          "m": "angle",
+          "r": "kakudo",
+          "w": "adjustable desk lamps"
+        },
+        {
+          "x": "案内文",
+          "m": "announcement / informational notice",
+          "r": "annaibun",
+          "w": "written notices"
+        },
+        {
+          "x": "修正",
+          "m": "revision / correction",
+          "r": "shūsei",
+          "w": "editing a draft"
+        },
+        {
+          "x": "残す",
+          "m": "to leave / retain",
+          "r": "nokosu",
+          "w": "keeping information"
+        }
+      ],
+      "slang": [
+        {
+          "x": "わかる",
+          "m": "I know what you mean",
+          "r": "wakaru",
+          "w": "Widely used in Japan to empathize with friends; can also literally mean understand.",
+          "g": "Casual"
+        },
+        {
+          "x": "きつい",
+          "m": "rough / tough",
+          "r": "kitsui",
+          "w": "General Japanese; describes something physically or mentally demanding, or a tight fit.",
+          "g": "Conversational"
+        },
+        {
+          "x": "ツボる",
+          "m": "to find something hilariously funny",
+          "r": "tsuboru",
+          "w": "Informal Japanese, especially among friends and online; from 笑いのツボ.",
+          "g": "Very casual"
+        },
+        {
+          "x": "あざっす",
+          "m": "thanks!",
+          "r": "azassu",
+          "w": "Clipped ありがとうございます; heard among some younger speakers and close teammates. Avoid in formal service contexts.",
+          "g": "Very informal"
+        },
+        {
+          "x": "グダグダ",
+          "m": "dragging on / disorganized",
+          "r": "gudaguda",
+          "w": "Common colloquial Japanese; describes an inefficient meeting or a situation going nowhere.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Wanting an object with ～が欲しい",
+          "prompt": "Say: I want a new desk.",
+          "answer": "新しい机が欲しいです。",
+          "meaning": "I want a new desk.",
+          "explanation": "Use noun + が欲しい to express your own desire for an object. For wanting to do an action, use the verb's ～たい form."
+        },
+        {
+          "title": "Potential form of an ichidan verb",
+          "prompt": "Say: I can change the brightness.",
+          "answer": "明るさを変えられます。",
+          "meaning": "I can change the brightness.",
+          "explanation": "変える is an ichidan verb, so replace its final る with られる (polite: られます). The potential expresses ability; を or が may mark the thing you can change."
+        },
+        {
+          "title": "As soon as with ～次第",
+          "prompt": "Say: I'll contact you as soon as I arrive.",
+          "answer": "着き次第、連絡します。",
+          "meaning": "I'll contact you as soon as I arrive.",
+          "explanation": "Attach 次第 to the verb's masu-stem (着き from 着きます) to say something will happen immediately after a condition is met. This is common in relatively formal coordination."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Bathhouse etiquette",
+          "text": "At a sentō, wash and rinse your body before getting into the shared bath. Keep your small towel out of the bathwater."
+        },
+        {
+          "title": "Constructive feedback",
+          "text": "In Japanese workplace conversation, a phrase like ～気がします can frame a criticism as your impression rather than an absolute judgment. Be clear about the suggested change."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261229-1",
+          "title": "Buying fruit at a neighborhood market",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "어서 오세요. 뭐 드릴까요?",
+              "en": "Welcome. What can I get you?",
+              "task": "Ask how much a kilogram of mandarins costs.",
+              "answer": "귤 한 킬로에 얼마예요?",
+              "meaning": "How much is a kilogram of mandarins?",
+              "reading": "Gyul han killoe eolmayeyo?"
+            },
+            {
+              "text": "한 킬로에 오천 원이에요.",
+              "en": "It's 5,000 won per kilogram.",
+              "task": "Ask if you can taste one.",
+              "answer": "하나 맛봐도 돼요?",
+              "meaning": "May I taste one?",
+              "reading": "Hana matbwado dwaeyo?"
+            },
+            {
+              "text": "그럼요. 여기 하나 드셔 보세요.",
+              "en": "Of course. Here, try one.",
+              "task": "Say they're sweet and ask for two kilograms.",
+              "answer": "달네요. 두 킬로 주세요.",
+              "meaning": "They're sweet. Two kilograms, please.",
+              "reading": "Dalneyo. Du killo juseyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261229-2",
+          "title": "Reporting a leaking kitchen faucet",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "어디가 불편하세요?",
+              "en": "What's the problem?",
+              "task": "Say water is dripping from the kitchen faucet.",
+              "answer": "부엌 수도꼭지에서 물이 떨어져요.",
+              "meaning": "Water is dripping from the kitchen faucet.",
+              "reading": "Bueok sudokkokjieseo muri tteoreojyeoyo."
+            },
+            {
+              "text": "수도꼭지를 잠가도 물이 새나요?",
+              "en": "Does it leak even when you turn the faucet off?",
+              "task": "Say yes, it's been leaking since yesterday.",
+              "answer": "네, 어제부터 계속 새고 있어요.",
+              "meaning": "Yes, it has been leaking since yesterday.",
+              "reading": "Ne, eojebuteo gyesok saego isseoyo."
+            },
+            {
+              "text": "오늘 오후에 방문해도 될까요?",
+              "en": "Would it be okay to visit this afternoon?",
+              "task": "Say you'll be home after four.",
+              "answer": "네, 네 시 이후에는 집에 있을 거예요.",
+              "meaning": "Yes, I'll be home after four.",
+              "reading": "Ne, ne si ihueneun jibe isseul geoyeyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261229-3",
+          "title": "Recapping a baseball game with a friend",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "어제 야구 봤어? 마지막에 완전 뒤집혔잖아.",
+              "en": "Did you watch baseball yesterday? The whole game turned around at the end.",
+              "task": "Say you missed the end because you had to leave early.",
+              "answer": "일찍 나가야 해서 마지막 부분을 못 봤어.",
+              "meaning": "I had to leave early, so I missed the last part.",
+              "reading": "Iljjik nagaya haeseo majimak bubuneul mot bwasseo."
+            },
+            {
+              "text": "아홉 회에 역전 홈런이 나왔어.",
+              "en": "There was a go-ahead home run in the ninth inning.",
+              "task": "Say you wish you'd kept watching until the end.",
+              "answer": "끝까지 볼걸 그랬네.",
+              "meaning": "I wish I'd watched until the end.",
+              "reading": "Kkeutkkaji bolgeol geuraenne."
+            },
+            {
+              "text": "하이라이트 같이 볼래?",
+              "en": "Want to watch the highlights together?",
+              "task": "Say sure, but don't tell you who hit the home run.",
+              "answer": "좋아. 근데 누가 홈런 쳤는지는 말하지 마.",
+              "meaning": "Sure. But don't tell me who hit the home run.",
+              "reading": "Joa. Geunde nuga homneon chyeonneunjineun malhaji ma."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "귤",
+          "m": "mandarin orange",
+          "r": "gyul",
+          "w": "fruit shopping"
+        },
+        {
+          "x": "맛보다",
+          "m": "to taste",
+          "r": "matboda",
+          "w": "sampling food"
+        },
+        {
+          "x": "달다",
+          "m": "to be sweet",
+          "r": "dalda",
+          "w": "describing flavor"
+        },
+        {
+          "x": "부엌",
+          "m": "kitchen",
+          "r": "bueok",
+          "w": "home"
+        },
+        {
+          "x": "수도꼭지",
+          "m": "faucet / tap",
+          "r": "sudokkokji",
+          "w": "plumbing"
+        },
+        {
+          "x": "새다",
+          "m": "to leak",
+          "r": "saeda",
+          "w": "water leaking"
+        },
+        {
+          "x": "잠그다",
+          "m": "to shut / lock",
+          "r": "jamgeuda",
+          "w": "turning off a faucet or locking a door"
+        },
+        {
+          "x": "야구",
+          "m": "baseball",
+          "r": "yagu",
+          "w": "sports"
+        },
+        {
+          "x": "홈런",
+          "m": "home run",
+          "r": "homneon",
+          "w": "baseball"
+        },
+        {
+          "x": "하이라이트",
+          "m": "highlights",
+          "r": "hairaiteu",
+          "w": "sports and video recaps"
+        }
+      ],
+      "slang": [
+        {
+          "x": "노력파",
+          "m": "someone who succeeds through hard work",
+          "r": "noryeokpa",
+          "w": "Common Korean conversational label for a hardworking person, often contrasted with a natural talent.",
+          "g": "Conversational"
+        },
+        {
+          "x": "답정너",
+          "m": "someone who wants only a particular answer",
+          "r": "dapjeongneo",
+          "w": "South Korean internet abbreviation of 답은 정해져 있고 너는 대답만 하면 돼; can sound critical.",
+          "g": "Informal"
+        },
+        {
+          "x": "꿀팁",
+          "m": "great tip / handy trick",
+          "r": "kkultip",
+          "w": "Widely used in South Korean videos and social media; 꿀 adds a positive emphasis.",
+          "g": "Casual"
+        },
+        {
+          "x": "쩝",
+          "m": "tsk / well...",
+          "r": "jjeop",
+          "w": "Written imitation of a lip-smacking sound; expresses mild disappointment or awkwardness in chat.",
+          "g": "Very casual"
+        },
+        {
+          "x": "눈팅",
+          "m": "lurking / browsing without posting",
+          "r": "nunting",
+          "w": "Korean online community slang; often seen as 눈팅하다.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Discovering something with -네요",
+          "prompt": "Say after tasting fruit: It's sweet!",
+          "answer": "달네요!",
+          "meaning": "It's sweet!",
+          "explanation": "Attach -네요 to a descriptive verb stem to express a newly noticed quality or a reaction. 달다 keeps its ㄹ before this ending."
+        },
+        {
+          "title": "Even if with -아/어도",
+          "prompt": "Say: Even when I turn off the faucet, water leaks.",
+          "answer": "수도꼭지를 잠가도 물이 새요.",
+          "meaning": "Even when I turn off the faucet, water leaks.",
+          "explanation": "-아/어도 expresses a result that holds despite the preceding condition. 잠그다 takes 잠가도 because ㅡ drops before -아."
+        },
+        {
+          "title": "Regret with -(으)ㄹ걸 그랬다",
+          "prompt": "Say: I should have watched the game.",
+          "answer": "경기를 볼걸 그랬어요.",
+          "meaning": "I should have watched the game.",
+          "explanation": "Attach -(으)ㄹ걸 그랬다 to the verb to express regret over not doing something. With 보다, use 볼걸 그랬어요."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Fruit at markets",
+          "text": "In South Korean markets, fruit may be sold by weight, by piece, or in a prepared bag. Ask the seller the price and unit before ordering."
+        },
+        {
+          "title": "Baseball cheering",
+          "text": "Many Korean professional baseball teams have team- and player-specific cheering songs. At the stadium, follow the supporters around you if you'd like to join in."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261229-1",
+          "title": "Topping up a prepaid phone",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Unsa may kinahanglan nimo?",
+              "en": "What can I help you with?",
+              "task": "Say you'd like to top up your phone with 50 pesos.",
+              "answer": "Magpaload unta ko og singkwenta pesos.",
+              "meaning": "I'd like to top up with 50 pesos.",
+              "reading": "mag-pa-LOAD un-ta ko og sing-KWEN-ta PE-sos"
+            },
+            {
+              "text": "Unsa imong numero?",
+              "en": "What's your number?",
+              "task": "Say you'll show the number on your phone.",
+              "answer": "Ipakita lang nako ang numero sa akong cellphone.",
+              "meaning": "I'll just show you the number on my phone.",
+              "reading": "i-pa-ki-ta lang na-ko ang nu-me-ro sa a-kong CELLPHONE"
+            },
+            {
+              "text": "Nadawat na nimo ang load?",
+              "en": "Have you received the load?",
+              "task": "Say yes, and that you received a message.",
+              "answer": "Oo, nakadawat na ko og text.",
+              "meaning": "Yes, I've received a text.",
+              "reading": "o-o, na-ka-da-wat na ko og text"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261229-2",
+          "title": "At a document printing shop",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsay imong ipa-print?",
+              "en": "What would you like printed?",
+              "task": "Say you need two copies of this document.",
+              "answer": "Kinahanglan ko og duha ka kopya ani nga dokumento.",
+              "meaning": "I need two copies of this document.",
+              "reading": "ki-na-hang-lan ko og du-ha ka kop-ya a-ni nga do-ku-men-to"
+            },
+            {
+              "text": "Black and white ra o colored?",
+              "en": "Just black and white or color?",
+              "task": "Say black and white is fine.",
+              "answer": "Black and white lang, okay na na.",
+              "meaning": "Just black and white; that's fine.",
+              "reading": "black and white lang, okay na na"
+            },
+            {
+              "text": "A4 nga papel, sakto?",
+              "en": "A4 paper, right?",
+              "task": "Confirm and ask how much it costs altogether.",
+              "answer": "Oo. Pila tanan?",
+              "meaning": "Yes. How much is it altogether?",
+              "reading": "o-o. pi-la ta-nan"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261229-3",
+          "title": "Practicing a dance for a community program",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Kahibalo na ka sa mga lihok?",
+              "en": "Do you know the moves already?",
+              "task": "Say you remember the first part but not the last part.",
+              "answer": "Nahinumdom ko sa unang bahin, pero nakalimot ko sa kataposan.",
+              "meaning": "I remember the first part, but I forgot the end.",
+              "reading": "na-hi-num-dom ko sa u-nang ba-hin, pe-ro na-ka-li-mot ko sa ka-ta-po-san"
+            },
+            {
+              "text": "Atong balikon ang kataposan?",
+              "en": "Shall we go over the end again?",
+              "task": "Agree and ask to practice a little more slowly.",
+              "answer": "Sige, pwede hinay-hinayon lang nato?",
+              "meaning": "Sure, can we do it a little more slowly?",
+              "reading": "si-ge, pwe-de hi-nay-hi-na-yon lang na-to"
+            },
+            {
+              "text": "Andam na ka mosayaw uban sa tanan?",
+              "en": "Are you ready to dance with everyone?",
+              "task": "Say yes, as long as you don't forget the moves.",
+              "answer": "Oo, basta dili lang ko makalimot sa mga lihok.",
+              "meaning": "Yes, as long as I don't forget the moves.",
+              "reading": "o-o, bas-ta di-li lang ko ma-ka-li-mot sa ma-nga li-hok"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "magpaload",
+          "m": "to top up a prepaid mobile phone",
+          "r": "mag-pa-load",
+          "w": "everyday Philippine English-Cebuano borrowing"
+        },
+        {
+          "x": "numero",
+          "m": "number",
+          "r": "nu-me-ro",
+          "w": "contact details"
+        },
+        {
+          "x": "makadawat",
+          "m": "to receive / be able to receive",
+          "r": "ma-ka-da-wat",
+          "w": "receiving messages or items"
+        },
+        {
+          "x": "kopya",
+          "m": "copy",
+          "r": "kop-ya",
+          "w": "printing documents"
+        },
+        {
+          "x": "papel",
+          "m": "paper",
+          "r": "pa-pel",
+          "w": "printing supplies"
+        },
+        {
+          "x": "kinahanglan",
+          "m": "need / necessary",
+          "r": "ki-na-hang-lan",
+          "w": "stating a requirement"
+        },
+        {
+          "x": "lihok",
+          "m": "move / motion",
+          "r": "li-hok",
+          "w": "movement and dance"
+        },
+        {
+          "x": "nahinumdom",
+          "m": "remembered / remembers",
+          "r": "na-hi-num-dom",
+          "w": "recalling something"
+        },
+        {
+          "x": "makalimot",
+          "m": "to forget",
+          "r": "ma-ka-li-mot",
+          "w": "forgetting a detail"
+        },
+        {
+          "x": "hinay",
+          "m": "slow / gentle",
+          "r": "hi-nay",
+          "w": "speed and movement"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Sikreto ra!",
+          "m": "Just a secret!",
+          "r": "si-kre-to ra",
+          "w": "Colloquial in many Cebuano-speaking communities; friendly when sharing something privately.",
+          "g": "Casual"
+        },
+        {
+          "x": "Wa ra.",
+          "m": "It's nothing / no big deal.",
+          "r": "wa ra",
+          "w": "Wa is a shortened form of wala, common in everyday Cebuano; meaning depends on context.",
+          "g": "Informal"
+        },
+        {
+          "x": "Kinsa gud?",
+          "m": "Who exactly?",
+          "r": "kin-sa gud",
+          "w": "Cebuano; gud adds insistence or surprise. Tone can make it sound impatient.",
+          "g": "Casual"
+        },
+        {
+          "x": "Ayaw'g saba!",
+          "m": "Don't be noisy! / Keep quiet!",
+          "r": "a-yaw'g sa-ba",
+          "w": "Common informal contraction of ayaw og saba; can be playful or blunt depending on tone.",
+          "g": "Informal"
+        },
+        {
+          "x": "Pwerteng inita!",
+          "m": "It's incredibly hot!",
+          "r": "pwer-teng i-ni-ta",
+          "w": "Cebuano; pwerteng is an emphatic intensifier. The phrase is an informal exclamation about heat.",
+          "g": "Very casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Demonstrative with ani",
+          "prompt": "Say: I need a copy of this document.",
+          "answer": "Kinahanglan ko og kopya ani nga dokumento.",
+          "meaning": "I need a copy of this document.",
+          "explanation": "Ani is a form of the near-speaker demonstrative kini. Here, ani nga dokumento identifies the nearby document the copy is of."
+        },
+        {
+          "title": "Gentle suggestion with atong",
+          "prompt": "Suggest: Let's repeat the last part.",
+          "answer": "Atong balikon ang kataposang bahin.",
+          "meaning": "Let's repeat the last part.",
+          "explanation": "Atong is ato with the linker -ng; it includes the listener and can introduce a shared proposed action. Balikon focuses on what will be repeated."
+        },
+        {
+          "title": "Condition with basta",
+          "prompt": "Say: I'll join as long as I can finish my work.",
+          "answer": "Moapil ko basta mahuman nako ang akong trabaho.",
+          "meaning": "I'll join as long as I can finish my work.",
+          "explanation": "Basta introduces a condition that must be met. Here, mahuman nako ang akong trabaho expresses finishing my own work."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Prepaid load",
+          "text": "Load is a common term for prepaid phone credit in the Philippines. Small shops may sell electronic load, and you should double-check the phone number before a top-up is sent."
+        },
+        {
+          "title": "Everyday code-switching",
+          "text": "Cebuano speakers often mix Cebuano with English terms for printing and technology. Words like ipa-print and cellphone can be natural in ordinary shop conversations."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261229-1",
+          "title": "Replacing a watch battery",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Buenos días. ¿En qué le puedo ayudar?",
+              "en": "Good morning. How can I help you?",
+              "task": "Say your watch has stopped.",
+              "answer": "Mi reloj se ha parado.",
+              "meaning": "My watch has stopped.",
+              "reading": "mi re-LOH se a pa-RA-do"
+            },
+            {
+              "text": "¿Quiere que le cambie la pila?",
+              "en": "Would you like me to change the battery?",
+              "task": "Say yes and ask how much it costs.",
+              "answer": "Sí, por favor. ¿Cuánto cuesta?",
+              "meaning": "Yes, please. How much does it cost?",
+              "reading": "see por fa-VOR. KWAN-to KWES-ta"
+            },
+            {
+              "text": "Son diez euros y estará listo en quince minutos.",
+              "en": "It's ten euros, and it'll be ready in fifteen minutes.",
+              "task": "Say you'll wait here.",
+              "answer": "Perfecto, espero aquí.",
+              "meaning": "Perfect, I'll wait here.",
+              "reading": "per-FEK-to, es-PE-ro a-KEE"
+            }
+          ]
+        },
+        {
+          "id": "es-20261229-2",
+          "title": "Joining a guided tour of a monument",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Tienen alguna reserva para la visita guiada?",
+              "en": "Do you have a reservation for the guided tour?",
+              "task": "Say no, and ask if there are still places for two people.",
+              "answer": "No. ¿Todavía quedan plazas para dos personas?",
+              "meaning": "No. Are there still spots for two people?",
+              "reading": "no. to-da-VEE-a KE-dan PLA-sas PA-ra dos per-SO-nas"
+            },
+            {
+              "text": "Sí, el siguiente grupo sale en diez minutos.",
+              "en": "Yes, the next group leaves in ten minutes.",
+              "task": "Ask whether the tour includes climbing the tower.",
+              "answer": "¿La visita incluye la subida a la torre?",
+              "meaning": "Does the tour include going up the tower?",
+              "reading": "la vee-SEE-ta in-KLOO-ye la soo-BEE-da a la TO-rre"
+            },
+            {
+              "text": "No, pero pueden subir después por su cuenta.",
+              "en": "No, but you can go up on your own afterward.",
+              "task": "Say you'd prefer to do the guided tour first.",
+              "answer": "Preferimos hacer primero la visita guiada.",
+              "meaning": "We'd prefer to take the guided tour first.",
+              "reading": "pre-fe-REE-mos a-SER pree-ME-ro la vee-SEE-ta GYA-da"
+            }
+          ]
+        },
+        {
+          "id": "es-20261229-3",
+          "title": "Organizing a group study session",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Cómo repartimos el trabajo para el próximo examen?",
+              "en": "How should we divide up the work for the next exam?",
+              "task": "Suggest that each person prepare a summary of one chapter.",
+              "answer": "Propongo que cada persona prepare un resumen de un capítulo.",
+              "meaning": "I suggest each person prepare a summary of one chapter.",
+              "reading": "pro-PON-go ke KA-da per-SO-na pre-PA-re oon re-SOO-men de oon ka-PEE-too-lo"
+            },
+            {
+              "text": "¿Y si nos surgen dudas mientras estudiamos?",
+              "en": "What if questions come up while we're studying?",
+              "task": "Say you'll write them down so that you can discuss them together.",
+              "answer": "Las anotamos para que podamos comentarlas juntos.",
+              "meaning": "We'll write them down so we can discuss them together.",
+              "reading": "las a-NO-ta-mos PA-ra ke po-DA-mos ko-men-TAR-las HOON-tos"
+            },
+            {
+              "text": "Esta vez me gustaría practicar con preguntas de exámenes anteriores.",
+              "en": "This time I'd like to practice with questions from previous exams.",
+              "task": "Agree and suggest sharing the questions the night before.",
+              "answer": "De acuerdo. Propongo que compartamos las preguntas la noche anterior.",
+              "meaning": "Agreed. I suggest we share the questions the night before.",
+              "reading": "de a-KWER-do. pro-PON-go ke kom-par-TA-mos las pre-GOON-tas la NO-che an-te-RYOR"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "el reloj de pulsera",
+          "m": "wristwatch",
+          "r": "el re-LOH de pool-SE-ra",
+          "w": "watch repair"
+        },
+        {
+          "x": "la pila",
+          "m": "battery (small replaceable cell)",
+          "r": "la PEE-la",
+          "w": "watches and small electronics"
+        },
+        {
+          "x": "pararse",
+          "m": "to stop (running)",
+          "r": "pa-RAR-se",
+          "w": "a watch or machine stopping"
+        },
+        {
+          "x": "la visita guiada",
+          "m": "guided tour",
+          "r": "la vee-SEE-ta GYA-da",
+          "w": "sightseeing"
+        },
+        {
+          "x": "la plaza",
+          "m": "available place / spot",
+          "r": "la PLA-sa",
+          "w": "tour bookings; also a public square"
+        },
+        {
+          "x": "la torre",
+          "m": "tower",
+          "r": "la TO-rre",
+          "w": "architecture"
+        },
+        {
+          "x": "por su cuenta",
+          "m": "on one's own",
+          "r": "por soo KWEN-ta",
+          "w": "independently or without a guide"
+        },
+        {
+          "x": "repartir",
+          "m": "to divide up / distribute",
+          "r": "re-par-TEER",
+          "w": "group tasks"
+        },
+        {
+          "x": "el resumen",
+          "m": "summary",
+          "r": "el re-SOO-men",
+          "w": "study notes"
+        },
+        {
+          "x": "la duda",
+          "m": "question / uncertainty",
+          "r": "la DOO-da",
+          "w": "classroom and studying"
+        }
+      ],
+      "slang": [
+        {
+          "x": "¡Qué puntazo!",
+          "m": "What a great touch! / What a brilliant idea!",
+          "r": "ke poon-TA-so",
+          "w": "Spain; informal appreciation of something clever, funny, or thoughtful.",
+          "g": "Informal"
+        },
+        {
+          "x": "No me da la vida",
+          "m": "I can't keep up / I have no time for everything",
+          "r": "no me da la VEE-da",
+          "w": "Especially common in Spain; an informal, often humorous complaint about having too much to do.",
+          "g": "Informal"
+        },
+        {
+          "x": "Al toque",
+          "m": "right away",
+          "r": "al TO-ke",
+          "w": "Common in Peru and some other Latin American countries; used for quick action.",
+          "g": "Casual"
+        },
+        {
+          "x": "¡Qué pena!",
+          "m": "What a shame! / How embarrassing!",
+          "r": "ke PE-na",
+          "w": "Meaning varies: often sympathy or disappointment, while in Colombia it can express embarrassment or polite apology.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Ponerse las pilas",
+          "m": "to get one's act together / make an effort",
+          "r": "po-NER-se las PEE-las",
+          "w": "Widely understood in Spain and Latin America. A reference to batteries used figuratively when urging action.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Suggestions with proponer que + subjunctive",
+          "prompt": "Say: I suggest we start at six.",
+          "answer": "Propongo que empecemos a las seis.",
+          "meaning": "I suggest we start at six.",
+          "explanation": "A proposal about another or a shared action uses que followed by the present subjunctive. Empecemos is the nosotros form of empezar, with z changing to c before e."
+        },
+        {
+          "title": "Purpose with para que",
+          "prompt": "Say: I'll write it down so you don't forget it.",
+          "answer": "Lo anoto para que no lo olvides.",
+          "meaning": "I'll write it down so you don't forget it.",
+          "explanation": "When a purpose clause has a different subject, para que normally takes the subjunctive. Olvides is the tú present-subjunctive form of olvidar."
+        },
+        {
+          "title": "Present perfect with haber + participle",
+          "prompt": "Say: The clock has stopped.",
+          "answer": "El reloj se ha parado.",
+          "meaning": "The clock has stopped.",
+          "explanation": "Use present-tense haber (ha for third-person singular) + past participle. In much of Spain, this is common for recent events with present relevance; in many Latin American contexts se paró is also natural."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Guided-tour booking language",
+          "text": "Plaza can mean an available spot on a guided tour or in a class, not just a public square. In many Latin American venues cupo is also common."
+        },
+        {
+          "title": "Names for a battery",
+          "text": "Pila often refers to a replaceable battery in a watch or small device; batería is common for rechargeable batteries and larger devices. Local terminology varies."
+        }
+      ]
+    }
+  }
+}
