@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261230-1",
+          "title": "Choosing vegetables for a hot pot",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "お探しの野菜はありますか。",
+              "en": "Are you looking for any particular vegetables?",
+              "task": "Say you're looking for Chinese cabbage for a hot pot.",
+              "answer": "鍋に入れる白菜を探しています。",
+              "meaning": "I'm looking for Chinese cabbage to put in a hot pot.",
+              "reading": "Nabe ni ireru hakusai o sagashite imasu."
+            },
+            {
+              "text": "こちらなら半分でも買えますよ。",
+              "en": "You can buy just half of this one.",
+              "task": "Ask for half a cabbage.",
+              "answer": "半分でお願いします。",
+              "meaning": "Half, please.",
+              "reading": "Hanbun de onegai shimasu."
+            },
+            {
+              "text": "ほかに何か必要ですか。",
+              "en": "Do you need anything else?",
+              "task": "Ask for one long green onion too.",
+              "answer": "長ねぎも一本ください。",
+              "meaning": "One long green onion as well, please.",
+              "reading": "Naganegi mo ippon kudasai."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261230-2",
+          "title": "Having trousers hemmed",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "裾上げでよろしいですか。",
+              "en": "Are you here to have the hems shortened?",
+              "task": "Confirm and say you'd like them a little shorter.",
+              "answer": "はい、少し短くしたいです。",
+              "meaning": "Yes, I'd like them a little shorter.",
+              "reading": "Hai, sukoshi mijikaku shitai desu."
+            },
+            {
+              "text": "どのくらい詰めますか。",
+              "en": "How much should we shorten them?",
+              "task": "Ask for about three centimeters to be taken up.",
+              "answer": "三センチほど詰めてください。",
+              "meaning": "Please shorten them by about three centimeters.",
+              "reading": "San senchi hodo tsumete kudasai."
+            },
+            {
+              "text": "仕上がりは明日の午後になります。",
+              "en": "They will be ready tomorrow afternoon.",
+              "task": "Say you'll come to collect them tomorrow evening.",
+              "answer": "では、明日の夕方に取りに来ます。",
+              "meaning": "Then I'll come to pick them up tomorrow evening.",
+              "reading": "Dewa, ashita no yūgata ni tori ni kimasu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261230-3",
+          "title": "Coordinating a community volunteer event",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "集合場所はどこにしましょうか。",
+              "en": "Where should we make the meeting point?",
+              "task": "Suggest meeting in front of the entrance.",
+              "answer": "入口の前にしてはどうでしょうか。",
+              "meaning": "How about in front of the entrance?",
+              "reading": "Iriguchi no mae ni shite wa dō deshō ka."
+            },
+            {
+              "text": "当日、初めて参加する人も多そうですね。",
+              "en": "It looks like quite a few people will be joining for the first time that day.",
+              "task": "Suggest putting up a sign so that people won't get lost.",
+              "answer": "迷わないように案内板を出しましょう。",
+              "meaning": "Let's put up a sign so people won't get lost.",
+              "reading": "Mayowanai yō ni annaiban o dashimashō."
+            },
+            {
+              "text": "雨が降った場合はどうしますか。",
+              "en": "What will we do if it rains?",
+              "task": "Suggest switching to work that can be done indoors.",
+              "answer": "屋内でできる作業に切り替えましょう。",
+              "meaning": "Let's switch to tasks we can do indoors.",
+              "reading": "Okunai de dekiru sagyō ni kirikaemashō."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "白菜",
+          "m": "Chinese cabbage",
+          "r": "hakusai",
+          "w": "vegetable stalls and cooking"
+        },
+        {
+          "x": "長ねぎ",
+          "m": "long green onion / Japanese bunching onion",
+          "r": "naganegi",
+          "w": "hot pots and soups"
+        },
+        {
+          "x": "裾上げ",
+          "m": "hemming (shortening a garment)",
+          "r": "susoage",
+          "w": "clothing alterations"
+        },
+        {
+          "x": "詰める",
+          "m": "to take in / shorten (clothing)",
+          "r": "tsumeru",
+          "w": "tailoring; has other meanings in other contexts"
+        },
+        {
+          "x": "仕上がり",
+          "m": "finish / completed result",
+          "r": "shiagari",
+          "w": "alterations or repairs; also time something will be ready"
+        },
+        {
+          "x": "夕方",
+          "m": "early evening / late afternoon",
+          "r": "yūgata",
+          "w": "arranging collection times"
+        },
+        {
+          "x": "集合場所",
+          "m": "meeting point",
+          "r": "shūgō basho",
+          "w": "events and excursions"
+        },
+        {
+          "x": "案内板",
+          "m": "information sign / signboard",
+          "r": "annaiban",
+          "w": "directions at venues"
+        },
+        {
+          "x": "作業",
+          "m": "task / work",
+          "r": "sagyō",
+          "w": "organized work or practical activities"
+        },
+        {
+          "x": "切り替える",
+          "m": "to switch over",
+          "r": "kirikaeru",
+          "w": "changing plans, settings or methods"
+        }
+      ],
+      "slang": [
+        {
+          "x": "バッチリ",
+          "m": "perfectly / all set",
+          "r": "bacchiri",
+          "w": "Often used with friends or familiar colleagues to say something is ready or went well.",
+          "g": "Casual"
+        },
+        {
+          "x": "だるい",
+          "m": "feel sluggish / can't be bothered",
+          "r": "darui",
+          "w": "Informal reaction to tiredness or something tedious; can sound dismissive about a task.",
+          "g": "Casual"
+        },
+        {
+          "x": "秒で",
+          "m": "in seconds / instantly",
+          "r": "byō de",
+          "w": "Colloquial exaggeration for doing something very quickly, not necessarily literally within seconds.",
+          "g": "Very casual"
+        },
+        {
+          "x": "言い出しっぺ",
+          "m": "the person who first suggested it",
+          "r": "iidashippe",
+          "w": "Playful or mildly teasing when someone ought to help carry out their own idea.",
+          "g": "Informal"
+        },
+        {
+          "x": "ツイてる",
+          "m": "lucky / on a lucky streak",
+          "r": "tsuiteru",
+          "w": "Spoken form of ついている in the sense of having good luck.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Approximate quantities with ～ほど",
+          "prompt": "Ask someone to shorten a garment by about two centimeters.",
+          "answer": "二センチほど詰めてください。",
+          "meaning": "Please shorten it by about two centimeters.",
+          "explanation": "After a quantity, ほど can mean approximately. Here 二センチほど specifies how much to shorten the garment."
+        },
+        {
+          "title": "Prevention with ～ないように",
+          "prompt": "Say: I wrote it down so I wouldn't forget.",
+          "answer": "忘れないようにメモしました。",
+          "meaning": "I made a note so I wouldn't forget.",
+          "explanation": "Use a negative plain verb form + ように to describe an outcome you want to prevent."
+        },
+        {
+          "title": "Contingencies with ～場合は",
+          "prompt": "Say: If it rains, we'll work indoors.",
+          "answer": "雨が降った場合は、屋内で作業します。",
+          "meaning": "If it rains, we'll work indoors.",
+          "explanation": "A plain form before 場合 describes a possible situation; は introduces what happens in that case."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Hot-pot ingredients",
+          "text": "Nabe dishes are popular in colder months in Japan. Hakusai and long green onions are common ingredients, but recipes vary by region and household."
+        },
+        {
+          "title": "Clothing alterations",
+          "text": "Some Japanese clothing shops offer 裾上げ (hemming), especially for trousers. Ask about the cost and collection time, as services vary by shop and garment."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261230-1",
+          "title": "Taking an ID photo at a studio",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "여권용 사진 찍으러 오셨어요?",
+              "en": "Are you here to take a passport photo?",
+              "task": "Say you want an ID photo for a job application instead.",
+              "answer": "취업용 증명사진을 찍으려고요.",
+              "meaning": "I'd like to take an ID photo for job applications.",
+              "reading": "chwieobyong jeungmyeongsajineul jjigeuryeogoyo."
+            },
+            {
+              "text": "사진은 몇 장 필요하세요?",
+              "en": "How many prints do you need?",
+              "task": "Say four prints will be enough.",
+              "answer": "네 장이면 돼요.",
+              "meaning": "Four prints will be enough.",
+              "reading": "ne jangimyeon dwaeyo."
+            },
+            {
+              "text": "보정은 어느 정도 해 드릴까요?",
+              "en": "How much retouching would you like?",
+              "task": "Ask them not to make your face look too different.",
+              "answer": "얼굴이 너무 달라 보이지 않게 해 주세요.",
+              "meaning": "Please make sure my face doesn't look too different.",
+              "reading": "eolguri neomu dalla boiji anke hae juseyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261230-2",
+          "title": "Collecting a reserved library book",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "예약하신 책이 도착했다는 문자를 받으셨어요?",
+              "en": "Did you receive a text saying your reserved book arrived?",
+              "task": "Say yes, you received it yesterday.",
+              "answer": "네, 어제 받았어요.",
+              "meaning": "Yes, I received it yesterday.",
+              "reading": "ne, eoje badasseoyo."
+            },
+            {
+              "text": "회원증을 보여 주시겠어요?",
+              "en": "Could you show me your membership card?",
+              "task": "Ask if a digital membership card is acceptable.",
+              "answer": "모바일 회원증도 되나요?",
+              "meaning": "Is a mobile membership card okay too?",
+              "reading": "mobail hoewonjeungdo doenayo?"
+            },
+            {
+              "text": "네, 화면을 보여 주세요.",
+              "en": "Yes, please show me the screen.",
+              "task": "Ask when the book is due back.",
+              "answer": "반납 기한이 언제까지예요?",
+              "meaning": "When is it due back?",
+              "reading": "bannap gihani eonjekkajiyeyo?"
+            }
+          ]
+        },
+        {
+          "id": "ko-20261230-3",
+          "title": "Watching an esports final with a friend online",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "오늘 결승전 라이브로 볼 거야?",
+              "en": "Are you watching the final live today?",
+              "task": "Say yes, you'll watch right after dinner.",
+              "answer": "응, 저녁 먹고 바로 볼 거야.",
+              "meaning": "Yeah, I'll watch right after dinner.",
+              "reading": "eung, jeonyeok meokgo baro bol geoya."
+            },
+            {
+              "text": "같이 보면서 채팅할래?",
+              "en": "Want to chat while we watch together?",
+              "task": "Agree, but ask your friend not to spoil the result.",
+              "answer": "좋아. 근데 결과 스포는 하지 마.",
+              "meaning": "Sure. But don't spoil the result.",
+              "reading": "joa. geunde gyeolgwa seuponeun haji ma."
+            },
+            {
+              "text": "끝나고 간단히 소감 나눌까?",
+              "en": "Shall we share our thoughts briefly afterward?",
+              "task": "Agree and say you'll message them first.",
+              "answer": "응, 내가 먼저 연락할게.",
+              "meaning": "Yeah, I'll get in touch first.",
+              "reading": "eung, naega meonjeo yeollakalge."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "증명사진",
+          "m": "ID-style photograph",
+          "r": "jeungmyeongsajin",
+          "w": "photos for applications or ID documents"
+        },
+        {
+          "x": "취업용",
+          "m": "for job applications / employment",
+          "r": "chwieobyong",
+          "w": "photo and document requirements"
+        },
+        {
+          "x": "보정",
+          "m": "correction / retouching",
+          "r": "bojeong",
+          "w": "photo editing"
+        },
+        {
+          "x": "회원증",
+          "m": "membership card",
+          "r": "hoewonjeung",
+          "w": "library or club access"
+        },
+        {
+          "x": "반납",
+          "m": "returning a borrowed item",
+          "r": "bannap",
+          "w": "library books and rentals"
+        },
+        {
+          "x": "기한",
+          "m": "deadline / time limit",
+          "r": "gihan",
+          "w": "due dates"
+        },
+        {
+          "x": "결승전",
+          "m": "final match",
+          "r": "gyeolseungjeon",
+          "w": "sports and esports"
+        },
+        {
+          "x": "채팅",
+          "m": "chatting / online chat",
+          "r": "chaeting",
+          "w": "watch parties and messaging"
+        },
+        {
+          "x": "결과",
+          "m": "result / outcome",
+          "r": "gyeolgwa",
+          "w": "sports results, decisions or other outcomes"
+        },
+        {
+          "x": "소감",
+          "m": "impression / thoughts after experiencing something",
+          "r": "sogam",
+          "w": "discussing events or performances"
+        }
+      ],
+      "slang": [
+        {
+          "x": "스포",
+          "m": "spoiler / revealing the outcome",
+          "r": "seupo",
+          "w": "Short for 스포일러; common when discussing games, films or shows.",
+          "g": "Casual"
+        },
+        {
+          "x": "덕질",
+          "m": "enthusiastic fan activity",
+          "r": "deokjil",
+          "w": "Fandom slang for following and supporting a favorite artist, hobby or team.",
+          "g": "Informal"
+        },
+        {
+          "x": "뽀샵",
+          "m": "Photoshop / digital retouching",
+          "r": "pposyap",
+          "w": "Colloquial term for photo manipulation; can imply a photo has been heavily edited.",
+          "g": "Informal"
+        },
+        {
+          "x": "국룰",
+          "m": "unwritten universal rule",
+          "r": "gungnul",
+          "w": "Internet slang (국민 룰) for a convention that seems obvious to everyone; often humorous.",
+          "g": "Very casual"
+        },
+        {
+          "x": "케바케",
+          "m": "case by case / it depends",
+          "r": "kebake",
+          "w": "Abbreviation of 케이스 바이 케이스; used when there is no single answer for every situation.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "A sufficient condition with -(이)면 되다",
+          "prompt": "Say: Two copies will be enough.",
+          "answer": "두 부면 돼요.",
+          "meaning": "Two copies will be enough.",
+          "explanation": "Attach 이면 after a noun ending in a consonant, or 면 after a vowel. 되다 here indicates that meeting the condition is sufficient."
+        },
+        {
+          "title": "Preventing a result with -지 않게",
+          "prompt": "Say: Please close the door quietly so the baby doesn't wake up.",
+          "answer": "아기가 깨지 않게 조용히 문을 닫아 주세요.",
+          "meaning": "Please close the door quietly so the baby doesn't wake up.",
+          "explanation": "Use the verb stem + 지 않게 to express a negative result you want to avoid."
+        },
+        {
+          "title": "Immediately afterward with -고 바로",
+          "prompt": "Say: I'll go home right after work ends.",
+          "answer": "일이 끝나고 바로 집에 갈 거예요.",
+          "meaning": "I'll go home right after work ends.",
+          "explanation": "Attach -고 to the first verb and add 바로 before the next action to emphasize that it follows immediately."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Photo studios",
+          "text": "Korean photo studios often distinguish 여권사진, 증명사진 and 취업사진. Ask for the specific format required by the destination or institution; official ID photos have their own restrictions."
+        },
+        {
+          "title": "Library memberships",
+          "text": "Public-library lending generally requires registration. Some libraries offer mobile membership cards, but accepted identification and loan periods depend on the library."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261230-1",
+          "title": "Testing an electric fan at an appliance shop",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Unsa imong gipangita, electric fan o aircon?",
+              "en": "What are you looking for, an electric fan or an air conditioner?",
+              "task": "Say you're looking for an electric fan that isn't noisy.",
+              "answer": "Electric fan nga dili saba.",
+              "meaning": "An electric fan that isn't noisy.",
+              "reading": "electric fan nga di-li sa-ba."
+            },
+            {
+              "text": "Kani, naay tulo ka speed. Ganahan ka mosulay?",
+              "en": "This one has three speeds. Would you like to try it?",
+              "task": "Say yes and ask them to turn it on for you.",
+              "answer": "Oo, paandara kuno.",
+              "meaning": "Yes, could you turn it on?",
+              "reading": "o-o, pa-an-da-ra ku-no."
+            },
+            {
+              "text": "Okay ra ang kusog sa hangin?",
+              "en": "Is the air blowing strongly enough for you?",
+              "task": "Say yes and ask if it has a warranty.",
+              "answer": "Oo. Naa ba niy warranty?",
+              "meaning": "Yes. Does this have a warranty?",
+              "reading": "o-o. na-a ba niy warranty?"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261230-2",
+          "title": "Planning a day at a freshwater spring",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Ganahan mo maligo sa tubod ugma?",
+              "en": "Would you all like to go swimming at the spring tomorrow?",
+              "task": "Say yes and ask what you should bring.",
+              "answer": "Oo, unsay atong dad-on?",
+              "meaning": "Yes, what should we bring?",
+              "reading": "o-o, un-say a-tong dad-on?"
+            },
+            {
+              "text": "Magdala ta og pagkaon. Kinsa may magdala og tubig?",
+              "en": "Let's bring some food. Who will bring water?",
+              "task": "Volunteer to bring the water yourself.",
+              "answer": "Ako lang ang magdala og tubig.",
+              "meaning": "I'll be the one to bring water.",
+              "reading": "a-ko lang ang mag-da-la og tu-big."
+            },
+            {
+              "text": "Sayong buntag ta molakaw aron dili kaayo init.",
+              "en": "Let's leave early in the morning so it won't be too hot.",
+              "task": "Agree and suggest meeting at seven.",
+              "answer": "Sige, magkita ta sa alas siyete.",
+              "meaning": "Sure, let's meet at seven.",
+              "reading": "si-ge, mag-ki-ta ta sa a-las si-ye-te."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261230-3",
+          "title": "Asking about neighborhood garbage collection",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Bag-o ra ka diri sa barangay?",
+              "en": "Are you new here in the barangay?",
+              "task": "Say yes and ask when the garbage is collected.",
+              "answer": "Oo. Kanus-a kuhaon ang basura?",
+              "meaning": "Yes. When is the garbage collected?",
+              "reading": "o-o. ka-nus-a ku-ha-on ang ba-su-ra?"
+            },
+            {
+              "text": "Matag Martes ug Biyernes sa buntag.",
+              "en": "Every Tuesday and Friday morning.",
+              "task": "Ask where to put the garbage.",
+              "answer": "Asa nako ibutang ang basura?",
+              "meaning": "Where should I put the garbage?",
+              "reading": "a-sa na-ko i-bu-tang ang ba-su-ra?"
+            },
+            {
+              "text": "Sa daplin sa dalan, pero ibulag ang malata ug dili malata.",
+              "en": "At the side of the road, but separate the biodegradable and non-biodegradable waste.",
+              "task": "Acknowledge and say you'll separate the two kinds.",
+              "answer": "Ah, bulagon nako ang duha ka klase.",
+              "meaning": "Ah, I'll separate the two kinds.",
+              "reading": "ah, bu-la-gon na-ko ang du-ha ka kla-se."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "paandaron",
+          "m": "to make something run / turn on a machine",
+          "r": "pa-an-da-ron",
+          "w": "appliances and engines; paandara is an imperative form"
+        },
+        {
+          "x": "kusog",
+          "m": "strong / strength",
+          "r": "ku-sog",
+          "w": "force, volume or speed depending on context"
+        },
+        {
+          "x": "hangin",
+          "m": "wind / air",
+          "r": "ha-ngin",
+          "w": "weather and electric fans; ng as in sing"
+        },
+        {
+          "x": "tubod",
+          "m": "spring / source of water",
+          "r": "tu-bod",
+          "w": "natural springs and trips"
+        },
+        {
+          "x": "dad-on",
+          "m": "to bring or carry something",
+          "r": "dad-on",
+          "w": "focus on what will be carried"
+        },
+        {
+          "x": "molakaw",
+          "m": "to leave / walk / go",
+          "r": "mo-la-kaw",
+          "w": "departure plans"
+        },
+        {
+          "x": "pagkaon",
+          "m": "food",
+          "r": "pag-ka-on",
+          "w": "meals and bringing refreshments"
+        },
+        {
+          "x": "daplin",
+          "m": "side / edge",
+          "r": "dap-lin",
+          "w": "beside or along a road"
+        },
+        {
+          "x": "malata",
+          "m": "able to decompose / biodegradable",
+          "r": "ma-la-ta",
+          "w": "waste sorting and organic materials"
+        },
+        {
+          "x": "bulagon",
+          "m": "to separate something",
+          "r": "bu-la-gon",
+          "w": "sorting items into groups"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Way klaro!",
+          "m": "That's unreliable! / That's unclear!",
+          "r": "way kla-ro",
+          "w": "Colloquial contraction of walay klaro; common in Cebuano when complaining about vague plans or someone being unreliable. Can sound blunt.",
+          "g": "Informal"
+        },
+        {
+          "x": "Bibo kaayo!",
+          "m": "Really lively / so much fun!",
+          "r": "bi-bo ka-a-yo",
+          "w": "Everyday Cebuano expression for a lively gathering or entertaining person.",
+          "g": "Casual"
+        },
+        {
+          "x": "Labad sa ulo",
+          "m": "a headache / a real hassle",
+          "r": "la-bad sa u-lo",
+          "w": "Can describe literal head pain or figuratively a frustrating situation in Cebuano.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Di mada!",
+          "m": "That's too much! / I can't manage it!",
+          "r": "di ma-da",
+          "w": "Informal shortened version of dili mada; context and tone distinguish an actual difficulty from humorous exaggeration.",
+          "g": "Informal"
+        },
+        {
+          "x": "Binuang!",
+          "m": "Nonsense! / Just kidding around!",
+          "r": "bi-nu-ang",
+          "w": "Common Cebuano expression about joking or foolish behavior; can sound reproachful if said sharply.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Imperative with -a",
+          "prompt": "Ask someone to turn on the electric fan: Use paandar.",
+          "answer": "Paandara ang electric fan.",
+          "meaning": "Turn on the electric fan.",
+          "explanation": "For this object-focused request, paandar takes -a to form the imperative paandara. It directs attention to the appliance being operated."
+        },
+        {
+          "title": "Purpose with aron",
+          "prompt": "Say: Let's leave early so we won't be late.",
+          "answer": "Sayo ta molakaw aron dili ta maulahi.",
+          "meaning": "Let's leave early so we won't be late.",
+          "explanation": "Aron introduces a purpose or desired result. Dili ta maulahi means we won't be late."
+        },
+        {
+          "title": "A modifier linked with nga",
+          "prompt": "Say: I'm looking for a quiet room.",
+          "answer": "Nangita ko og kwarto nga hilom.",
+          "meaning": "I'm looking for a quiet room.",
+          "explanation": "Nga links the noun kwarto with its description hilom (quiet). The word order is noun + nga + descriptive word here."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Swimming at springs",
+          "text": "Some communities have springs or freshwater swimming spots managed by local authorities or private operators. Check the entrance rules and respect posted restrictions; not every tubod is a swimming area."
+        },
+        {
+          "title": "Barangay waste collection",
+          "text": "Barangay or municipal waste collection schedules differ by locality. Ask a neighbor or check local notices about which waste categories are collected and when."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261230-1",
+          "title": "Getting a spare key cut",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "¿Qué tipo de llave necesita copiar?",
+              "en": "What kind of key do you need copied?",
+              "task": "Say it's the key to your building's main entrance.",
+              "answer": "Es la llave de la entrada del edificio.",
+              "meaning": "It's the key to the building entrance.",
+              "reading": "es la YA-ve de la en-TRA-da del e-dee-FEE-syo."
+            },
+            {
+              "text": "¿Tiene la original?",
+              "en": "Do you have the original?",
+              "task": "Say yes and hand it to them.",
+              "answer": "Sí, aquí la tiene.",
+              "meaning": "Yes, here you are.",
+              "reading": "see, a-KEE la TYE-ne."
+            },
+            {
+              "text": "Claro, podemos hacerle un duplicado.",
+              "en": "Of course, we can make a duplicate for you.",
+              "task": "Say great and ask how long it takes.",
+              "answer": "Perfecto, ¿cuánto tarda?",
+              "meaning": "Great, how long does it take?",
+              "reading": "per-FEK-to, KWAN-to TAR-da?"
+            }
+          ]
+        },
+        {
+          "id": "es-20261230-2",
+          "title": "Scheduling a dental checkup",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿Qué tipo de cita necesita?",
+              "en": "What type of appointment do you need?",
+              "task": "Say you'd like to book a checkup.",
+              "answer": "Quisiera pedir cita para una revisión.",
+              "meaning": "I'd like to book an appointment for a checkup.",
+              "reading": "kee-SYE-ra pe-DEER SEE-ta PA-ra OO-na rre-vee-SYON."
+            },
+            {
+              "text": "¿Le viene bien el jueves por la mañana?",
+              "en": "Does Thursday morning work for you?",
+              "task": "Ask if they have a free slot in the afternoon.",
+              "answer": "¿Tienen algún hueco por la tarde?",
+              "meaning": "Do you have any openings in the afternoon?",
+              "reading": "TYE-nen al-GOON WE-ko por la TAR-de?"
+            },
+            {
+              "text": "Sí, tenemos uno a las cinco y media.",
+              "en": "Yes, we have one at five thirty.",
+              "task": "Say that slot works for you and request it.",
+              "answer": "Me viene perfecto. Resérvemelo, por favor.",
+              "meaning": "That works perfectly for me. Please book it for me.",
+              "reading": "me VYE-ne per-FEK-to. rre-SER-ve-me-lo, por fa-VOR."
+            }
+          ]
+        },
+        {
+          "id": "es-20261230-3",
+          "title": "Planning a sunrise photography outing",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Desde dónde podríamos fotografiar el amanecer?",
+              "en": "Where could we photograph the sunrise from?",
+              "task": "Say you were thinking of doing it from the bridge.",
+              "answer": "Pensaba hacerlo desde el puente.",
+              "meaning": "I was thinking of doing it from the bridge.",
+              "reading": "pen-SA-ba a-SER-lo DES-de el PWEN-te."
+            },
+            {
+              "text": "¿A qué hora llegamos?",
+              "en": "What time should we get there?",
+              "task": "Say the sooner you arrive, the better.",
+              "answer": "Cuanto antes lleguemos, mejor.",
+              "meaning": "The sooner we arrive, the better.",
+              "reading": "KWAN-to AN-tes ye-GE-mos, me-HOR."
+            },
+            {
+              "text": "¿Llevo el trípode?",
+              "en": "Should I bring the tripod?",
+              "task": "Say yes, so you'll be able to do long exposures.",
+              "answer": "Sí, así podremos hacer exposiciones largas.",
+              "meaning": "Yes, that way we'll be able to take long exposures.",
+              "reading": "see, a-SEE po-DRE-mos a-SER eks-po-see-SYO-nes LAR-gas."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "el duplicado",
+          "m": "duplicate / copy",
+          "r": "doo-plee-KA-do",
+          "w": "keys and official documents"
+        },
+        {
+          "x": "la llave",
+          "m": "key",
+          "r": "la YA-ve",
+          "w": "doors and locks"
+        },
+        {
+          "x": "la cerradura",
+          "m": "lock",
+          "r": "la se-rra-DOO-ra",
+          "w": "keys and door hardware"
+        },
+        {
+          "x": "la revisión",
+          "m": "checkup / inspection",
+          "r": "la rre-vee-SYON",
+          "w": "appointments or equipment checks"
+        },
+        {
+          "x": "la encía",
+          "m": "gum (around a tooth)",
+          "r": "la en-SEE-a",
+          "w": "describing something at the dentist"
+        },
+        {
+          "x": "el hueco",
+          "m": "free slot / opening",
+          "r": "el WE-ko",
+          "w": "scheduling, especially common in Spain; also a physical gap"
+        },
+        {
+          "x": "el amanecer",
+          "m": "sunrise / daybreak",
+          "r": "el a-ma-ne-SER",
+          "w": "outdoor plans and photography"
+        },
+        {
+          "x": "el puente",
+          "m": "bridge",
+          "r": "el PWEN-te",
+          "w": "landmarks and directions"
+        },
+        {
+          "x": "el trípode",
+          "m": "tripod",
+          "r": "el TREE-po-de",
+          "w": "photography and filmmaking"
+        },
+        {
+          "x": "el contraluz",
+          "m": "backlighting",
+          "r": "el kon-tra-LOOS",
+          "w": "a photo taken facing a light source"
+        }
+      ],
+      "slang": [
+        {
+          "x": "De perlas",
+          "m": "wonderfully / perfectly",
+          "r": "de PER-las",
+          "w": "Especially common in Spain in phrases like me viene de perlas, meaning something suits you very well.",
+          "g": "Informal"
+        },
+        {
+          "x": "Ahorita",
+          "m": "right now / in a little while",
+          "r": "a-o-REE-ta",
+          "w": "Common in Mexico and other parts of Latin America; exact urgency varies considerably by region, speaker and context.",
+          "g": "Conversational"
+        },
+        {
+          "x": "¡Qué vaina!",
+          "m": "What a hassle! / What a mess!",
+          "r": "ke VAI-na",
+          "w": "Common in parts of the Caribbean and northern South America, especially Colombia and Venezuela; vaina has many meanings.",
+          "g": "Informal"
+        },
+        {
+          "x": "Ir a saco",
+          "m": "to go all out / go at something intensely",
+          "r": "eer a SA-ko",
+          "w": "Spain; informal expression for acting with considerable intensity or little restraint.",
+          "g": "Informal"
+        },
+        {
+          "x": "¡Qué nota!",
+          "m": "How cool! / How nice!",
+          "r": "ke NO-ta",
+          "w": "Colombian colloquial expression expressing approval or delight; tone and context matter.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Convenience with venir bien",
+          "prompt": "Say: Tuesday afternoon works for me.",
+          "answer": "Me viene bien el martes por la tarde.",
+          "meaning": "Tuesday afternoon works for me.",
+          "explanation": "The thing or time that suits someone acts as the subject of venir; me identifies the person it suits. Use viene for a singular subject."
+        },
+        {
+          "title": "The sooner, the better with cuanto antes",
+          "prompt": "Say: The sooner we leave, the better.",
+          "answer": "Cuanto antes salgamos, mejor.",
+          "meaning": "The sooner we leave, the better.",
+          "explanation": "Cuanto antes + a verb in the subjunctive is natural for a desired future action; mejor gives the resulting preference."
+        },
+        {
+          "title": "Recent actions with acabar de",
+          "prompt": "Say: I've just picked up the keys.",
+          "answer": "Acabo de recoger las llaves.",
+          "meaning": "I've just picked up the keys.",
+          "explanation": "Acabar in the present tense + de + infinitive expresses something that has just happened."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Key-copying services",
+          "text": "Ferreterías (hardware stores) and cerrajerías (locksmith shops) may copy keys. Some restricted building keys require authorization or a special card; ask the shop first."
+        },
+        {
+          "title": "Appointment wording",
+          "text": "Pedir cita is common in Spain for scheduling an appointment. Pedir or sacar turno is also common in some Latin American countries, notably parts of the Southern Cone; terms vary locally."
+        }
+      ]
+    }
+  }
+}
