@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20261231-1",
+          "title": "Using a station coin locker",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "どのサイズのロッカーをお探しですか。",
+              "en": "What size locker are you looking for?",
+              "task": "Say you need one for a large suitcase.",
+              "answer": "大きいスーツケースが入るロッカーを探しています。",
+              "meaning": "I'm looking for a locker that fits a large suitcase.",
+              "reading": "Ōkii sūtsukēsu ga hairu rokkā o sagashite imasu."
+            },
+            {
+              "text": "奥に大型のロッカーがありますよ。",
+              "en": "There are large lockers farther inside.",
+              "task": "Ask whether you can pay using a transit IC card.",
+              "answer": "交通系ICカードで払えますか。",
+              "meaning": "Can I pay with a transit IC card?",
+              "reading": "Kōtsūkei ai shī kādo de haraemasu ka."
+            },
+            {
+              "text": "はい、使えます。今日は何時ごろお戻りになりますか。",
+              "en": "Yes, you can use one. About what time will you be back today?",
+              "task": "Say you'll return around eight tonight, and ask if that's okay.",
+              "answer": "夜の八時ごろ戻りますが、大丈夫ですか。",
+              "meaning": "I'll be back around eight tonight. Is that okay?",
+              "reading": "Yoru no hachiji goro modorimasu ga, daijōbu desu ka."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261231-2",
+          "title": "Ordering soba on New Year's Eve",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "今日は年越しそばがおすすめです。",
+              "en": "We recommend New Year's Eve soba today.",
+              "task": "Say you'd like a bowl of hot soba.",
+              "answer": "温かいそばを一杯お願いします。",
+              "meaning": "A bowl of hot soba, please.",
+              "reading": "Atatakai soba o ippai onegai shimasu."
+            },
+            {
+              "text": "ねぎはお入れしてもよろしいですか。",
+              "en": "Is it all right if we add green onions?",
+              "task": "Ask them to leave the green onions out.",
+              "answer": "ねぎ抜きでお願いします。",
+              "meaning": "Without green onions, please.",
+              "reading": "Negi nuki de onegai shimasu."
+            },
+            {
+              "text": "天ぷらもお付けしますか。",
+              "en": "Would you like tempura with that as well?",
+              "task": "Say no thanks; just the soba is fine.",
+              "answer": "いえ、そばだけで大丈夫です。",
+              "meaning": "No, just the soba is fine.",
+              "reading": "Ie, soba dake de daijōbu desu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20261231-3",
+          "title": "Requesting permission to record a talk",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "講演についてご質問はありますか。",
+              "en": "Do you have any questions about the talk?",
+              "task": "Ask whether you may make an audio recording to review later.",
+              "answer": "後で聞き直すために録音してもよろしいでしょうか。",
+              "meaning": "May I make an audio recording so I can listen again later?",
+              "reading": "Ato de kikinaosu tame ni rokuon shite mo yoroshii deshō ka."
+            },
+            {
+              "text": "個人で聞く分には構いませんが、公開はご遠慮ください。",
+              "en": "Personal listening is fine, but please refrain from making the recording public.",
+              "task": "Say you understand and won't upload it online.",
+              "answer": "承知しました。ネットには載せません。",
+              "meaning": "Understood. I won't post it online.",
+              "reading": "Shōchi shimashita. Netto ni wa nosemasen."
+            },
+            {
+              "text": "資料も後日お送りします。",
+              "en": "We'll send the materials at a later date as well.",
+              "task": "Ask whether the materials will be sent by email.",
+              "answer": "資料はメールで送っていただけるのでしょうか。",
+              "meaning": "Will the materials be sent by email?",
+              "reading": "Shiryō wa mēru de okutte itadakeru no deshō ka."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "大型",
+          "m": "large-sized",
+          "r": "ōgata",
+          "w": "lockers, vehicles and equipment"
+        },
+        {
+          "x": "取り出す",
+          "m": "to take out / retrieve",
+          "r": "toridasu",
+          "w": "collecting belongings or removing an item"
+        },
+        {
+          "x": "交通系ICカード",
+          "m": "transit IC card",
+          "r": "kōtsūkei ai shī kādo",
+          "w": "Japanese public transport and compatible payments"
+        },
+        {
+          "x": "年越しそば",
+          "m": "New Year's Eve soba",
+          "r": "toshikoshi soba",
+          "w": "seasonal noodles eaten at year-end"
+        },
+        {
+          "x": "抜き",
+          "m": "without / with something omitted",
+          "r": "nuki",
+          "w": "food orders, as in ねぎ抜き"
+        },
+        {
+          "x": "一杯",
+          "m": "one cup or bowl",
+          "r": "ippai",
+          "w": "counter for drinks and bowlfuls"
+        },
+        {
+          "x": "講演",
+          "m": "lecture / public talk",
+          "r": "kōen",
+          "w": "events and seminars"
+        },
+        {
+          "x": "録音",
+          "m": "audio recording",
+          "r": "rokuon",
+          "w": "recording sound"
+        },
+        {
+          "x": "公開",
+          "m": "publication / making public",
+          "r": "kōkai",
+          "w": "releasing content publicly"
+        },
+        {
+          "x": "後日",
+          "m": "at a later date",
+          "r": "gojitsu",
+          "w": "work, notices and follow-ups"
+        }
+      ],
+      "slang": [
+        {
+          "x": "気まずい",
+          "m": "awkward / uncomfortable",
+          "r": "kimazui",
+          "w": "Informal everyday reaction to an uncomfortable social situation; also usable in neutral speech.",
+          "g": "Casual"
+        },
+        {
+          "x": "サクッと",
+          "m": "quickly and without much fuss",
+          "r": "sakutto",
+          "w": "Common casual adverb for getting a small task done quickly or having a quick bite.",
+          "g": "Casual"
+        },
+        {
+          "x": "ダメ元",
+          "m": "worth a shot even if it fails",
+          "r": "damemoto",
+          "w": "Short for ダメで元々; commonly used when trying something with little to lose.",
+          "g": "Informal"
+        },
+        {
+          "x": "ちょい",
+          "m": "a little / just a bit",
+          "r": "choi",
+          "w": "A shortened casual expression seen in phrases like ちょい待ち (wait a sec). Avoid in formal requests.",
+          "g": "Informal"
+        },
+        {
+          "x": "モヤモヤする",
+          "m": "to feel unsettled or bothered",
+          "r": "moyamoya suru",
+          "w": "Everyday Japanese mimetic expression for a vague unresolved feeling rather than a precise complaint.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "A qualifying relative clause",
+          "prompt": "Say: a locker that fits a suitcase.",
+          "answer": "スーツケースが入るロッカー",
+          "meaning": "a locker that fits a suitcase",
+          "explanation": "The plain-form clause スーツケースが入る directly precedes and modifies ロッカー; Japanese does not need a relative pronoun."
+        },
+        {
+          "title": "Permission with ～てもよろしいでしょうか",
+          "prompt": "Politely ask: May I record the talk?",
+          "answer": "講演を録音してもよろしいでしょうか。",
+          "meaning": "May I record the talk?",
+          "explanation": "Use the verb's て-form followed by もよろしいでしょうか to make a formal, deferential request for permission."
+        },
+        {
+          "title": "Omitting an ingredient with ～抜き",
+          "prompt": "Order soba without green onions.",
+          "answer": "ねぎ抜きのそばをお願いします。",
+          "meaning": "Soba without green onions, please.",
+          "explanation": "Add 抜き to a noun to mean that it is left out; use の before the dish when modifying it."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Year-end soba",
+          "text": "Eating toshikoshi soba on December 31 is a common Japanese New Year's Eve tradition. The long noodles are often associated with longevity."
+        },
+        {
+          "title": "Coin lockers",
+          "text": "Locker payment methods and maximum storage periods vary; check the instructions before leaving your belongings. Some lockers accept transit IC cards."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20261231-1",
+          "title": "Choosing a scarf at a market stall",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "어떤 목도리 찾으세요?",
+              "en": "What kind of scarf are you looking for?",
+              "task": "Say you're looking for a warm scarf.",
+              "answer": "따뜻한 목도리를 찾고 있어요.",
+              "meaning": "I'm looking for a warm scarf.",
+              "reading": "ttatteuthan mokdorireul chatgo isseoyo."
+            },
+            {
+              "text": "이건 어떠세요? 색깔도 여러 가지예요.",
+              "en": "How about this one? It comes in several colors too.",
+              "task": "Ask if there's a dark blue one.",
+              "answer": "남색도 있어요?",
+              "meaning": "Do you have navy blue too?",
+              "reading": "namsaekdo isseoyo?"
+            },
+            {
+              "text": "네, 여기 있어요. 한번 둘러 보세요.",
+              "en": "Yes, here it is. Try putting it on.",
+              "task": "Say that the texture is soft and you like it.",
+              "answer": "부드러워서 마음에 들어요.",
+              "meaning": "It's soft, so I like it.",
+              "reading": "budeureowoseo maeume deureoyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261231-2",
+          "title": "Sending a calendar invitation",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "다음 주 회의 시간은 정했어요?",
+              "en": "Have you decided on a time for next week's meeting?",
+              "task": "Say you have tentatively set it for Wednesday at ten.",
+              "answer": "일단 수요일 오전 열 시로 잡았어요.",
+              "meaning": "I've tentatively set it for Wednesday at ten in the morning.",
+              "reading": "ildan suyoil ojeon yeol siro jabasseoyo."
+            },
+            {
+              "text": "참석자들에게 일정 공유했어요?",
+              "en": "Have you shared the schedule with the attendees?",
+              "task": "Say you'll send a calendar invitation after lunch.",
+              "answer": "점심 먹고 일정 초대장을 보낼게요.",
+              "meaning": "I'll send a calendar invitation after lunch.",
+              "reading": "jeomsim meokgo iljeong chodaejangeul bonaelgeyo."
+            },
+            {
+              "text": "회의실을 바꿀 수도 있으니까 확인해 주세요.",
+              "en": "We might change the meeting room, so please check.",
+              "task": "Say you'll let everyone know if the location changes.",
+              "answer": "장소가 바뀌면 모두에게 알려 드릴게요.",
+              "meaning": "I'll let everyone know if the location changes.",
+              "reading": "jangsoga bakkwimyeon moduege allyeo deurilgeyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20261231-3",
+          "title": "Asking about a gallery exhibition",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "이번 전시에서 어떤 작품이 가장 인상적이었어요?",
+              "en": "Which work in this exhibition made the strongest impression on you?",
+              "task": "Say the landscape painting by the entrance stayed in your mind.",
+              "answer": "입구에 걸린 풍경화가 가장 기억에 남았어요.",
+              "meaning": "The landscape painting hanging at the entrance stayed in my mind the most.",
+              "reading": "ipgue geollin punggyeonghwaga gajang gieoge namasseoyo."
+            },
+            {
+              "text": "어떤 점이 그렇게 좋았어요?",
+              "en": "What did you like so much about it?",
+              "task": "Say that the subtle change in colors made you feel at ease.",
+              "answer": "색이 은은하게 변하는 게 마음을 편하게 해 줬어요.",
+              "meaning": "The subtle changes in color made me feel at ease.",
+              "reading": "saegi euneunhage byeonhaneun ge maeumeul pyeonhage hae jwosseoyo."
+            },
+            {
+              "text": "작가 소개도 읽어 보셨어요?",
+              "en": "Did you read the artist's introduction too?",
+              "task": "Say not yet, but you'd like to learn what inspired the artist.",
+              "answer": "아직 못 읽었는데 작가가 어디서 영감을 얻었는지 알고 싶어요.",
+              "meaning": "I haven't read it yet, but I'd like to know where the artist got their inspiration.",
+              "reading": "ajik mot ilgeonneunde jakgaga eodiseo yeonggameul eodeonneunji algo sipeoyo."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "목도리",
+          "m": "scarf",
+          "r": "mokdori",
+          "w": "clothing and winter accessories"
+        },
+        {
+          "x": "남색",
+          "m": "navy blue",
+          "r": "namsaek",
+          "w": "colors and shopping"
+        },
+        {
+          "x": "두르다",
+          "m": "to wrap around / put around",
+          "r": "dureuda",
+          "w": "scarves and similar garments"
+        },
+        {
+          "x": "부드럽다",
+          "m": "to be soft / smooth",
+          "r": "budeureopda",
+          "w": "texture or a gentle manner"
+        },
+        {
+          "x": "참석자",
+          "m": "attendee",
+          "r": "chamseokja",
+          "w": "meetings and events"
+        },
+        {
+          "x": "초대장",
+          "m": "invitation",
+          "r": "chodaejang",
+          "w": "physical or digital invitations"
+        },
+        {
+          "x": "풍경화",
+          "m": "landscape painting",
+          "r": "punggyeonghwa",
+          "w": "visual art"
+        },
+        {
+          "x": "은은하다",
+          "m": "to be subtle / gentle",
+          "r": "euneunhada",
+          "w": "colors, light, fragrance or sound"
+        },
+        {
+          "x": "영감",
+          "m": "inspiration",
+          "r": "yeonggam",
+          "w": "creative work and ideas"
+        },
+        {
+          "x": "기억에 남다",
+          "m": "to stay in one's memory",
+          "r": "gieoge namda",
+          "w": "memorable experiences"
+        }
+      ],
+      "slang": [
+        {
+          "x": "최애",
+          "m": "absolute favorite",
+          "r": "choeae",
+          "w": "Korean fandom slang meaning one's top favorite; also used for favorite foods and characters.",
+          "g": "Informal"
+        },
+        {
+          "x": "혼밥",
+          "m": "eating alone",
+          "r": "honbap",
+          "w": "Short for 혼자 밥 먹기, commonly used in casual Korean conversations about meals.",
+          "g": "Casual"
+        },
+        {
+          "x": "힐링",
+          "m": "relaxation / something restorative",
+          "r": "hilling",
+          "w": "Borrowed from English 'healing'; used in South Korea for enjoyable rest or soothing activities.",
+          "g": "Casual"
+        },
+        {
+          "x": "드립",
+          "m": "quip / joke",
+          "r": "deurip",
+          "w": "Internet slang for a witty joke or comment; common in expressions like 드립 치다.",
+          "g": "Informal"
+        },
+        {
+          "x": "텅장",
+          "m": "an empty bank account",
+          "r": "teongjang",
+          "w": "Wordplay combining 텅 (empty) and 통장 (bankbook); joked about after spending a lot.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Linking a reason with -아서/-어서",
+          "prompt": "Say: I like it because it's soft.",
+          "answer": "부드러워서 마음에 들어요.",
+          "meaning": "I like it because it's soft.",
+          "explanation": "부드럽다 is a ㅂ-irregular adjective: the final ㅂ changes before a vowel ending, giving 부드러워서."
+        },
+        {
+          "title": "A promise with -(으)ㄹ게요",
+          "prompt": "Tell someone: I'll send the invitation.",
+          "answer": "초대장을 보낼게요.",
+          "meaning": "I'll send the invitation.",
+          "explanation": "Attach -(으)ㄹ게요 to express a first-person promise or intention in response to the listener. 보내다 becomes 보낼게요."
+        },
+        {
+          "title": "Embedded questions with -는지/-았는지",
+          "prompt": "Say: I want to know where the artist got inspiration.",
+          "answer": "작가가 어디서 영감을 얻었는지 알고 싶어요.",
+          "meaning": "I want to know where the artist got inspiration.",
+          "explanation": "The question ending -는지 makes an embedded question; the past form 얻었는지 asks about an earlier source of inspiration."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Browsing market stalls",
+          "text": "At clothing stalls, it is polite to ask before trying on an item such as a scarf. 한번 둘러 봐도 돼요? asks whether you may try wrapping it around yourself."
+        },
+        {
+          "title": "Viewing artwork",
+          "text": "Many Korean galleries label works with the artist, title, medium and date. Check the venue's rules before taking pictures, as restrictions differ by exhibition."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20261231-1",
+          "title": "Buying slippers at an open-air market",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Unsa nga size imong gipangita?",
+              "en": "What size are you looking for?",
+              "task": "Say you need size nine.",
+              "answer": "Size nine akong gipangita.",
+              "meaning": "I'm looking for size nine.",
+              "reading": "size nine a-kong gi-pang-i-ta."
+            },
+            {
+              "text": "Naa mi'y itom ug puti. Ganahan ka mosukod?",
+              "en": "We have black and white. Would you like to try them on?",
+              "task": "Say yes and ask if you can try on the black ones.",
+              "answer": "Oo, pwede nakong sukdon ang itom?",
+              "meaning": "Yes, may I try on the black ones?",
+              "reading": "o-o, pwe-de na-kong suk-don ang i-tom?"
+            },
+            {
+              "text": "Okay ra ang size?",
+              "en": "Is the size okay?",
+              "task": "Say they're too tight and ask for a bigger pair.",
+              "answer": "Huot ra kaayo. Naa moy mas dako?",
+              "meaning": "They're too tight. Do you have a bigger pair?",
+              "reading": "hu-ot ra ka-a-yo. na-a moy mas da-ko?"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261231-2",
+          "title": "Asking about a road closure",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Sirado ang dalan sa unahan.",
+              "en": "The road up ahead is closed.",
+              "task": "Ask why the road is closed.",
+              "answer": "Nganong sirado man ang dalan?",
+              "meaning": "Why is the road closed?",
+              "reading": "nga-nong si-ra-do man ang da-lan?"
+            },
+            {
+              "text": "Giayo pa ang dalan. Dili pa makaagi ang mga sakyanan.",
+              "en": "The road is still being repaired. Vehicles can't pass through yet.",
+              "task": "Ask whether there is another way to the market.",
+              "answer": "Naa bay laing agianan paingon sa merkado?",
+              "meaning": "Is there another route to the market?",
+              "reading": "na-a bay la-ing a-gi-a-nan pa-i-ngon sa mer-ka-do?"
+            },
+            {
+              "text": "Naa. Likô sa sunod nga eskina, unya diretso lang.",
+              "en": "Yes. Turn at the next corner and then go straight.",
+              "task": "Ask if it's only a ten-minute walk to the market.",
+              "answer": "Mga napulo ra ba ka minutos ang lakaw paingon didto?",
+              "meaning": "Is it only about a ten-minute walk there?",
+              "reading": "mga na-pu-lo ra ba ka mi-nu-tos ang la-kaw pa-i-ngon did-to?"
+            }
+          ]
+        },
+        {
+          "id": "ceb-20261231-3",
+          "title": "Returning borrowed camping equipment",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Kumusta ang tolda nga imong gihulam?",
+              "en": "How was the tent you borrowed?",
+              "task": "Say it was useful during the camping trip.",
+              "answer": "Mapuslanon kaayo ang tolda sa among camping.",
+              "meaning": "The tent was very useful on our camping trip.",
+              "reading": "ma-pus-la-non ka-a-yo ang tol-da sa a-mong camping."
+            },
+            {
+              "text": "Kompleto pa ba ang mga piraso?",
+              "en": "Are all the pieces still there?",
+              "task": "Say yes, and that you have already cleaned them.",
+              "answer": "Oo, gilimpyohan na pud nako ang tanan.",
+              "meaning": "Yes, and I've already cleaned everything too.",
+              "reading": "o-o, gi-lim-pyo-han na pud na-ko ang ta-nan."
+            },
+            {
+              "text": "Salamat. Pwede ra nimo ibilin diri sa pultahan.",
+              "en": "Thanks. You can just leave it here by the door.",
+              "task": "Thank them for lending it to you and say you'll return their bag too.",
+              "answer": "Salamat sa pagpahulam. Iuli pud nako ang imong bag.",
+              "meaning": "Thanks for lending it to me. I'll return your bag too.",
+              "reading": "sa-la-mat sa pag-pa-hu-lam. i-u-li pud na-ko ang i-mong bag."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "tsinelas",
+          "m": "slippers / flip-flops",
+          "r": "tsi-ne-las",
+          "w": "casual footwear"
+        },
+        {
+          "x": "itom",
+          "m": "black",
+          "r": "i-tom",
+          "w": "describing colors"
+        },
+        {
+          "x": "sukdon",
+          "m": "to try on or measure",
+          "r": "suk-don",
+          "w": "checking clothing or footwear size; object-focused form"
+        },
+        {
+          "x": "huot",
+          "m": "tight / cramped",
+          "r": "hu-ot",
+          "w": "clothing, shoes and narrow spaces"
+        },
+        {
+          "x": "agianan",
+          "m": "route / passageway",
+          "r": "a-gi-a-nan",
+          "w": "directions and routes"
+        },
+        {
+          "x": "eskina",
+          "m": "street corner",
+          "r": "es-ki-na",
+          "w": "giving directions"
+        },
+        {
+          "x": "sakyanan",
+          "m": "vehicle",
+          "r": "sak-ya-nan",
+          "w": "road traffic and transportation"
+        },
+        {
+          "x": "tolda",
+          "m": "tent / canopy",
+          "r": "tol-da",
+          "w": "camping or temporary shelters"
+        },
+        {
+          "x": "mapuslanon",
+          "m": "useful",
+          "r": "ma-pus-la-non",
+          "w": "describing something helpful"
+        },
+        {
+          "x": "iuli",
+          "m": "to return something",
+          "r": "i-u-li",
+          "w": "returning borrowed property"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Samoka!",
+          "m": "How annoying!",
+          "r": "sa-mo-ka",
+          "w": "Cebuano exclamation from samok (annoyance); can be playful among friends but harsh if directed at someone.",
+          "g": "Informal"
+        },
+        {
+          "x": "Pataka lang!",
+          "m": "You're just making things up! / That's careless!",
+          "r": "pa-ta-ka lang",
+          "w": "Cebuano expression criticizing careless talk or action; can sound confrontational.",
+          "g": "Informal"
+        },
+        {
+          "x": "Choya!",
+          "m": "That's cool!",
+          "r": "cho-ya",
+          "w": "A casual compliment from choy, used in some Cebuano-speaking communities for a stylish or impressive person or thing.",
+          "g": "Informal"
+        },
+        {
+          "x": "Migo",
+          "m": "buddy / male friend",
+          "r": "mi-go",
+          "w": "Colloquial shortening of amigo, used among familiar people in Cebuano-speaking areas.",
+          "g": "Casual"
+        },
+        {
+          "x": "Trip ra",
+          "m": "just for fun / just messing around",
+          "r": "trip ra",
+          "w": "Colloquial Filipino-English code-switching with Cebuano ra (just); can explain a joke or spontaneous activity.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Object-focused infinitive after pwede",
+          "prompt": "Ask: May I try on the black ones?",
+          "answer": "Pwede nakong sukdon ang itom?",
+          "meaning": "May I try on the black ones?",
+          "explanation": "Pwede expresses permission or possibility. Nakong identifies the actor and links to the object-focused sukdon, while ang itom marks what is being tried on."
+        },
+        {
+          "title": "Comparing with mas",
+          "prompt": "Ask: Do you have a bigger one?",
+          "answer": "Naa moy mas dako?",
+          "meaning": "Do you have a bigger one?",
+          "explanation": "Mas comes before an adjective to make a comparison, as in mas dako (bigger). Naa moy is a colloquial form of naa mo'y, meaning 'do you have' in this question."
+        },
+        {
+          "title": "Returning something with i-",
+          "prompt": "Say: I'll return your bag.",
+          "answer": "Iuli nako ang imong bag.",
+          "meaning": "I'll return your bag.",
+          "explanation": "Iuli is an object-focused form of uli meaning to return something; nako marks the actor and ang imong bag marks the item being returned."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Tsinelas at home",
+          "text": "Many households in the Philippines leave outdoor footwear at the entrance or change into indoor slippers. Follow the host's lead rather than assuming one fixed rule."
+        },
+        {
+          "title": "Giving directions with landmarks",
+          "text": "Cebuano directions often include landmarks such as a sari-sari store, church or barangay hall. Asking Asa dapit? (Whereabouts?) can help you identify the exact place."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20261231-1",
+          "title": "Picking up a framed print",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "¿Viene a recoger un cuadro?",
+              "en": "Are you here to pick up a framed picture?",
+              "task": "Say you came for a photograph you had framed.",
+              "answer": "Sí, vengo a recoger una foto que mandé enmarcar.",
+              "meaning": "Yes, I'm here to pick up a photo I had framed.",
+              "reading": "see, BEN-go a re-ko-HER OO-na FO-to ke man-DE en-mar-KAR."
+            },
+            {
+              "text": "Aquí la tiene. ¿Le gusta cómo quedó?",
+              "en": "Here it is. Do you like how it turned out?",
+              "task": "Say yes, the wooden frame looks great.",
+              "answer": "Sí, el marco de madera queda genial.",
+              "meaning": "Yes, the wooden frame looks great.",
+              "reading": "see, el MAR-ko de ma-DE-ra KE-da he-NYAL."
+            },
+            {
+              "text": "¿Quiere que se la envuelva?",
+              "en": "Would you like me to wrap it for you?",
+              "task": "Say yes, because it's a gift.",
+              "answer": "Sí, por favor. Es un regalo.",
+              "meaning": "Yes, please. It's a gift.",
+              "reading": "see, por fa-BOR. es oon re-GA-lo."
+            }
+          ]
+        },
+        {
+          "id": "es-20261231-2",
+          "title": "Checking on a neighbor during a power outage",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "¿A ti también se te ha ido la luz?",
+              "en": "Has your power gone out too?",
+              "task": "Say yes, about twenty minutes ago.",
+              "answer": "Sí, hace unos veinte minutos.",
+              "meaning": "Yes, about twenty minutes ago.",
+              "reading": "see, A-se OO-nos BEYN-te mee-NOO-tos."
+            },
+            {
+              "text": "Parece que todo el edificio está sin electricidad.",
+              "en": "It looks like the whole building is without electricity.",
+              "task": "Say you'll check whether the utility company has posted a notice.",
+              "answer": "Voy a mirar si la compañía eléctrica ha publicado algún aviso.",
+              "meaning": "I'll check whether the electric company has posted a notice.",
+              "reading": "boy a mee-RAR see la kom-pa-NYEE-a e-LEK-tree-ka a poo-blee-KA-do al-GOON a-BEE-so."
+            },
+            {
+              "text": "Tengo una linterna de sobra si necesitas una.",
+              "en": "I have a spare flashlight if you need one.",
+              "task": "Thank your neighbor and say you already have one.",
+              "answer": "Muchas gracias, pero ya tengo una.",
+              "meaning": "Thank you very much, but I already have one.",
+              "reading": "MOO-chas GRA-syas, PE-ro ya TEN-go OO-na."
+            }
+          ]
+        },
+        {
+          "id": "es-20261231-3",
+          "title": "Planning a New Year's Eve countdown",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "¿Dónde te gustaría pasar la Nochevieja este año?",
+              "en": "Where would you like to spend New Year's Eve this year?",
+              "task": "Suggest celebrating at home so that you can all talk without shouting.",
+              "answer": "Propongo celebrarla en casa para poder hablar sin gritar.",
+              "meaning": "I suggest celebrating it at home so we can talk without shouting.",
+              "reading": "pro-PON-go se-le-BRAR-la en KA-sa PA-ra po-DER a-BLAR seen gree-TAR."
+            },
+            {
+              "text": "¿Y qué hacemos cuando den las doce?",
+              "en": "And what should we do when the clock strikes twelve?",
+              "task": "Suggest preparing twelve grapes for each person in advance.",
+              "answer": "Preparemos doce uvas por persona con antelación.",
+              "meaning": "Let's prepare twelve grapes per person in advance.",
+              "reading": "pre-pa-RE-mos DO-se OO-bas por per-SO-na kon an-te-la-SYON."
+            },
+            {
+              "text": "¿Te encargas tú de poner la cuenta atrás?",
+              "en": "Will you take care of putting on the countdown?",
+              "task": "Agree, and suggest checking that the clocks match beforehand.",
+              "answer": "Claro, pero comprobemos antes que los relojes estén sincronizados.",
+              "meaning": "Of course, but let's check beforehand that the clocks are synchronized.",
+              "reading": "KLA-ro, PE-ro kom-pro-BE-mos AN-tes ke los re-LO-hes es-TEN seen-kro-nee-SA-dos."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "el marco",
+          "m": "frame",
+          "r": "MAR-ko",
+          "w": "framing photographs and artwork"
+        },
+        {
+          "x": "enmarcar",
+          "m": "to frame",
+          "r": "en-mar-KAR",
+          "w": "framing images or documents"
+        },
+        {
+          "x": "envolver",
+          "m": "to wrap",
+          "r": "en-bol-BER",
+          "w": "gifts and packaging"
+        },
+        {
+          "x": "la linterna",
+          "m": "flashlight / torch",
+          "r": "leen-TER-na",
+          "w": "portable lighting"
+        },
+        {
+          "x": "el corte de luz",
+          "m": "power outage",
+          "r": "KOR-te de loos",
+          "w": "electricity interruptions"
+        },
+        {
+          "x": "de sobra",
+          "m": "extra / to spare",
+          "r": "de SO-bra",
+          "w": "having more than needed"
+        },
+        {
+          "x": "el aviso",
+          "m": "notice / alert",
+          "r": "a-BEE-so",
+          "w": "announcements and updates"
+        },
+        {
+          "x": "la Nochevieja",
+          "m": "New Year's Eve",
+          "r": "no-che-BYE-ha",
+          "w": "particularly common in Spain; some regions say víspera de Año Nuevo"
+        },
+        {
+          "x": "la cuenta atrás",
+          "m": "countdown",
+          "r": "KWEN-ta a-TRAS",
+          "w": "commonly heard in Spain; cuenta regresiva is also common in Latin America"
+        },
+        {
+          "x": "con antelación",
+          "m": "in advance",
+          "r": "kon an-te-la-SYON",
+          "w": "preparations and planning"
+        }
+      ],
+      "slang": [
+        {
+          "x": "¡Qué pasada!",
+          "m": "That's amazing! / unbelievable!",
+          "r": "ke pa-SA-da",
+          "w": "Especially common in Spain; can express admiration or shock, depending on tone.",
+          "g": "Informal"
+        },
+        {
+          "x": "¿Qué lo que?",
+          "m": "What's up?",
+          "r": "ke lo ke",
+          "w": "Dominican Republic colloquial greeting, often abbreviated klk in texts; not suitable for formal introductions.",
+          "g": "Very informal"
+        },
+        {
+          "x": "De chill",
+          "m": "relaxing / taking it easy",
+          "r": "de cheel",
+          "w": "English borrowing in contemporary youth speech, particularly in Spain; used for low-pressure plans.",
+          "g": "Informal"
+        },
+        {
+          "x": "¡Qué bárbaro!",
+          "m": "Wow! / incredible!",
+          "r": "ke BAR-ba-ro",
+          "w": "Common in several Latin American countries, including Argentina and Mexico; tone can convey admiration or reproach.",
+          "g": "Casual"
+        },
+        {
+          "x": "Estar al pie del cañón",
+          "m": "to keep showing up / stay on the job",
+          "r": "es-TAR al PYE del ka-NYON",
+          "w": "Widely understood idiom for remaining committed to a demanding responsibility.",
+          "g": "Casual"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Causing a service with mandar + infinitive",
+          "prompt": "Say: I had the photograph framed.",
+          "answer": "Mandé enmarcar la foto.",
+          "meaning": "I had the photograph framed.",
+          "explanation": "Mandar followed by an infinitive can describe arranging for someone else to perform a service; the preterite mandé places the action in the past."
+        },
+        {
+          "title": "An unplanned event with se me",
+          "prompt": "Say: My power went out.",
+          "answer": "Se me fue la luz.",
+          "meaning": "My power went out.",
+          "explanation": "Se fue describes the power going out, while me identifies the affected person. The verb agrees with la luz, not the person affected."
+        },
+        {
+          "title": "Future time clauses with cuando + subjunctive",
+          "prompt": "Say: We'll eat the grapes when the clock strikes twelve.",
+          "answer": "Comeremos las uvas cuando den las doce.",
+          "meaning": "We'll eat the grapes when the clock strikes twelve.",
+          "explanation": "When a cuando clause refers to a future event not yet realized, use the subjunctive: den is the present subjunctive form of dar."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Twelve grapes at midnight",
+          "text": "In Spain, eating one grape for each of the twelve midnight clock chimes on New Year's Eve is a familiar tradition. Similar customs exist in parts of Latin America."
+        },
+        {
+          "title": "Handling outages in conversation",
+          "text": "Se ha ido la luz and se fue la luz are common ways to report a power outage; corte de luz and apagón are also widely understood. Usage varies by region."
+        }
+      ]
+    }
+  }
+}
