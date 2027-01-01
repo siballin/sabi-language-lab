@@ -1,0 +1,922 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "languages": {
+    "ja": {
+      "conversations": [
+        {
+          "id": "ja-20270101-1",
+          "title": "Making a first shrine visit of the year",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "明けましておめでとうございます。",
+              "en": "Happy New Year.",
+              "task": "Return the greeting politely.",
+              "answer": "明けましておめでとうございます。",
+              "meaning": "Happy New Year.",
+              "reading": "Akemashite omedetō gozaimasu."
+            },
+            {
+              "text": "これから初詣に行きますか。",
+              "en": "Are you going on your first shrine visit of the year now?",
+              "task": "Say yes, you're planning to go to a nearby shrine.",
+              "answer": "はい、近くの神社に行く予定です。",
+              "meaning": "Yes, I'm planning to go to a nearby shrine.",
+              "reading": "Hai, chikaku no jinja ni iku yotei desu."
+            },
+            {
+              "text": "おみくじも引きますか。",
+              "en": "Will you also draw a fortune slip?",
+              "task": "Say you would like to try drawing one.",
+              "answer": "はい、引いてみたいです。",
+              "meaning": "Yes, I'd like to try drawing one.",
+              "reading": "Hai, hiite mitai desu."
+            }
+          ]
+        },
+        {
+          "id": "ja-20270101-2",
+          "title": "Asking about a broken charger at an electronics shop",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "どうされましたか。",
+              "en": "How can I help you?",
+              "task": "Explain that the charging cable you bought yesterday does not work.",
+              "answer": "昨日買った充電ケーブルが使えません。",
+              "meaning": "The charging cable I bought yesterday doesn't work.",
+              "reading": "Kinō katta jūden kēburu ga tsukaemasen."
+            },
+            {
+              "text": "レシートはお持ちですか。",
+              "en": "Do you have the receipt with you?",
+              "task": "Say yes, and hand it over.",
+              "answer": "はい、こちらです。",
+              "meaning": "Yes, here it is.",
+              "reading": "Hai, kochira desu."
+            },
+            {
+              "text": "同じ商品と交換しましょうか。",
+              "en": "Shall we exchange it for the same product?",
+              "task": "Accept and ask if you can check that it works here.",
+              "answer": "お願いします。ここで動作確認はできますか。",
+              "meaning": "Please do. Can I check that it works here?",
+              "reading": "Onegai shimasu. Koko de dōsa kakunin wa dekimasu ka."
+            }
+          ]
+        },
+        {
+          "id": "ja-20270101-3",
+          "title": "Requesting a later start at work",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "来週の勤務時間について何かご相談ですか。",
+              "en": "Did you want to discuss next week's working hours?",
+              "task": "Explain politely that you have an appointment in the morning on Tuesday.",
+              "answer": "火曜日の午前中に用事がありまして。",
+              "meaning": "I have something I need to take care of on Tuesday morning.",
+              "reading": "Kayōbi no gozenchū ni yōji ga arimashite."
+            },
+            {
+              "text": "何時頃なら出勤できそうですか。",
+              "en": "About what time do you think you can come in?",
+              "task": "Say you think you can come in by noon.",
+              "answer": "正午までには出勤できると思います。",
+              "meaning": "I think I can come in by noon.",
+              "reading": "Shōgo made ni wa shukkin dekiru to omoimasu."
+            },
+            {
+              "text": "では、その分、退勤時間を遅らせる形でどうですか。",
+              "en": "Then how about shifting your finishing time later by the same amount?",
+              "task": "Agree and say you will let the team know beforehand.",
+              "answer": "承知しました。事前にチームに共有しておきます。",
+              "meaning": "Understood. I'll let the team know beforehand.",
+              "reading": "Shōchi shimashita. Jizen ni chīmu ni kyōyū shite okimasu."
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "初詣",
+          "m": "first shrine or temple visit of the year",
+          "r": "hatsumōde",
+          "w": "New Year customs"
+        },
+        {
+          "x": "神社",
+          "m": "Shinto shrine",
+          "r": "jinja",
+          "w": "visiting a shrine"
+        },
+        {
+          "x": "おみくじ",
+          "m": "paper fortune slip",
+          "r": "omikuji",
+          "w": "shrines and temples"
+        },
+        {
+          "x": "充電",
+          "m": "charging a battery",
+          "r": "jūden",
+          "w": "electronics"
+        },
+        {
+          "x": "交換",
+          "m": "exchange / replacement",
+          "r": "kōkan",
+          "w": "retail and equipment"
+        },
+        {
+          "x": "動作確認",
+          "m": "checking that something operates",
+          "r": "dōsa kakunin",
+          "w": "testing electronics"
+        },
+        {
+          "x": "勤務時間",
+          "m": "working hours",
+          "r": "kinmu jikan",
+          "w": "work schedules"
+        },
+        {
+          "x": "出勤",
+          "m": "going to work / reporting for work",
+          "r": "shukkin",
+          "w": "work"
+        },
+        {
+          "x": "退勤",
+          "m": "leaving work",
+          "r": "taikin",
+          "w": "work"
+        },
+        {
+          "x": "事前に",
+          "m": "in advance",
+          "r": "jizen ni",
+          "w": "planning and preparation"
+        }
+      ],
+      "slang": [
+        {
+          "x": "ホッとした",
+          "m": "What a relief!",
+          "r": "hotto shita",
+          "w": "Everyday reaction to something turning out okay.",
+          "g": "Conversational"
+        },
+        {
+          "x": "ぼーっとする",
+          "m": "to zone out / stare blankly",
+          "r": "bōtto suru",
+          "w": "Friends talking about being tired, distracted or simply doing nothing.",
+          "g": "Conversational"
+        },
+        {
+          "x": "あるある",
+          "m": "That happens all the time!",
+          "r": "aru aru",
+          "w": "Common reaction when someone describes a relatable situation.",
+          "g": "Informal"
+        },
+        {
+          "x": "それはそれで",
+          "m": "That's fine in its own way / that has its own merits",
+          "r": "sore wa sore de",
+          "w": "Acknowledges another option, often with a mild concession.",
+          "g": "Conversational"
+        },
+        {
+          "x": "寝正月",
+          "m": "spending New Year resting at home",
+          "r": "neshōgatsu",
+          "w": "Lighthearted description of a quiet New Year holiday rather than going out.",
+          "g": "Conversational"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Expectation with ～はず",
+          "prompt": "Say: It should arrive tomorrow (based on the delivery notice).",
+          "answer": "明日届くはずです。",
+          "meaning": "It should arrive tomorrow.",
+          "explanation": "Plain-form verb + はず expresses an expectation supported by some information or reasoning, not an obligation."
+        },
+        {
+          "title": "An established arrangement with ～ことになっている",
+          "prompt": "Say: The shop is scheduled to open at ten.",
+          "answer": "店は十時に開くことになっています。",
+          "meaning": "The shop is scheduled to open at ten.",
+          "explanation": "Plain form + ことになっている describes an established arrangement, schedule or rule, rather than a decision made on the spot."
+        },
+        {
+          "title": "Reason or background with ～まして",
+          "prompt": "Politely begin explaining: I have an appointment tomorrow morning.",
+          "answer": "明日の午前中に予定がありまして。",
+          "meaning": "I have an appointment tomorrow morning, you see.",
+          "explanation": "ありまして links background to what follows; ending there can gently invite the listener to respond."
+        }
+      ],
+      "culture": [
+        {
+          "title": "First visits of the year",
+          "text": "Many people visit a shrine or Buddhist temple for hatsumōde around New Year. Practices vary by site; follow posted guidance, especially when lining up or offering prayers."
+        },
+        {
+          "title": "New Year's opening hours",
+          "text": "Some Japanese businesses close or shorten their hours around January 1, while others run holiday sales. Check the particular store or facility before heading out."
+        }
+      ]
+    },
+    "ko": {
+      "conversations": [
+        {
+          "id": "ko-20270101-1",
+          "title": "Sharing New Year's rice cake soup",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "새해 복 많이 받으세요!",
+              "en": "Happy New Year!",
+              "task": "Return the greeting politely.",
+              "answer": "새해 복 많이 받으세요!",
+              "meaning": "Happy New Year!",
+              "reading": "Saehae bok mani badeuseyo!"
+            },
+            {
+              "text": "떡국 드실래요?",
+              "en": "Would you like some rice cake soup?",
+              "task": "Say yes, please give you a little.",
+              "answer": "네, 조금만 주세요.",
+              "meaning": "Yes, just a little, please.",
+              "reading": "Ne, jogeumman juseyo."
+            },
+            {
+              "text": "간은 괜찮아요?",
+              "en": "Is the seasoning okay?",
+              "task": "Say it's just right and delicious.",
+              "answer": "네, 간이 딱 맞아요. 맛있어요.",
+              "meaning": "Yes, it's seasoned just right. It's delicious.",
+              "reading": "Ne, gani ttak majayo. Masisseoyo."
+            }
+          ]
+        },
+        {
+          "id": "ko-20270101-2",
+          "title": "Sending a letter from a post office",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "무엇을 보내실 건가요?",
+              "en": "What are you sending?",
+              "task": "Say you'd like to send a letter overseas.",
+              "answer": "해외로 편지를 보내려고요.",
+              "meaning": "I'd like to send a letter overseas.",
+              "reading": "Haeoero pyeonjireul bonaeryeogoyo."
+            },
+            {
+              "text": "일반 우편으로 보내시겠어요, 등기로 보내시겠어요?",
+              "en": "Would you like to send it by ordinary or registered mail?",
+              "task": "Choose registered mail and ask how much it costs.",
+              "answer": "등기로 보낼게요. 요금이 얼마예요?",
+              "meaning": "I'll send it by registered mail. How much does it cost?",
+              "reading": "Deunggiro bonaelgeyo. Yogumi eolmayeyo?"
+            },
+            {
+              "text": "접수증을 드릴게요. 잘 보관해 주세요.",
+              "en": "I'll give you a mailing receipt. Please keep it somewhere safe.",
+              "task": "Thank them and ask if you can track the letter online.",
+              "answer": "감사합니다. 인터넷으로 배송 조회도 할 수 있어요?",
+              "meaning": "Thank you. Can I also track the delivery online?",
+              "reading": "Gamsahamnida. Inteoneteuro baesong johoedo hal su isseoyo?"
+            }
+          ]
+        },
+        {
+          "id": "ko-20270101-3",
+          "title": "Trying a beginner dance class",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "춤을 배워 보신 적 있어요?",
+              "en": "Have you ever tried learning dance?",
+              "task": "Say this is your first time.",
+              "answer": "아니요, 오늘이 처음이에요.",
+              "meaning": "No, today is my first time.",
+              "reading": "Aniyo, oneuri cheoeumieyo."
+            },
+            {
+              "text": "처음에는 동작을 천천히 따라 하시면 돼요.",
+              "en": "At first, just follow the movements slowly.",
+              "task": "Ask if it's okay to stand in the back.",
+              "answer": "뒤쪽에 서도 될까요?",
+              "meaning": "Would it be okay to stand in the back?",
+              "reading": "Dwijjoge seodo doelkkayo?"
+            },
+            {
+              "text": "네, 그럼 음악 없이 한 번 해 볼게요.",
+              "en": "Yes, then let's try it once without music.",
+              "task": "Ask if you can practice the last movement once more afterward.",
+              "answer": "끝나고 마지막 동작을 한 번 더 연습해도 될까요?",
+              "meaning": "Afterward, may I practice the last movement one more time?",
+              "reading": "Kkeunnago majimak dongjageul han beon deo yeonseuphaedo doelkkayo?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "떡국",
+          "m": "rice cake soup",
+          "r": "tteokguk",
+          "w": "New Year's meal"
+        },
+        {
+          "x": "간",
+          "m": "seasoning / saltiness",
+          "r": "gan",
+          "w": "tasting food"
+        },
+        {
+          "x": "해외",
+          "m": "overseas",
+          "r": "haeoe",
+          "w": "international services"
+        },
+        {
+          "x": "편지",
+          "m": "letter",
+          "r": "pyeonji",
+          "w": "correspondence"
+        },
+        {
+          "x": "등기",
+          "m": "registered mail",
+          "r": "deunggi",
+          "w": "postal services"
+        },
+        {
+          "x": "요금",
+          "m": "fee / charge",
+          "r": "yogeum",
+          "w": "services and transportation"
+        },
+        {
+          "x": "접수증",
+          "m": "receipt acknowledging submission",
+          "r": "jeopsujeung",
+          "w": "post offices and service desks"
+        },
+        {
+          "x": "배송 조회",
+          "m": "shipment tracking",
+          "r": "baesong johoe",
+          "w": "mail and parcels"
+        },
+        {
+          "x": "동작",
+          "m": "motion / movement",
+          "r": "dongjak",
+          "w": "dance and exercise"
+        },
+        {
+          "x": "박자",
+          "m": "beat / rhythm",
+          "r": "bakja",
+          "w": "music and dance"
+        }
+      ],
+      "slang": [
+        {
+          "x": "몸치",
+          "m": "someone who struggles with dance or physical coordination",
+          "r": "momchi",
+          "w": "Often used jokingly about oneself; can sound unkind when labeling others.",
+          "g": "Informal"
+        },
+        {
+          "x": "깜빡했어",
+          "m": "It slipped my mind",
+          "r": "kkamppakaesseo",
+          "w": "Telling a close friend that you forgot something; add 요 in polite company.",
+          "g": "Casual speech"
+        },
+        {
+          "x": "손절",
+          "m": "cutting ties with someone",
+          "r": "sonjeol",
+          "w": "Originally associated with cutting financial losses; slang about ending a relationship or contact.",
+          "g": "Informal"
+        },
+        {
+          "x": "복붙",
+          "m": "copy and paste",
+          "r": "bokbut",
+          "w": "Online shorthand for 복사해서 붙여넣기 (copying and pasting).",
+          "g": "Informal tech slang"
+        },
+        {
+          "x": "빡세다",
+          "m": "to be tough / grueling",
+          "r": "ppakseda",
+          "w": "Describing a demanding schedule or workout; can sound rough, so avoid formal settings.",
+          "g": "Very informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Experience with -아/어 본 적이 있다",
+          "prompt": "Say: I've tried making rice cake soup before.",
+          "answer": "떡국을 만들어 본 적이 있어요.",
+          "meaning": "I've tried making rice cake soup before.",
+          "explanation": "Attach -아/어 본 적이 있다 to a verb to describe having had the experience of doing it."
+        },
+        {
+          "title": "Intention with -(으)려고요",
+          "prompt": "Say: I'm planning to mail a letter.",
+          "answer": "편지를 보내려고요.",
+          "meaning": "I'm planning to mail a letter.",
+          "explanation": "Attach -려고요 to a vowel-ending or ㄹ-ending verb stem and -으려고요 after most other consonants to express intention politely in conversation."
+        },
+        {
+          "title": "Doing something without a noun with 없이",
+          "prompt": "Say: Let's practice without music.",
+          "answer": "음악 없이 연습해요.",
+          "meaning": "Let's practice without music.",
+          "explanation": "없이 follows a noun to indicate the absence of that thing while an action takes place."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Rice cake soup at New Year",
+          "text": "Tteokguk is associated with Korean New Year traditions, especially Seollal, and some families also eat it on January 1. The soup has a traditional symbolic association with growing a year older."
+        },
+        {
+          "title": "Classroom address",
+          "text": "In many Korean classes, students address the instructor as 선생님 (seonsaengnim). It is a respectful title rather than a personal name."
+        }
+      ]
+    },
+    "ceb": {
+      "conversations": [
+        {
+          "id": "ceb-20270101-1",
+          "title": "Sharing food with a neighbor on New Year's Day",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "Malipayong Bag-ong Tuig!",
+              "en": "Happy New Year!",
+              "task": "Return the greeting.",
+              "answer": "Malipayong Bag-ong Tuig pud!",
+              "meaning": "Happy New Year to you too!",
+              "reading": "Ma-li-pa-yong bag-ong tu-ig pud!"
+            },
+            {
+              "text": "Naa pa bay humba gikan kagabii?",
+              "en": "Is there any humba left from last night?",
+              "task": "Say yes, there is still plenty.",
+              "answer": "Oo, daghan pa.",
+              "meaning": "Yes, there's still plenty.",
+              "reading": "O-o, dag-han pa."
+            },
+            {
+              "text": "Dad-i ug gamay ang atong silingan, ha?",
+              "en": "Take some over to our neighbor, okay?",
+              "task": "Agree and say you will put some in a container.",
+              "answer": "Sige, butangan nako ug gamay ang sudlanan.",
+              "meaning": "Okay, I'll put a little in the container.",
+              "reading": "Si-ge, bu-ta-ngan na-ko ug ga-may ang sud-la-nan."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20270101-2",
+          "title": "Explaining your haircut to a barber",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsa nga tupi ang imong gusto?",
+              "en": "What kind of haircut would you like?",
+              "task": "Ask for just a little off the sides.",
+              "answer": "Gamay ra sa kilid, palihog.",
+              "meaning": "Just take a little off the sides, please.",
+              "reading": "Ga-may ra sa ki-lid, pa-li-hog."
+            },
+            {
+              "text": "Apilon nato ang ibabaw?",
+              "en": "Shall we include the top?",
+              "task": "Ask them not to touch the top.",
+              "answer": "Ayaw lang hilabti ang ibabaw.",
+              "meaning": "Please leave the top alone.",
+              "reading": "A-yaw lang hi-lab-ti ang i-ba-baw."
+            },
+            {
+              "text": "Tan-awa daw sa samin. Okay ra?",
+              "en": "Have a look in the mirror. Is it okay?",
+              "task": "Confirm that's exactly what you wanted and thank them.",
+              "answer": "Oo, mao gyud na akong gusto. Salamat.",
+              "meaning": "Yes, that's exactly what I wanted. Thank you.",
+              "reading": "O-o, ma-o gyud na a-kong gus-to. Sa-la-mat."
+            }
+          ]
+        },
+        {
+          "id": "ceb-20270101-3",
+          "title": "Choosing an extension cord at a hardware store",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Unsa imong gipangita?",
+              "en": "What are you looking for?",
+              "task": "Say you are looking for an extension cord.",
+              "answer": "Nangita ko og extension cord.",
+              "meaning": "I'm looking for an extension cord.",
+              "reading": "Na-ngi-ta ko og extension cord."
+            },
+            {
+              "text": "Unsa ka taas ang kinahanglan nimo?",
+              "en": "How long does it need to be?",
+              "task": "Say ideally three meters.",
+              "answer": "Tulo ka metro unta.",
+              "meaning": "Three meters, ideally.",
+              "reading": "Tu-lo ka me-tro un-ta."
+            },
+            {
+              "text": "Kani, naa niy tulo ka saksakanan.",
+              "en": "This one has three outlets.",
+              "task": "Ask whether it can be tested here.",
+              "answer": "Pwede ni sulayan dinhi?",
+              "meaning": "Can we test this here?",
+              "reading": "Pwe-de ni su-la-yan din-hi?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "bag-ong tuig",
+          "m": "new year",
+          "r": "bag-ong tu-ig",
+          "w": "seasonal greetings"
+        },
+        {
+          "x": "humba",
+          "m": "a Filipino braised pork dish",
+          "r": "hum-ba",
+          "w": "Visayan meals"
+        },
+        {
+          "x": "kagabii",
+          "m": "last night",
+          "r": "ka-ga-bi-i",
+          "w": "talking about the past"
+        },
+        {
+          "x": "silingan",
+          "m": "neighbor",
+          "r": "si-li-ngan",
+          "w": "community"
+        },
+        {
+          "x": "sudlanan",
+          "m": "container / receptacle",
+          "r": "sud-la-nan",
+          "w": "storing and sharing things"
+        },
+        {
+          "x": "tupi",
+          "m": "haircut / cutting hair",
+          "r": "tu-pi",
+          "w": "barbershops"
+        },
+        {
+          "x": "kilid",
+          "m": "side",
+          "r": "ki-lid",
+          "w": "positions and directions"
+        },
+        {
+          "x": "ibabaw",
+          "m": "top / above",
+          "r": "i-ba-baw",
+          "w": "positions"
+        },
+        {
+          "x": "samin",
+          "m": "mirror",
+          "r": "sa-min",
+          "w": "barbershops and home"
+        },
+        {
+          "x": "saksakanan",
+          "m": "socket / outlet",
+          "r": "sak-sa-ka-nan",
+          "w": "household electricity"
+        }
+      ],
+      "slang": [
+        {
+          "x": "Aguy!",
+          "m": "Ouch! / Oh dear!",
+          "r": "a-guy",
+          "w": "A spontaneous reaction to pain or an upsetting or awkward situation in Cebuano speech.",
+          "g": "Casual"
+        },
+        {
+          "x": "Bantog ra!",
+          "m": "No wonder! / That explains it!",
+          "r": "ban-tog ra",
+          "w": "Realizing why something happened; also heard as bantog ra diay.",
+          "g": "Conversational"
+        },
+        {
+          "x": "Kumbati!",
+          "m": "Keep it up! / Let's go!",
+          "r": "kum-ba-ti",
+          "w": "Encouragement in sports or when tackling a challenge.",
+          "g": "Informal"
+        },
+        {
+          "x": "Saba diha!",
+          "m": "Be quiet over there!",
+          "r": "sa-ba di-ha",
+          "w": "Sometimes teasing among close friends; can sound harsh in other contexts.",
+          "g": "Very casual / potentially rude"
+        },
+        {
+          "x": "Chill lang",
+          "m": "Just relax / take it easy",
+          "r": "chill lang",
+          "w": "English-Cebuano code-switching in relaxed conversations; not for every formal setting.",
+          "g": "Informal"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Receiving or affected place with -an",
+          "prompt": "Say: I'll put water in the container.",
+          "answer": "Butangan nako ug tubig ang sudlanan.",
+          "meaning": "I'll put water in the container.",
+          "explanation": "With butang (put), the -an form butangan makes the receiving location the focused entity; nako marks the actor."
+        },
+        {
+          "title": "Looking for something with nangita",
+          "prompt": "Say: I'm looking for a mirror.",
+          "answer": "Nangita ko og samin.",
+          "meaning": "I'm looking for a mirror.",
+          "explanation": "Nangita is a commonly used actor-focused form of pangita (look for). Ko identifies the actor, and og introduces what is being sought."
+        },
+        {
+          "title": "Describing the size or extent with unsa ka",
+          "prompt": "Ask: How long is the rope?",
+          "answer": "Unsa ka taas ang pisi?",
+          "meaning": "How long is the rope?",
+          "explanation": "Unsa ka before a descriptive word asks about degree or extent; taas means long or tall, depending on context."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Sharing New Year's leftovers",
+          "text": "In some Cebuano-speaking households, sharing food after a holiday gathering is a way to stay connected with relatives and neighbors. Customs and dishes vary by family."
+        },
+        {
+          "title": "At the barbershop",
+          "text": "A photo of the haircut you want can help avoid misunderstandings, especially if you use a local term like tupi alongside English styling terms."
+        }
+      ]
+    },
+    "es": {
+      "conversations": [
+        {
+          "id": "es-20270101-1",
+          "title": "Checking accessible seating at a theater",
+          "level": "Intermediate",
+          "steps": [
+            {
+              "text": "Buenas tardes. ¿En qué puedo ayudarle?",
+              "en": "Good afternoon. How can I help you?",
+              "task": "Ask whether there are wheelchair-accessible spaces for today's performance.",
+              "answer": "¿Quedan espacios para sillas de ruedas en la función de hoy?",
+              "meaning": "Are there wheelchair-accessible spaces for today's performance?",
+              "reading": "KE-dan es-PA-syos PA-ra SEE-yas de RWE-das en la fun-SYON de oy?"
+            },
+            {
+              "text": "Sí, en la planta baja. ¿Necesita también una localidad para un acompañante?",
+              "en": "Yes, on the ground floor. Do you also need a seat for a companion?",
+              "task": "Say yes, preferably next to the accessible space.",
+              "answer": "Sí, a ser posible, al lado del espacio reservado.",
+              "meaning": "Yes, preferably next to the reserved space.",
+              "reading": "see, a ser po-SEE-ble, al LA-do del es-PA-syo re-ser-VA-do."
+            },
+            {
+              "text": "Se puede acceder por la entrada lateral, sin escalones.",
+              "en": "You can enter through the side entrance, without steps.",
+              "task": "Thank them and ask whether there is an accessible restroom.",
+              "answer": "Muchas gracias. ¿Hay un baño accesible?",
+              "meaning": "Thank you very much. Is there an accessible restroom?",
+              "reading": "MOO-chas GRA-syas. ai oon BA-nyo ak-se-SEE-ble?"
+            }
+          ]
+        },
+        {
+          "id": "es-20270101-2",
+          "title": "Renting a pedal boat on a lake",
+          "level": "Beginner",
+          "steps": [
+            {
+              "text": "¿Para cuántas personas quieren la barca?",
+              "en": "How many people do you want the boat for?",
+              "task": "Say for two people.",
+              "answer": "Para dos personas, por favor.",
+              "meaning": "For two people, please.",
+              "reading": "PA-ra dos per-SO-nas, por fa-VOR."
+            },
+            {
+              "text": "Tenemos tarifas de media hora y de una hora.",
+              "en": "We have half-hour and one-hour rates.",
+              "task": "Ask for half an hour and ask about life jackets.",
+              "answer": "Media hora. ¿Nos dan chalecos salvavidas?",
+              "meaning": "Half an hour. Do you provide us with life jackets?",
+              "reading": "ME-dya O-ra. nos dan cha-LE-kos sal-va-VEE-das?"
+            },
+            {
+              "text": "Sí. Tienen que volver a este embarcadero.",
+              "en": "Yes. You have to return to this dock.",
+              "task": "Confirm and say you will be back in half an hour.",
+              "answer": "Entendido. Volvemos en media hora.",
+              "meaning": "Understood. We'll be back in half an hour.",
+              "reading": "en-ten-DEE-do. vol-VE-mos en ME-dya O-ra."
+            }
+          ]
+        },
+        {
+          "id": "es-20270101-3",
+          "title": "Taking clothes to a donation point",
+          "level": "Advanced",
+          "steps": [
+            {
+              "text": "Hola. ¿Qué trae para donar?",
+              "en": "Hello. What have you brought to donate?",
+              "task": "Explain that you have a bag of coats that are in good condition.",
+              "answer": "Traigo una bolsa de abrigos que están en buen estado.",
+              "meaning": "I've brought a bag of coats that are in good condition.",
+              "reading": "TRAI-go OO-na BOL-sa de a-BREE-gos ke es-TAN en bwen es-TA-do."
+            },
+            {
+              "text": "Estupendo. ¿Ha comprobado que los bolsillos estén vacíos?",
+              "en": "Great. Have you checked that the pockets are empty?",
+              "task": "Say yes, but you haven't sorted the clothes by size yet.",
+              "answer": "Sí, pero todavía no he clasificado la ropa por tallas.",
+              "meaning": "Yes, but I haven't sorted the clothing by size yet.",
+              "reading": "see, PE-ro to-da-VEE-a no e kla-see-fee-KA-do la RO-pa por TA-yas."
+            },
+            {
+              "text": "No hace falta. Nosotros hacemos la clasificación aquí.",
+              "en": "That's not necessary. We do the sorting here.",
+              "task": "Thank them and ask if they accept blankets too.",
+              "answer": "Gracias. ¿Aceptan también mantas?",
+              "meaning": "Thank you. Do you accept blankets too?",
+              "reading": "GRA-syas. a-SEP-tan tam-BYEN MAN-tas?"
+            }
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "x": "la localidad",
+          "m": "seat or ticket for a specific place at an event",
+          "r": "lo-ka-lee-DAD",
+          "w": "especially theater and events in Spain"
+        },
+        {
+          "x": "el acompañante / la acompañante",
+          "m": "companion",
+          "r": "a-kom-pa-NYAN-te",
+          "w": "reservations and accessibility"
+        },
+        {
+          "x": "el escalón",
+          "m": "step / stair step",
+          "r": "es-ka-LON",
+          "w": "access and buildings"
+        },
+        {
+          "x": "la barca de pedales",
+          "m": "pedal boat",
+          "r": "BAR-ka de pe-DA-les",
+          "w": "recreational rentals"
+        },
+        {
+          "x": "el chaleco salvavidas",
+          "m": "life jacket",
+          "r": "cha-LE-ko sal-va-VEE-das",
+          "w": "water activities"
+        },
+        {
+          "x": "el embarcadero",
+          "m": "dock / landing stage",
+          "r": "em-bar-ka-DE-ro",
+          "w": "lakes and harbors"
+        },
+        {
+          "x": "la tarifa",
+          "m": "rate / fee",
+          "r": "ta-REE-fa",
+          "w": "rental and service charges"
+        },
+        {
+          "x": "en buen estado",
+          "m": "in good condition",
+          "r": "en bwen es-TA-do",
+          "w": "donations and used items"
+        },
+        {
+          "x": "el bolsillo",
+          "m": "pocket",
+          "r": "bol-SEE-yo",
+          "w": "clothes"
+        },
+        {
+          "x": "la manta",
+          "m": "blanket",
+          "r": "MAN-ta",
+          "w": "household items and donations"
+        }
+      ],
+      "slang": [
+        {
+          "x": "¡Aguas!",
+          "m": "Watch out!",
+          "r": "A-gwas",
+          "w": "Mexico; a warning about something immediate, often in conversation.",
+          "g": "Informal"
+        },
+        {
+          "x": "Me renta",
+          "m": "It's worth it for me",
+          "r": "me REN-ta",
+          "w": "Especially youth speech in Spain; can mean a plan is appealing or worthwhile.",
+          "g": "Informal"
+        },
+        {
+          "x": "Hacer el aguante",
+          "m": "To stick by someone / show support",
+          "r": "a-SER el a-GWAN-te",
+          "w": "Argentina and Uruguay; used with friends or in sports-fan contexts.",
+          "g": "Casual"
+        },
+        {
+          "x": "Estar en el ajo",
+          "m": "To be in on it / know what's going on",
+          "r": "es-TAR en el A-ho",
+          "w": "Colloquial Spain; often about being involved in a matter others may not know about.",
+          "g": "Informal"
+        },
+        {
+          "x": "Me suena",
+          "m": "That rings a bell",
+          "r": "me SWE-na",
+          "w": "Broadly understood when a name or detail feels familiar but you're not sure why.",
+          "g": "Conversational"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Preference with a ser posible",
+          "prompt": "Say: Two tickets together, if possible.",
+          "answer": "Dos entradas juntas, a ser posible.",
+          "meaning": "Two tickets together, if possible.",
+          "explanation": "A ser posible is a fixed phrase that states a preference while acknowledging it may not be available. It is particularly common in Spain."
+        },
+        {
+          "title": "Obligation with tener que",
+          "prompt": "Say: We have to return before six.",
+          "answer": "Tenemos que volver antes de las seis.",
+          "meaning": "We have to return before six.",
+          "explanation": "Conjugate tener for the subject and follow que with an infinitive to express a requirement."
+        },
+        {
+          "title": "No necessity with no hace falta",
+          "prompt": "Say: There's no need to sort them.",
+          "answer": "No hace falta clasificarlos.",
+          "meaning": "There's no need to sort them.",
+          "explanation": "No hace falta + infinitive says an action is unnecessary. Los attaches to the infinitive and here refers to masculine plural items."
+        }
+      ],
+      "culture": [
+        {
+          "title": "Asking about access",
+          "text": "Accesible is a practical term across Spanish-speaking regions. A teatro may offer espacios para sillas de ruedas and seats for companions; the terminology and layouts differ, so ask about the specific venue."
+        },
+        {
+          "title": "Donating textiles",
+          "text": "Donation centers may distinguish reusable clothing from textile recycling. Ask what is accepted and whether items need to be clean, bagged or sorted before delivery."
+        }
+      ]
+    }
+  }
+}
